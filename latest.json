@@ -1,17 +1,17 @@
 {
-  "updatedAt": "2026-11-29T11:47:41.174Z",
+  "updatedAt": "2026-11-29T20:25:11.194Z",
   "world": {
-    "usdPerOz": 3650,
-    "changePct": 0,
+    "usdPerOz": 3668.5,
+    "changePct": 0.5068493150684932,
     "prevClose": 3650,
-    "vndPerLuong": 114548488.35420227,
+    "vndPerLuong": 115129076.58284685,
     "source": "gold-api.com"
   },
   "usdvnd": {
     "rate": 26030,
     "source": "Vietcombank (giá bán)"
   },
-  "premiumSjc": 20951511.64579773,
+  "premiumSjc": 20370923.41715315,
   "drivers": {},
   "brands": [
     {
@@ -24,74 +24,74 @@
         "name": "Vàng SJC 1 lượng",
         "buy": 130500000,
         "sell": 135500000,
-        "at": "18:39:19 29/11/2026"
+        "at": "03:14:17 30/11/2026"
       },
       "ring": {
         "name": "Vàng nhẫn SJC 99,99 1 chỉ",
         "buy": 129300000,
         "sell": 135300000,
-        "at": "18:39:19 29/11/2026"
+        "at": "03:14:17 30/11/2026"
       },
       "items": [
         {
           "name": "Vàng SJC 1 lượng",
           "buy": 130500000,
           "sell": 135500000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Vàng SJC 5 chỉ",
           "buy": 130500000,
           "sell": 135520000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Vàng SJC 1 chỉ",
           "buy": 130500000,
           "sell": 135530000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 1 chỉ",
           "buy": 129300000,
           "sell": 135300000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 0.5 chỉ",
           "buy": 129300000,
           "sell": 135400000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Nữ trang 99,99%",
           "buy": 128300000,
           "sell": 134300000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Nữ trang 99%",
           "buy": 125970297.0297,
           "sell": 132970297.0297,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Nữ trang 75%",
           "buy": 91085073.5073,
           "sell": 100885073.5073,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Nữ trang 68%",
           "buy": 81683133.3133,
           "sell": 91483133.3133,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         },
         {
           "name": "Nữ trang 61%",
           "buy": 72281193.1193,
           "sell": 82081193.1193,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:14:17 30/11/2026"
         }
       ],
       "change": {
@@ -109,7 +109,7 @@
         "name": "Vàng miếng Rồng Thăng Long BTMC",
         "buy": 129000000,
         "sell": 134000000,
-        "at": "18:44:18 29/11/2026"
+        "at": "03:19:18 30/11/2026"
       },
       "ring": null,
       "items": [
@@ -117,37 +117,37 @@
           "name": "Vàng miếng Rồng Thăng Long BTMC",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         },
         {
           "name": "Vàng miếng SJC BTMC",
           "buy": 129000000,
           "sell": 135500000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         },
         {
           "name": "Nhẫn tròn trơn BTMC",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         },
         {
           "name": "Bản vị vàng BTMC",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         },
         {
           "name": "Trang sức Rồng Thăng Long 9999",
           "buy": 128000000,
           "sell": 133000000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         },
         {
           "name": "Trang sức Rồng Thăng Long 999",
           "buy": 127800000,
           "sell": 132800000,
-          "at": "18:44:18 29/11/2026"
+          "at": "03:19:18 30/11/2026"
         }
       ],
       "change": {
@@ -165,7 +165,7 @@
         "name": "Vàng miếng SJC DOJI HCM",
         "buy": 130500000,
         "sell": 135500000,
-        "at": "18:39:19 29/11/2026"
+        "at": "03:04:17 30/11/2026"
       },
       "ring": null,
       "items": [
@@ -173,49 +173,49 @@
           "name": "Vàng miếng SJC DOJI Hà Nội",
           "buy": 130500000,
           "sell": 135500000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng miếng SJC DOJI HCM",
           "buy": 130500000,
           "sell": 135500000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng miếng SJC DOJI Đà Nẵng",
           "buy": 130500000,
           "sell": 135500000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Hà Nội",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI HCM",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Đà Nẵng",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Nhẫn Tròn Hưng Thịnh Vượng",
           "buy": 129000000,
           "sell": 134000000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 24K DOJI",
           "buy": 125000000,
           "sell": 129000000,
-          "at": "18:39:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         }
       ],
       "change": {
@@ -233,7 +233,7 @@
         "name": "Vàng 999 Mi Hồng",
         "buy": 134000000,
         "sell": 135500000,
-        "at": "18:29:19 29/11/2026"
+        "at": "03:04:17 30/11/2026"
       },
       "ring": null,
       "items": [
@@ -241,43 +241,43 @@
           "name": "Vàng miếng SJC Mi Hồng",
           "buy": 134000000,
           "sell": 135500000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 999 Mi Hồng",
           "buy": 134000000,
           "sell": 135500000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 985 Mi Hồng",
           "buy": 116000000,
           "sell": 118000000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 980 Mi Hồng",
           "buy": 115300000,
           "sell": 117300000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 750 Mi Hồng",
           "buy": 87500000,
           "sell": 90500000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 680 Mi Hồng",
           "buy": 76000000,
           "sell": 79000000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         },
         {
           "name": "Vàng 610 Mi Hồng",
           "buy": 73000000,
           "sell": 76000000,
-          "at": "18:29:19 29/11/2026"
+          "at": "03:04:17 30/11/2026"
         }
       ],
       "change": {
@@ -299,32 +299,26 @@
     }
   ],
   "analysis": {
-    "headline": "Giá vàng 29/11 đứng yên: thế giới giữ quanh 3.650 USD, SJC giữ 135,5 triệu",
-    "direction": "flat",
-    "summary": "Hôm nay giá vàng thế giới gần như không đổi ở khoảng 3.650 USD/ounce, sau một tuần phục hồi và lấy lại mốc 3.600 USD. Trong nước, SJC, DOJI, Bảo Tín Minh Châu và Mi Hồng đều giữ nguyên giá. Vàng miếng SJC vẫn đắt hơn giá thế giới quy đổi gần 21 triệu đồng/lượng.",
+    "headline": "Vàng thế giới tăng 0,5% lên 3.668 USD/ounce, vàng SJC trong nước đứng yên",
+    "direction": "up",
+    "summary": "Giá vàng thế giới hôm nay tăng khoảng 0,5% so với phiên trước, lên 3.668,5 USD/ounce, nối tiếp đà phục hồi của tuần qua. Trong nước, giá vàng miếng SJC, DOJI, Bảo Tín Minh Châu và Mi Hồng chưa thay đổi. SJC bán ra 135,5 triệu đồng/lượng, cao hơn giá thế giới quy đổi khoảng 20,4 triệu đồng.",
     "reasons": [
       {
-        "title": "Giá thế giới đi ngang sau tuần phục hồi",
-        "detail": "Giá thế giới không đổi so với phiên trước, đứng ở 3.650 USD/ounce. Các báo cho biết vàng đã có một tuần phục hồi mạnh và đang trụ vững trên ngưỡng 3.600 USD.",
+        "title": "Đà phục hồi của vàng thế giới tiếp diễn",
+        "detail": "Giá thế giới tăng 0,5% lên 3.668,5 USD/ounce. Trước đó vàng đã lấy lại mốc 3.600 USD và áp sát 3.660 USD ngay trước phiên đầu tuần, nên hôm nay là bước tăng tiếp của nhịp hồi.",
         "kind": "su_that",
         "sources": [
           {
-            "title": "Dự báo giá vàng sau tuần phục hồi mạnh",
-            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY213UWpGOC1YWmd3aVl6a1pocEFDanlDYkI4UjZZSlVyTDVORzh5ZENMNFFLM2F4QmhOMEFpTVZJdllFUlJ3Rk05M0cwdGlLZmZsejJ0eW1wdUVfTzNIMXh0eG5Ga1dCMUlvSFNxenhIcmFIOGZuWmFtTjBUX3FHdWFvZzV3elZBVDZOcmtLR2VGYzhKZDY3ZA?oc=5",
-            "source": "Báo Dân trí",
-            "date": "Sun, 29 Nov 2026 04:30:00 GMT"
+            "title": "Giá vàng hôm nay 30/11 tăng vọt, áp sát 3.660 USD/ounce trước phiên đầu tuần",
+            "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW9DWnV1Z2dZUU1uc01qcmdKZ1RQaXlKakJ1ZldyRFdFY2IwVzA4NmpMNUZEUjJFc1pET3RzZnM3bjRybmo3NFhSVVVIb2lUQ3JycUNZT2g5M00zYWMxS2U2VTRwbTVoTXRzekJFOFRmUURNQzFkU2ZWVzBQTlBueDNyRnY1WnNsNDUyNUJMd0g4ajNOUnc?oc=5",
+            "source": "Báo VietNamNet",
+            "date": "Sun, 29 Nov 2026 17:41:00 GMT"
           },
           {
             "title": "Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce",
             "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVE0QWxvbmlTUEcwSlFCOTJSQ3JFLThCcmtZck5fUFpEOFoyblQwMnFCYVRseHBCUXRjWGxpckVIVWtVdEFfVjZ1a3J1c0w5RGFadjc2VTJQTk1CWmkwNTFXOWwzZG1UaUt3ZEltWnFHYnpsUXBSZ1A5dWZSODhKSEtrRTJZRTVhcXd5VjRBN1ZIRUZMM3RTUmhfM3ItdGc?oc=5",
             "source": "CafeF",
             "date": "Sun, 29 Nov 2026 01:50:00 GMT"
-          },
-          {
-            "title": "Giá vàng tuần tới: Liệu đà phục hồi có được duy trì?",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeENyOXhJX0V4ZzJYelhCTlR1MmcxaFVEQTQyZGNsb0J0d1Z0NWpNMlZTbHBaQ1pLTjhPcnFhM2VMNVZkaTRxVnJrM1FWdEljdXlibjRHQmtYY0taTDJ4X1BzUzVyNXNrVFBFQ0Vadm13RHg4Z2dTRXJrZTJqeUc2NS1zdTJ3UXFVUGh5X25GdG8zTGEz?oc=5",
-            "source": "CafeF",
-            "date": "Sun, 29 Nov 2026 01:31:00 GMT"
           },
           {
             "title": "Vừa lấy lại mốc 3.600 USD, giá vàng tuần tới sẽ tăng tiếp hay quay đầu giảm?",
@@ -335,54 +329,16 @@
         ]
       },
       {
-        "title": "Giá vàng trong nước và tỷ giá đều đứng yên",
-        "detail": "SJC và DOJI vẫn mua 130,5 triệu, bán 135,5 triệu đồng/lượng. Bảo Tín Minh Châu và Mi Hồng cũng không điều chỉnh. Tỷ giá USD/VND giữ ở 26.030 đồng, nên không có lực đẩy giá lên hay xuống.",
-        "kind": "su_that",
-        "sources": [
-          {
-            "title": "Giá vàng hôm nay (trưa 29-11): Đứng yên",
-            "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOX0R1c1R3QS1NQnBlZl9iOTVyT3VmUTB6YkZjd1lYejE5QXFoMDJoX1pvOC1VSWF4SDZqV2dMS3Zvd0RxNnlTdTlyNVg4dmhlVWZjN094dDNROE5FYzhsOVZ3bWtwLUVkSTRDb1VxQ0hNVUNkLUd0aTZQZmtKRno0VThHTmlfdzQ?oc=5",
-            "source": "Báo Quân đội nhân dân",
-            "date": "Sun, 29 Nov 2026 05:20:44 GMT"
-          },
-          {
-            "title": "Giá vàng nhẫn trơn, vàng miếng sáng 29/11 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWtzTTBoajRhZFRnU3RfQmdMN09LN2tnNV82cDJudTdNS2psZTdMS0w0VHhXdUxjR2RYcjlESDZwcURWcHA3VjFKTnA4cW1HUktiemxfVENTRVlGWDNZMm4yblZtRkN0MmZHZi00NVZJZHdCZVAzb2ctV0MtY1hobjBXOHJwRDhpazNhS0xqUEZ5aEs4YUhheE0ydzVpMV8wQnluYmRuWUcwRzZwU28yMnE3a0VubkNhZGxNWkNJdmwyNkxnNndQMDFDbzFhNzNz?oc=5",
-            "source": "CafeF",
-            "date": "Sun, 29 Nov 2026 00:00:00 GMT"
-          }
-        ]
-      },
-      {
-        "title": "Lo ngại lãi suất tăng kìm đà đi lên",
-        "detail": "Theo các bản tin quốc tế, số liệu việc làm Mỹ ổn định có thể khiến Fed tiếp tục tập trung chống lạm phát, và thị trường đang tính khả năng Fed tăng lãi suất. ECB cũng từng thấy cần tăng lãi suất thêm. Giới phân tích thường xem lãi suất cao là yếu tố bất lợi cho vàng, vì vàng không sinh lãi, nên điều này có thể khiến giá khó bứt phá ngay.",
+        "title": "Giới chuyên gia kỳ vọng vàng còn tăng",
+        "detail": "Sau một tuần phục hồi mạnh, nhiều chuyên gia dự báo vàng có thể tăng tiếp trong tuần này. Tâm lý lạc quan đó có thể đã góp phần kéo thêm người mua vào thị trường.",
         "kind": "nhan_dinh",
         "sources": [
           {
-            "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
-            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
-            "source": "WSJ",
-            "date": "Sat, 28 Nov 2026 23:22:09 GMT"
+            "title": "Dự báo giá vàng sau tuần phục hồi mạnh",
+            "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY213UWpGOC1YWmd3aVl6a1pocEFDanlDYkI4UjZZSlVyTDVORzh5ZENMNFFLM2F4QmhOMEFpTVZJdllFUlJ3Rk05M0cwdGlLZmZsejJ0eW1wdUVfTzNIMXh0eG5Ga1dCMUlvSFNxenhIcmFIOGZuWmFtTjBUX3FHdWFvZzV3elZBVDZOcmtLR2VGYzhKZDY3ZA?oc=5",
+            "source": "Báo Dân trí",
+            "date": "Sun, 29 Nov 2026 04:30:00 GMT"
           },
-          {
-            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
-            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
-            "source": "Bloomberg.com",
-            "date": "Sat, 28 Nov 2026 21:00:00 GMT"
-          },
-          {
-            "title": "Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day",
-            "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5",
-            "source": "Yahoo Finance",
-            "date": "Sat, 28 Nov 2026 12:05:24 GMT"
-          }
-        ]
-      },
-      {
-        "title": "Nhà đầu tư chờ tín hiệu cho tuần tới",
-        "detail": "Có chuyên gia dự báo giá vàng tăng trở lại vào tuần tới. Một số bài khác lại đặt câu hỏi liệu đà phục hồi có giữ được hay giá sẽ quay đầu. Tâm lý chờ đợi này có thể góp phần khiến giá tạm đi ngang. Tuy vậy, chưa có tin nào xác nhận rõ nguyên nhân giá đứng yên trong hôm nay.",
-        "kind": "nhan_dinh",
-        "sources": [
           {
             "title": "Giá vàng tuần tới: Liệu đà phục hồi có được duy trì?",
             "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeENyOXhJX0V4ZzJYelhCTlR1MmcxaFVEQTQyZGNsb0J0d1Z0NWpNMlZTbHBaQ1pLTjhPcnFhM2VMNVZkaTRxVnJrM1FWdEljdXlibjRHQmtYY0taTDJ4X1BzUzVyNXNrVFBFQ0Vadm13RHg4Z2dTRXJrZTJqeUc2NS1zdTJ3UXFVUGh5X25GdG8zTGEz?oc=5",
@@ -394,47 +350,151 @@
             "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0FrejdpVE0xU1dab2NlbU1KSjlaWTBnQlhoM1JETEV3Mk9Ha0N2LVByNk9JU2hMY2xxSEhSZmxfOHVsVlhwNWZSMjVvNG1CTERTVEVnbU9qNDJnRXo1TlFzMHNRT0tsTW95VkpXZ2dmcWxYU0JDTThJQUxWeWNpTEJCS0d2NVhicjFNb25MSTk?oc=5",
             "source": "VnExpress",
             "date": "Sun, 29 Nov 2026 01:00:00 GMT"
+          }
+        ]
+      },
+      {
+        "title": "Thị trường chờ số liệu việc làm Mỹ và hướng đi của Fed",
+        "detail": "Giới đầu tư trái phiếu đang chờ báo cáo việc làm Mỹ để đoán xem Fed có tiếp tục tăng lãi suất hay không. Lãi suất cao thường bất lợi cho vàng, nên đây là yếu tố bất định. Từ các tin hiện có, chưa rõ yếu tố này tác động trực tiếp bao nhiêu đến mức tăng hôm nay.",
+        "kind": "nhan_dinh",
+        "sources": [
+          {
+            "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGY3a3VXT3ZDQlBDbVY5b1BBVTF2OXN0eGtNZmlBOFU3d2JkclNDZWZDRGpJU01peng4TU43OTI4VkRjaFRPYlozWFNnZFZwakxxTklhb3V0UmNsTG5UeUM0RDZtVW9mY0ZtMXY0VXpjZHpkY29NY25TVVJMZU5XbDZSOWZEbzdQQzVjbWRPbktLcVlGVXJNaE5qM21yRWN3ZUNjZ25BRTVkek5lbUFwREVhQ01Fdw?oc=5",
+            "source": "Bloomberg",
+            "date": "Sun, 29 Nov 2026 20:00:00 GMT"
           },
           {
-            "title": "Vừa lấy lại mốc 3.600 USD, giá vàng tuần tới sẽ tăng tiếp hay quay đầu giảm?",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1NWYl9xbS1QVFlKemRlYU9FTjQxdFFVRHNWVGF4ZjFJYUFFdnRObG9tVXhpZEhJNnhldk5ob0hDUDJnMjRBTVZXZEJkWVQtV0xqV3RraGs1YTdtTUZuNTV0dU01SDdjWTNOVXFkdGFLV1EwVDJHbHczOUxQTkFQZ1dGdUN3S0R4dG5mRWRJbUxWNXFzb0E3cDBZMXQxZ1FoX0NqOTEyVnFWUU5JQlVwNjRaaVp6OHVwV0NVb2tDM01ZMFhMamhJ?oc=5",
-            "source": "Báo Dân trí",
-            "date": "Sat, 28 Nov 2026 23:52:18 GMT"
+            "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+            "source": "Bloomberg",
+            "date": "Sun, 29 Nov 2026 16:54:14 GMT"
+          },
+          {
+            "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
+            "source": "MarketWatch",
+            "date": "Sun, 29 Nov 2026 14:00:00 GMT"
+          }
+        ]
+      },
+      {
+        "title": "Các ngân hàng trung ương lớn vẫn nghiêng về thắt chặt",
+        "detail": "ECB cho rằng có thể cần tăng lãi suất thêm nếu triển vọng lạm phát không cải thiện rõ rệt. Thống đốc BOE thì nhận định đỉnh lạm phát có thể thấp hơn nếu giá năng lượng giữ nguyên. Đây là bối cảnh chung, chưa đủ căn cứ để xem là lý do chính của phiên tăng hôm nay.",
+        "kind": "nhan_dinh",
+        "sources": [
+          {
+            "title": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are",
+            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2pwMGFrdlZwVnNHTFdvQldXRlRYeUF2bEJLTlJIdGxmOWdHTmN5eEk1MUZsdEFac0I5MFlCaUpUR3BqejZyVXc5WmlWd0N1YUNFZkpWTWRzaF9idVY2YWNnLWhYZ2VJX1kyOGd0TlgwcjNsVWFSME1ZM3U5ZG9UWWNFRHNkaWZVYnZJcGRCTkxEeEhQVnJpdXl5RVZUMGM5UkQ0SGd6RTVaSzBrMmF3azhTalBmVFdqMDJiTUFtY0pHOXRlM2c?oc=5",
+            "source": "WSJ",
+            "date": "Sun, 29 Nov 2026 19:32:34 GMT"
+          },
+          {
+            "title": "ECB Saw Need for Another Rate Hike Unless Inflation Outlook Improved ‘Significantly’",
+            "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOU2g3T2NNRnFfQ3pTa3ZBaldiSjZlOElVeV9ubUJpQWQ4ZXhRRzJ1VWtDZVpXUnhMajVQXzRTemdoVml3WUVoQm9NNzlwd1A3N3BjVm44VExaYWhLelQyTkppcmNxNnRIRElVYnhOUThpcl9uZ3FTQUNIQU1WMk1iLV9YZU5RZ2M0dkhiOFotUk5MRGFxRWg4dzk2MFVJX25sa3RjZVVYeElVR1l4dEx2REFiU0NZZUFndUFvZGFMY29oTFNuZFpCVjFuMjNuSm92?oc=5",
+            "source": "WSJ",
+            "date": "Sat, 28 Nov 2026 23:22:09 GMT"
+          }
+        ]
+      },
+      {
+        "title": "Giá vàng trong nước không đổi",
+        "detail": "Giá mua và bán của SJC, DOJI, Bảo Tín Minh Châu và Mi Hồng đều giữ nguyên so với phiên trước. Tuần qua giá vàng nhẫn từng tăng tới 4 triệu đồng, nhưng người mua vàng vẫn còn lỗ khoảng 3,5 triệu đồng do chênh lệch mua – bán lớn.",
+        "kind": "su_that",
+        "sources": [
+          {
+            "title": "Giá vàng miếng, vàng nhẫn trơn ngày 30/11 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaU1lSmNUX1lBTkhBMk5YMGk0anVNZnZuZjlmQ2dHV3NsVkFBRXU5Z1Q2dFF0dTFuLUEtTkRMeEJHSmNfZmlzNUdVR2QxUzUyZmtWV3VKMVpqcDVzN2FwVzFxeWNwSFZwQkFxdTJ0YV9QM1hqTjVpb3BQbE9jWS1xck9ZWUY1NVBGd3RqdWp6Y2JQSWV4S1NKN1pyUlk3QWp0QTBNOWtLVVcxN0J3RGZOSGZlSjNfSTBPZmJ1OHduWGx0YXFTRHBlYmd2MFJKN01EYmlwangxMXBFUnZHX0k3RmxWQVk?oc=5",
+            "source": "CafeF",
+            "date": "Sun, 29 Nov 2026 20:15:00 GMT"
+          },
+          {
+            "title": "Giá vàng hôm nay 29.11.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 3,5 triệu",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmJVVnp2d1FJR0h3MTRCT3BHMTBtQW9kS1BVOFRjRXdzQTl2eW1VRDAyUUpJTG5iZUlXWHByS0dMSWtYbjgxVWRESGRwalVsNTIzNjBQOEVqNkpybGhsaG9YbC1sQ2ZTNTJja1YxaDRCYmpWckZIWGRYUFhJcmg3a1Y0OVYxeTB6VlJtMDMyX19iUm9fZGlxTjYxVEt1bmJXaVhRSlB4LVA4TG04RldlbTZNbnJTYjg?oc=5",
+            "source": "Thanh Niên",
+            "date": "Sun, 29 Nov 2026 00:19:00 GMT"
+          },
+          {
+            "title": "Giá vàng nhẫn “4 số 9” tăng vọt tới 4 triệu đồng trong tuần",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbmlWWXc2M0cxNU56bV9HbS13SEZjcFF0T3JjWWFxeXVhZlB1REs1VDdRaGJ4S1ltM056ZVZ4cllKMjRhbXRPWm93c1doZC1LRUkxU1hPVkFXdU10WXZEUVQ1ZUlSb0tLM3RyQzVuZTV0VUVPT2JKczJUODJ6anB3UnRYSlBlbDZjOWc?oc=5",
+            "source": "VnEconomy",
+            "date": "Sat, 28 Nov 2026 06:25:40 GMT"
           }
         ]
       }
     ],
-    "domestic_note": "Giá thế giới quy đổi chỉ khoảng 114,5 triệu đồng/lượng, trong khi SJC bán ra 135,5 triệu, tức đắt hơn khoảng 21 triệu. Vì vậy giá trong nước không bám sát từng nhịp của thế giới. Báo chí ghi nhận dù giá tăng suốt tuần, người mua vẫn lỗ khoảng 3,5 triệu đồng/lượng do chênh lệch giữa giá mua và giá bán. Thị trường cũng được mô tả là vàng 'ế' nhưng mức chênh vẫn cao.",
+    "domestic_note": "Tỷ giá USD/VND đứng yên ở 26.030 đồng, nên giá thế giới quy đổi chỉ khoảng 115,1 triệu đồng/lượng. Con số này thấp hơn giá SJC bán ra (135,5 triệu) khoảng 20,4 triệu đồng. Vì chênh lệch quá lớn và các doanh nghiệp tự điều chỉnh giá, vàng trong nước không đi sát nhịp tăng 0,5% của thế giới hôm nay. Người mua cần lưu ý khoảng chênh mua – bán khoảng 5 triệu đồng/lượng ở SJC, DOJI và Bảo Tín Minh Châu.",
     "watch_next": [
-      "Vàng thế giới có giữ được mốc 3.600 USD/ounce trong tuần tới không",
-      "Tín hiệu từ Fed về khả năng tăng lãi suất và số liệu việc làm Mỹ",
-      "Động thái lãi suất của ECB và diễn biến lạm phát châu Âu",
-      "Mức chênh giữa vàng SJC và giá thế giới (hiện khoảng 21 triệu/lượng)",
-      "Khoảng cách giữa giá mua và giá bán của các thương hiệu trong nước"
+      "Báo cáo việc làm Mỹ sắp công bố và tín hiệu của Fed về lãi suất",
+      "Liệu vàng thế giới có giữ được trên 3.600 USD/ounce",
+      "Các doanh nghiệp trong nước có điều chỉnh giá theo đà tăng của thế giới hay không",
+      "Diễn biến chênh lệch giữa giá SJC và giá thế giới quy đổi (hiện khoảng 20,4 triệu đồng/lượng)"
     ],
     "engine": "claude",
-    "date": "2026-11-29",
-    "at": "2026-11-29T11:47:41.174Z",
-    "worldPrice": 3650,
-    "worldPct": 0,
+    "date": "2026-11-30",
+    "at": "2026-11-29T20:25:11.194Z",
+    "worldPrice": 3668.5,
+    "worldPct": 0.5068493150684932,
     "news": [
       {
-        "title": "Vàng 'ế', vì sao giá trong nước vẫn chênh thế giới hơn 21 triệu/lượng?",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOZHVpQlpGY2k2YVFrbGxZb2NWSS1YVWJiNGVZWVlyaHh3Mk5FVTF3d3VhQzdNeVlJdVlmOXNwR0Q0SW5mV2EzQUNOOXM4aC1kQmFON2lpY0xFVW4yclFJZVA3LUU3Q19mRml2cWlOeUdGV3FDUU9jRGFhVmEwcHI5N1o3UWtjdklFY3JuVXk1ejJLWndORE4yQ0FaeV9lWnNoSXpHVTVzbldMZGRrbUE?oc=5",
-        "source": "Thanh Niên",
-        "date": "Sun, 29 Nov 2026 11:08:00 GMT"
+        "title": "Giá vàng miếng, vàng nhẫn trơn ngày 30/11 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu",
+        "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOaU1lSmNUX1lBTkhBMk5YMGk0anVNZnZuZjlmQ2dHV3NsVkFBRXU5Z1Q2dFF0dTFuLUEtTkRMeEJHSmNfZmlzNUdVR2QxUzUyZmtWV3VKMVpqcDVzN2FwVzFxeWNwSFZwQkFxdTJ0YV9QM1hqTjVpb3BQbE9jWS1xck9ZWUY1NVBGd3RqdWp6Y2JQSWV4S1NKN1pyUlk3QWp0QTBNOWtLVVcxN0J3RGZOSGZlSjNfSTBPZmJ1OHduWGx0YXFTRHBlYmd2MFJKN01EYmlwangxMXBFUnZHX0k3RmxWQVk?oc=5",
+        "source": "CafeF",
+        "date": "Sun, 29 Nov 2026 20:15:00 GMT"
       },
       {
-        "title": "Inflation Slides in France, Spain on Declining Fuel Prices",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeGpEN2JPdlI4eGUzUDcwbkJ4WTZRVEFTeldXU0lkWkwzZkFpOVE1QWxrcEhRRTM3c2t3aTc0OHdkT3daTTd1UTRQZzJpcE15algtU085UTdSWk5UY2xYdUlkRm5mWHFCRWpTV0U5ckMzYmljaDBCR2h3XzdITGJnUUcwVHUtdWJPMnlhS3l6YURldw?oc=5",
+        "title": "Bond Traders Look to Jobs Data for Clues on Fed’s Rate-Hike Path",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWGY3a3VXT3ZDQlBDbVY5b1BBVTF2OXN0eGtNZmlBOFU3d2JkclNDZWZDRGpJU01peng4TU43OTI4VkRjaFRPYlozWFNnZFZwakxxTklhb3V0UmNsTG5UeUM0RDZtVW9mY0ZtMXY0VXpjZHpkY29NY25TVVJMZU5XbDZSOWZEbzdQQzVjbWRPbktLcVlGVXJNaE5qM21yRWN3ZUNjZ25BRTVkek5lbUFwREVhQ01Fdw?oc=5",
+        "source": "Bloomberg",
+        "date": "Sun, 29 Nov 2026 20:00:00 GMT"
+      },
+      {
+        "title": "BOE’s Bailey Sees Lower Peak for Inflation if Energy Prices Stay Where They Are",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNc2pwMGFrdlZwVnNHTFdvQldXRlRYeUF2bEJLTlJIdGxmOWdHTmN5eEk1MUZsdEFac0I5MFlCaUpUR3BqejZyVXc5WmlWd0N1YUNFZkpWTWRzaF9idVY2YWNnLWhYZ2VJX1kyOGd0TlgwcjNsVWFSME1ZM3U5ZG9UWWNFRHNkaWZVYnZJcGRCTkxEeEhQVnJpdXl5RVZUMGM5UkQ0SGd6RTVaSzBrMmF3azhTalBmVFdqMDJiTUFtY0pHOXRlM2c?oc=5",
         "source": "WSJ",
-        "date": "Sun, 29 Nov 2026 11:06:42 GMT"
+        "date": "Sun, 29 Nov 2026 19:32:34 GMT"
+      },
+      {
+        "title": "Giá vàng hôm nay 30/11 tăng vọt, áp sát 3.660 USD/ounce trước phiên đầu tuần",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW9DWnV1Z2dZUU1uc01qcmdKZ1RQaXlKakJ1ZldyRFdFY2IwVzA4NmpMNUZEUjJFc1pET3RzZnM3bjRybmo3NFhSVVVIb2lUQ3JycUNZT2g5M00zYWMxS2U2VTRwbTVoTXRzekJFOFRmUURNQzFkU2ZWVzBQTlBueDNyRnY1WnNsNDUyNUJMd0g4ajNOUnc?oc=5",
+        "source": "Báo VietNamNet",
+        "date": "Sun, 29 Nov 2026 17:41:00 GMT"
+      },
+      {
+        "title": "Steady US Job Growth Set to Keep the Fed’s Focus on Inflation",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWFZHUS1tZm51Tm9uSVRDODVGVHFLRWduTjdZMEJQRFpOQW9hSnJweE0yNnJpUlpzal9jblpZNEpBbUUxbDVmTkstZF8yWHlqRG5VSmFpQmlhTzZuTlhtZzhEN0RhM1dSOHlMTkFDRnpEUklna29Rb05KRHB4UDJ2MzFYWWJMXzk0NWdkNEl6QkstUENtbEV3NFF0a1duRlNZRWNRMWFtNUZvT3ZYZEhGcHVn?oc=5",
+        "source": "Bloomberg",
+        "date": "Sun, 29 Nov 2026 16:54:14 GMT"
+      },
+      {
+        "title": "A stock-market bottom could be forming — but the Fed remains a wild card",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
+        "source": "MarketWatch",
+        "date": "Sun, 29 Nov 2026 14:00:00 GMT"
+      },
+      {
+        "title": "Why the 60/40 portfolio feels broken in the AI age: Chart of the Day",
+        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbjNMQnAxSElKSDJUWGNYQ1ZZOHd5bFZQRlJQT2lRXzduTEFRd0JRUl9tSXNHRHZVMDE0ZFY0Q21seGlkMzFremtHN3F3WVdqUEZ4VXhrTnFpTmRTYzkxaEVhcVp1MEx5cENKY3NIdXBEX2Uxd1RFbk5QV1cydmd6RGZQMWREX3FtcTBGdzRWSHNnNUZycE1EeXlqb0pJZUhob2FKY0pYTEppMlZiQVhOLW4xd2xYelRGVTFHMWlOemk?oc=5",
+        "source": "Yahoo Finance",
+        "date": "Sun, 29 Nov 2026 13:24:31 GMT"
       },
       {
         "title": "Biến động giá vàng SJC tuần qua",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWkktaFNKYjdYc1JmTE14QU56el9yV0MwSFRQTlZkSXdMNERPeHQyMmFvenZ5Yk0xaVVSTENxZDYwQzIySEVISmM2VG95eVBvLWJMRUdabjRZM29saFpKMllsWF9DanUyM19leFNGLVRyUW5IWnpxcGJROUNrTFRtaQ?oc=5",
         "source": "Báo Quân đội nhân dân",
         "date": "Sun, 29 Nov 2026 09:04:40 GMT"
+      },
+      {
+        "title": "Schroder International Selection Fund SICAV - Schroder ISF US Dollar Bond (ZJPS.MU)",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kQms2UWhpUnp6X3VidzAzdUtYV2FTR0dYSlRiUE5maVF6bUlDUXVURHZ2OGVnQndJSG5MVVUyT0kzLVVhY3N1MGNLeVEyQ1JYWDhUSDdUS3dRX3dZ?oc=5",
+        "source": "Yahoo Finance UK",
+        "date": "Sun, 29 Nov 2026 06:44:28 GMT"
+      },
+      {
+        "title": "iShares Global Inflation Linked Govt Bond UCITS ETF USD (Acc) (IUS5.DE)",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBBbTFLdHJ0RjhaVV9YMHZRR3hPS21QVTFYN1NFaU9fRU44ajZjVzFUNUNtemkzXzlLNTdHbmxHdkNGNUotTkZvVFoxVUk3ai1tS2xxLXEwVXNuYnN0VF94WWlySEZJZw?oc=5",
+        "source": "Yahoo Finance Singapore",
+        "date": "Sun, 29 Nov 2026 05:35:42 GMT"
       },
       {
         "title": "Giá vàng hôm nay (trưa 29-11): Đứng yên",
@@ -447,48 +507,6 @@
         "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbkhNNEZxV0NoT2RQdUhMNzBNdVBtc3ByYmp0WDA2MlZyNTRzUFRjOE51Zk8wZFJlU0g1QmFlUmk2VU0zSDFTNGJUNV92eXVWa1p1OU9mcGZUemNfV3Q4WGh1MUUtOHBIZVVSVk4tR202YVdOTFhCZzhiem10YjVSeXlVT005aTF6bFB0ZG0wTVJRTnNjOFRnSWh2bw?oc=5",
         "source": "Báo Tiền Phong",
         "date": "Sun, 29 Nov 2026 05:09:27 GMT"
-      },
-      {
-        "title": "Dự báo giá vàng sau tuần phục hồi mạnh",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOY213UWpGOC1YWmd3aVl6a1pocEFDanlDYkI4UjZZSlVyTDVORzh5ZENMNFFLM2F4QmhOMEFpTVZJdllFUlJ3Rk05M0cwdGlLZmZsejJ0eW1wdUVfTzNIMXh0eG5Ga1dCMUlvSFNxenhIcmFIOGZuWmFtTjBUX3FHdWFvZzV3elZBVDZOcmtLR2VGYzhKZDY3ZA?oc=5",
-        "source": "Báo Dân trí",
-        "date": "Sun, 29 Nov 2026 04:30:00 GMT"
-      },
-      {
-        "title": "Giá vàng hôm nay 29/11: Trụ vững trên ngưỡng 3.600 USD/ounce",
-        "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPYVE0QWxvbmlTUEcwSlFCOTJSQ3JFLThCcmtZck5fUFpEOFoyblQwMnFCYVRseHBCUXRjWGxpckVIVWtVdEFfVjZ1a3J1c0w5RGFadjc2VTJQTk1CWmkwNTFXOWwzZG1UaUt3ZEltWnFHYnpsUXBSZ1A5dWZSODhKSEtrRTJZRTVhcXd5VjRBN1ZIRUZMM3RTUmhfM3ItdGc?oc=5",
-        "source": "CafeF",
-        "date": "Sun, 29 Nov 2026 01:50:00 GMT"
-      },
-      {
-        "title": "Giá vàng tuần tới: Liệu đà phục hồi có được duy trì?",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeENyOXhJX0V4ZzJYelhCTlR1MmcxaFVEQTQyZGNsb0J0d1Z0NWpNMlZTbHBaQ1pLTjhPcnFhM2VMNVZkaTRxVnJrM1FWdEljdXlibjRHQmtYY0taTDJ4X1BzUzVyNXNrVFBFQ0Vadm13RHg4Z2dTRXJrZTJqeUc2NS1zdTJ3UXFVUGh5X25GdG8zTGEz?oc=5",
-        "source": "CafeF",
-        "date": "Sun, 29 Nov 2026 01:31:00 GMT"
-      },
-      {
-        "title": "giá vàng hôm nay: Chuyên gia dự báo giá vàng tăng trở lại vào tuần tới",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOV0FrejdpVE0xU1dab2NlbU1KSjlaWTBnQlhoM1JETEV3Mk9Ha0N2LVByNk9JU2hMY2xxSEhSZmxfOHVsVlhwNWZSMjVvNG1CTERTVEVnbU9qNDJnRXo1TlFzMHNRT0tsTW95VkpXZ2dmcWxYU0JDTThJQUxWeWNpTEJCS0d2NVhicjFNb25MSTk?oc=5",
-        "source": "VnExpress",
-        "date": "Sun, 29 Nov 2026 01:00:00 GMT"
-      },
-      {
-        "title": "Giá vàng hôm nay 29.11.2026: Tăng suốt tuần nhưng người mua vẫn lỗ 3,5 triệu",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRmJVVnp2d1FJR0h3MTRCT3BHMTBtQW9kS1BVOFRjRXdzQTl2eW1VRDAyUUpJTG5iZUlXWHByS0dMSWtYbjgxVWRESGRwalVsNTIzNjBQOEVqNkpybGhsaG9YbC1sQ2ZTNTJja1YxaDRCYmpWckZIWGRYUFhJcmg3a1Y0OVYxeTB6VlJtMDMyX19iUm9fZGlxTjYxVEt1bmJXaVhRSlB4LVA4TG04RldlbTZNbnJTYjg?oc=5",
-        "source": "Thanh Niên",
-        "date": "Sun, 29 Nov 2026 00:19:00 GMT"
-      },
-      {
-        "title": "Giá vàng nhẫn trơn, vàng miếng sáng 29/11 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-        "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWWtzTTBoajRhZFRnU3RfQmdMN09LN2tnNV82cDJudTdNS2psZTdMS0w0VHhXdUxjR2RYcjlESDZwcURWcHA3VjFKTnA4cW1HUktiemxfVENTRVlGWDNZMm4yblZtRkN0MmZHZi00NVZJZHdCZVAzb2ctV0MtY1hobjBXOHJwRDhpazNhS0xqUEZ5aEs4YUhheE0ydzVpMV8wQnluYmRuWUcwRzZwU28yMnE3a0VubkNhZGxNWkNJdmwyNkxnNndQMDFDbzFhNzNz?oc=5",
-        "source": "CafeF",
-        "date": "Sun, 29 Nov 2026 00:00:00 GMT"
-      },
-      {
-        "title": "Vừa lấy lại mốc 3.600 USD, giá vàng tuần tới sẽ tăng tiếp hay quay đầu giảm?",
-        "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQU1NWYl9xbS1QVFlKemRlYU9FTjQxdFFVRHNWVGF4ZjFJYUFFdnRObG9tVXhpZEhJNnhldk5ob0hDUDJnMjRBTVZXZEJkWVQtV0xqV3RraGs1YTdtTUZuNTV0dU01SDdjWTNOVXFkdGFLV1EwVDJHbHczOUxQTkFQZ1dGdUN3S0R4dG5mRWRJbUxWNXFzb0E3cDBZMXQxZ1FoX0NqOTEyVnFWUU5JQlVwNjRaaVp6OHVwV0NVb2tDM01ZMFhMamhJ?oc=5",
-        "source": "Báo Dân trí",
-        "date": "Sat, 28 Nov 2026 23:52:18 GMT"
       }
     ]
   }
