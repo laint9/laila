@@ -2,6 +2,116 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "down",
+      "headline": "Vàng thế giới giảm 0.70%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.70% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "Tỷ giá USD/VND (Vietcombank) +0.15%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,48 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-01",
+      "at": "2026-12-01T03:05:18.781Z",
+      "worldPrice": 3640.300049,
+      "worldPct": -0.6956176278029417,
+      "news": [
+        {
+          "title": "Giá vàng nhẫn 9999 tại PNJ bất ngờ rớt mạnh, mua vào còn hơn 125 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZjhHTHdySTZERjl4OC1leXRFYWhlRDRlcWFMYkpWNVkzN2hBelJoSmlsbC16eldGRVpQaGFMcXFxSkJzSWg5LUVGaTVVbGd2bmpiYTVkZEdsRERqRWhZek1mbGJiZ0w4ajZaSHpWRC1wWG5uN3dWZjhoU3BSc0E4Rzl6MW1qcndKRHdpdzBlT0N0d01ZUFNhWXd2VlBRQjJXbjVYZG9WZkR2VjdSd2ZGMjZtOVpIMUdIZHc1cw?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 01 Dec 2026 03:00:00 GMT"
+        },
+        {
+          "title": "Giá vàng lại giảm sau 6 phiên tăng",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5IME9hLW5Ja3ZlcGRYS1drdjlGaFdUakpBdTJ3Mm0wX3VQMEpTZzRUdmo0bGJ3WmZBYjFMQVVHX25VNm11YXNTLXVCMW1GT3Q4SUtZanBYQ1dyX3dTQ05ObFhnT3UwZHBmbmhGWmotNWlkNVdyU3BVNk1LUXVyaFU?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 01 Dec 2026 02:58:00 GMT"
+        },
+        {
+          "title": "Giá vàng \"quay đầu\" giảm phiên cuối tháng, quỹ lớn nhất thế giới bất ngờ mua mạnh trở lại",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQSndMQzE5d3kzWWhhNmdLam9oYVRlWkR3d19HLUNyMGkxNGJKNWNaT3hwQjFyQkplcnFqalp1U3hxUjNtNTRIdTNPN09FUkFVbEdVTk4xc3N6TWxWbG9IdGNDUnFITEE5UTBaYzVhSEZJaXBTanZoc1NLaVB0SG1mMHVseVhIYjdhZ19TNmlFdTFqc3BmVGxTeVJwTE9kSDRYNTRCZzEwSWoxNGF3MjdXeFRSbFYzODQ2QVNYd0ZYUGJVd1Y1?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 01 Dec 2026 02:51:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn sáng 1/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Bảo Tín Minh Châu đồng loạt giảm mạnh",
+          "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQWXkzYXhPRWZWelcxSFdnN3Fvc25RLWE0bi1wZTJyRzlKSGN3a0JUTDFYaW5mVVN1bEMtbXZJcVhXQ1dYTzg5bHdGOTYteF9aYWNDMnRpTDBVUnJzWjRQY1dmdm82SzJaamFMSGhzVExFRnBoNkVrdlpqNkJfWGpkcWhmMTdVUldDSEpNVU96Zm5OMzBVcmxNRVRSUFNoM3NCUFBMLU81aWJFdjNLNWszUC03T08zZXNGN2tIWXhfM1JJdFB4YWJJWjc3WmhGcmJ2Vy1XQ245T0txWVgyVktSUDVQVGJ2dw?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 01 Dec 2026 02:43:00 GMT"
+        },
+        {
+          "title": "Giá vàng quay đầu giảm mạnh",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5lSGMwaGF0ME5LbnZ3cTgtMXB1N2VaYUNJMEdtN3FnM1BId1cyUTJUbFFGd2pEaUl5bkZTWDRieGIxSkNSM2ZXWFRBM2ZRWXZ4dUt6MFR6NXQzUzRpcDRvVTFfU3lQUVdFSEF2RThEQnBUdw?oc=5",
+          "source": "Báo Tiền Phong",
+          "date": "Tue, 01 Dec 2026 02:35:22 GMT"
+        },
+        {
+          "title": "Giá vàng trong nước đảo chiều giảm 800.000 đồng mỗi lượng",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSHRPOHdOOElKWTJpSktfajUxMllQWVYxTW9NbXhsc3ByLWszSVlDU2cxTFVmd2xBNmltc3EwM2gyQWFBU3Zaa21fSl9pNFpLTnhJRTdBWUNKRVVJVGQ0Tm1KUlFkQnc1Y3FFRWd1X0xCM0RndXdudnlSVzN2YTByTm84dk8ybDZGR0I5dU5uY1haeHB1QlVDMU9IYXFBNmpJ?oc=5",
+          "source": "Vietnam+ (VietnamPlus)",
+          "date": "Tue, 01 Dec 2026 02:28:30 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 1.12.2026: Đang giảm về mức thấp nhất trong năm",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNkRWYU1lMk1SWTUzRHBNMFI5dWNUXzVGaThSc2Y0TFFBYW9TSV8wUDFzOUJfMUxSREtZaDlJbnIxTnlOVnpMWGJaRGEtMTdTZEtIQmtIbjNrUlZUTWhvT2JTaUxNMmdSRi1UOVp2NktzU0oxNU5XUTd0SEpMcDgxY2tIc3M4RnRuMGVWdVVEeVNhZ0pfUFZCMmpCS00ydnU3Y2NhbkhrTl8?oc=5",
+          "source": "Thanh Niên",
+          "date": "Tue, 01 Dec 2026 02:05:00 GMT"
+        },
+        {
+          "title": "Asia stocks pause, dollar supported as AI, Fed risks in focus",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ?oc=5",
+          "source": "Reuters",
+          "date": "Tue, 01 Dec 2026 02:03:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 1/12: Vàng miếng, vàng nhẫn SJC cùng giảm 800.000 đồng",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRHlhMjUyRWUtZ1ZjdzVsa0R3QVJaQ3JicXFPb0pyTGtnV1pvd3VUY3hiTU1fb1Q5QzR1dTdBMnNwRUNtNE1mQ2YzV2oxamZUbzJfbG5jeG1BcWFjdy1CRTVtN2d4LWlYZmZYMHhaWTIzams5MExQRVlxRlpKbTVaX3l4UTRoZ0RqV05mcWJsZTdTVURrQ2MwUGJWQ2xLb0U?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Tue, 01 Dec 2026 01:54:00 GMT"
+        },
+        {
+          "title": "Giá vàng 9999 PNJ hôm nay 1/12/2026 bao nhiêu 1 chỉ?",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVy11bVpHX2VoVnF5TGppWnJXeHFtYUtHVzU1UEo5TEdDUE9xZWZ5QjBKYjA2NjM5S0p1TVI3S3ItTlB3UlhVZkE4U2NqeWxHbGc0NXltYXlCY1l2M2ROOHQyMGxJdmIzS2E2OVZjbGpPbzFuNklLcVdQRGJlMjVEMDNMRTlDa0V1RlFGc3F5aUZ3UDJzNlE?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 01 Dec 2026 01:29:00 GMT"
+        },
+        {
+          "title": "Dollar hovers near 20-month high ahead of US labour data",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA?oc=5",
+          "source": "Reuters",
+          "date": "Tue, 01 Dec 2026 01:19:00 GMT"
+        },
+        {
+          "title": "Giá vàng giảm tháng thứ ba liên tiếp do USD mạnh lên và triển vọng lãi suất cao hơn lâu hơn",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQeWVVTU9zNUtWZlI0UHExVkpqcXFaWWV5eFBmcUJWcGRRb01BLWdBVGVYOUxTZWR2aGtJcFljMG9KYXlxbjlleEhjTTZoRW9TSll0dVFkbmRhaFBPak8wd0trVTluSEdGMnhRdTQ5Vy1LN19rM0ZrUWJWYlFnT3V4NmJSd3h0dEpHM1J6VlI1Tjc5SFN3Z1BweWhpNE4tbjhoTmo5eUx6YlJxUmp3T3FQNjUyU0dMak0?oc=5",
+          "source": "VnEconomy",
+          "date": "Tue, 01 Dec 2026 00:35:34 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "up",
       "headline": "Vàng thế giới tăng 0.78%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
