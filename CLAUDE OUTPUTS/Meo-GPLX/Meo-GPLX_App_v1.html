@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mẹo thi GPLX</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool, fast and calm
+   IDEA the green handbook of exam tips: each rule ends in a yellow road-sign badge with the answer to pick
+   PICTURE the list of rules itself, plus a large flashcard in review mode
+   COLOUR road-sign green header, white ground, sign yellow badges, red for warnings
+   TYPE Be Vietnam Pro 800 + Be Vietnam Pro
+   LAYOUT sticky green header with search and tabs, one column of cards up to 760px; same on phone */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1410);--ink:light-dark(#0f1a14,#edf3ef);--mut:light-dark(#56635b,#9db0a5);--head:light-dark(#0a6b3a,#0a2e1c);--green:light-dark(#0a6b3a,#3cbf75);--card:light-dark(#ffffff,#121d17);--soft:light-dark(#eef6f0,#16251c);--line:light-dark(#e1e8e3,#23332a);--yel:#ffcc00;--red:light-dark(#c8201a,#ff6b5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.5 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer}
+.top{position:sticky;top:0;z-index:5;background:var(--head);color:#fff;padding:14px max(16px,4vw) 0}
+.wrap{max-width:760px;margin:0 auto}
+.row1{display:flex;align-items:center;gap:12px;justify-content:space-between}
+h1{font-size:clamp(22px,5vw,30px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+h1 small{display:block;font-size:13px;font-weight:400;opacity:.8;letter-spacing:0;margin-top:4px}
+.qbtn{background:var(--yel);color:#111;border:0;border-radius:999px;padding:10px 16px;font-weight:800;min-height:44px;white-space:nowrap}
+.qbtn:focus-visible,.tab:focus-visible,.chk:focus-visible,.fb:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.search{margin-top:12px;position:relative}
+.search input{width:100%;font-size:16px;padding:11px 14px;border-radius:12px;border:0;background:rgba(255,255,255,.14);color:#fff;min-height:44px}
+.search input::placeholder{color:rgba(255,255,255,.7)}
+.search input:focus{outline:2px solid var(--yel);background:rgba(255,255,255,.2)}
+.tabs{display:flex;gap:4px;overflow-x:auto;margin-top:10px;scrollbar-width:none}
+.tab{flex:none;background:none;border:0;color:rgba(255,255,255,.78);padding:10px 12px 12px;border-bottom:3px solid transparent;font-weight:600;min-height:44px}
+.tab[aria-selected=true]{color:#fff;border-color:var(--yel)}
+.tab b{font-weight:400;opacity:.75;font-size:13px;margin-left:4px}
+.bar{height:4px;background:rgba(255,255,255,.15)}
+.bar i{display:block;height:100%;background:var(--yel);transition:width .3s}
+main{padding:16px max(16px,4vw) 48px}
+.ghead{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin:4px 0 12px}
+.ghead h2{font-size:20px;margin:0;font-weight:800}
+.ghead span{color:var(--mut);font-size:14px;white-space:nowrap}
+.c{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px;overflow:hidden}
+.c.ok{opacity:.62}
+.c header{display:flex;align-items:center;gap:10px;padding:12px 12px 10px 14px;border-bottom:1px solid var(--line)}
+.num{flex:none;background:var(--green);color:#fff;font-weight:800;font-size:13px;border-radius:7px;padding:3px 7px;min-width:30px;text-align:center}
+.c h3{font-size:17px;line-height:1.25;margin:0;flex:1;font-weight:800}
+.chk{flex:none;border:1.5px solid var(--line);background:none;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;min-height:36px;color:var(--mut)}
+.c.ok .chk{background:var(--green);border-color:var(--green);color:#fff}
+.c ul{list-style:none;margin:0;padding:4px 0}
+.c li{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:9px 14px}
+.c li+li{border-top:1px dashed var(--line)}
+.c li>span:first-child{flex:1}
+.b{flex:none;display:inline-grid;place-items:center;background:var(--yel);color:#111;font-weight:800;border-radius:999px;border:2px solid #111;width:40px;height:40px;font-size:18px}
+.b.w{width:auto;height:auto;min-height:34px;max-width:55%;padding:4px 12px;font-size:14px;line-height:1.3;border-radius:10px;border-width:1.5px;text-align:right;background:var(--soft);color:var(--ink);border-color:var(--line)}
+.b.m{width:auto;padding:0 12px;font-size:15px}
+.note{margin:0;padding:9px 14px 12px;font-size:14px;color:var(--red);font-weight:600}
+.tip{background:var(--soft);border-radius:14px;padding:14px 16px;margin-bottom:12px}
+.tip h3{margin:0 0 6px;font-size:17px}
+.tip ol,.tip ul{margin:0;padding-left:20px}
+.tip li{margin:4px 0}
+.empty{color:var(--mut);text-align:center;padding:40px 0}
+mark{background:var(--yel);color:#111;border-radius:3px}
+.quiz{display:none}
+body.q .quiz{display:block}body.q .list{display:none}body.q .search,body.q .tabs{display:none}
+.fc{background:var(--head);color:#fff;border-radius:20px;padding:22px 20px;min-height:300px;display:flex;flex-direction:column;gap:14px}
+.fc .lab{font-size:13px;opacity:.8}
+.fc .cond{font-size:clamp(22px,6vw,30px);line-height:1.2;font-weight:800;letter-spacing:-.01em}
+.ans{margin-top:auto;display:flex;justify-content:center;align-items:center;min-height:110px}
+.ans .b{width:96px;height:96px;font-size:40px;border-width:3px}
+.ans .b.w,.ans .b.m{width:auto;height:auto;max-width:100%;min-height:64px;padding:10px 18px;font-size:20px;background:var(--yel);color:#111;border-color:#111;text-align:center}
+.reveal{background:rgba(255,255,255,.14);border:2px dashed rgba(255,255,255,.5);color:#fff;border-radius:14px;padding:16px 24px;font-weight:700;min-height:64px}
+.fbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.fb{border:0;border-radius:14px;padding:14px;font-weight:800;min-height:52px}
+.fb.no{background:var(--soft);color:var(--ink)}
+.fb.yes{background:var(--green);color:#fff}
+.score{display:flex;justify-content:space-between;gap:12px;color:var(--mut);font-size:14px;margin:0 0 12px}
+@media(prefers-reduced-motion:reduce){.bar i{transition:none}}
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="row1">
+    <h1>Mẹo thi GPLX<small>58 mẹo + đèn táp-lô</small></h1>
+    <button class="qbtn" id="qbtn">Ôn nhanh</button>
+  </div>
+  <div class="search"><input id="q" type="search" placeholder="Tìm từ khóa: hành vi, ngày lẻ, xe tải…" autocomplete="off"></div>
+  <div class="tabs" id="tabs" role="tablist"></div>
+</div></div>
+<div class="bar"><i id="bar"></i></div>
+<main><div class="wrap">
+  <section class="list" id="list"></section>
+  <section class="quiz" id="quiz"></section>
+</div></main>
+<script>
+{
+const D=[
+{n:1,g:'chu',t:'Từ khóa ở đầu hoặc cuối câu hỏi',r:[['khổ · thô sơ · đường cao tốc','1'],['phần · làn · dải · vạch · cơ giới · dừng xe · đỗ xe','2'],['Giữa câu có “gồm”','Cả']]},
+{n:2,g:'chu',t:'Ráp cụm từ câu hỏi với đáp án',r:[['Người điều khiển phương tiện','Người điều khiển xe cơ giới'],['Người điều khiển giao thông','Cảnh sát giao thông'],['Thiết bị an toàn, chức năng phục vụ','1'],['Hiệu lệnh người điều khiển trái với tín hiệu','Theo người điều khiển'],['Vừa có biển cố định, vừa có biển tạm thời','Biển tạm thời'],['Quy định về tốc độ tối đa','Không vượt quá tốc độ tối đa']]},
+{n:3,g:'chu',t:'Câu hỏi bắt đầu bằng “Hành vi”',r:[['Đầu câu có “Hành vi”','Cuối'],['Đáp án 2 là “Rải vật sắc nhọn”','2']],x:'Hay sai vì làm theo phản xạ chọn đáp án cuối.'},
+{n:4,g:'chu',t:'Đáp án có cụm từ này là chọn ngay',r:[['Bị nghiêm cấm','Chọn'],['Bị xử phạt hành chính','Chọn'],['Cơ quan có thẩm quyền','Chọn'],['Ở (đúng) nơi quy định','Chọn'],['Thanh nối cứng','Chọn'],['Không quá 4 giờ, không quá 10 giờ','Chọn'],['Giảm tốc độ, về số thấp, về số 1','Chọn'],['Đáp án 2, 3, 4 đều bắt đầu “Không được…”','Gom hết'],['Câu hỏi có “xe cảnh sát”','3'],['Câu hỏi có “hết 12 điểm”','2']]},
+{n:5,g:'chu',t:'Hành vi bị nghiêm cấm',r:[['Rải vật sắc nhọn','Cấm'],['Cải tạo xe trái phép','Cấm'],['Cầm, dùng điện thoại khi lái','Cấm'],['Lạng lách, đánh võng','Cấm'],['Vượt trên cầu hẹp','Cấm'],['Đi ngược chiều trên đường cao tốc','Cấm'],['Đi bên trái đường một chiều','Cấm'],['Buông cả hai tay','Cấm'],['Đi xe dàn hàng ngang','Cấm'],['Đe dọa, xúc phạm','Cấm'],['Bấm còi liên tục','Cấm']],x:'Nhóm hay ra câu điểm liệt, nên thuộc hẳn.'},
+{n:6,g:'chu',t:'Quan to quan bự',r:[['Có 2–3 đáp án chứa chữ “quan”','“Quan” dài nhất'],['Hai đáp án “quan” dài bằng nhau','Quan ở trên'],['Cuối đáp án: từ từ rẽ phải, từ từ rẽ trái, từ bất kỳ hướng nào tới','Chọn'],['Có đáp án “cả”','Cả']]},
+{n:7,g:'chu',t:'4 cả, 4 ý',r:[['Đáp án 4 có chữ “Cả” hoặc “Ý”','4'],['Câu có “ngọn lửa, khói”','1'],['Câu có “vạch kẻ đường”','2'],['Câu có “người đủ 16 tuổi”','2'],['Câu có “trong hoạt động vận tải hành khách”','3']],x:'Chỉ áp dụng cho 300 câu phần chữ.'},
+{n:8,g:'chu',t:'Cảnh sát giao thông',r:[['CSGT đứng trên bục, dang ngang 2 tay','4'],['Các trường hợp khác có CSGT','3']]},
+{n:9,g:'chu',t:'Kiến thức khi tham gia giao thông',r:[['Lên/xuống dốc, rãnh lớn, ổ gà, ngập nước, trơn trượt','Giảm tốc độ, về số thấp'],['Đi chậm, xe thô sơ, gặp biển nguy hiểm, xe sau xin vượt, xe ưu tiên','Đi về bên phải'],['Đi nhanh, vượt xe; xe cơ giới, xe máy chuyên dùng','Đi về bên trái'],['Vượt xe','Quan sát an toàn, báo đèn hoặc còi'],['Nhường đường cho','Người đi bộ, xe lên dốc, xe trên đường ưu tiên'],['Có vòng xuyến / không có vòng xuyến','Nhường trái / nhường phải'],['Dùng còi','5h – 22h'],['Lái ban đêm (22h – 5h)','Đèn chiếu gần, chỉ báo bằng đèn'],['Quay đầu xe','Nơi có biển cho phép, ngã ba, ngã tư'],['Bật tín hiệu','Trước khi chuyển làn'],['Đỗ xe sát lề','Không quá 0,25m'],['Đỗ xe cách xe đỗ ngược chiều','Tối thiểu 20m'],['Mũ bảo hiểm','Cài quai, đúng quy chuẩn'],['Thứ tự xuống phà','Xe cơ giới, xe máy chuyên dùng'],['Xe kéo rơ moóc','Chỉ kéo 1, xe được kéo có người lái'],['Đường cao tốc','Không dừng, lùi, quay đầu'],['Xe tốc độ thiết kế thấp trên cao tốc','Không được vào'],['Xe ưu tiên trên cao tốc','Ngược chiều ở làn khẩn cấp'],['Vết thương chảy máu ngoài','Chặn động mạch'],['Nhả phanh tay','Tay phải bóp khóa hãm'],['Khởi hành xe số sàn','Đạp côn hết hành trình'],['Tư thế ngồi lái','Ngồi thẳng lưng'],['Đường trơn','Không đánh lái ngoặt']]},
+{n:10,g:'chu',t:'Số tuổi dưới đáp án',r:[['Đáp án ghi số tuổi','Tuổi lớn nhất (trong đáp án 1–3)']]},
+{n:11,g:'chu',t:'Giấy phép lái xe',r:[['Đủ 16 tuổi','Xe gắn máy'],['Hạng A1, hỏi “được”','1'],['Hạng A1, hỏi “không được”','2'],['Hạng A, B, C, D, D2','Cuối'],['Hạng BE, CE, DE','Chữ cái trước E'],['Hạng C1, D1, D2','Số + 1']],x:'D2 nằm ở cả 2 nhóm, gặp thì đọc kỹ đề.'},
+{n:12,g:'chu',t:'Trong khu đông dân cư',r:[['Hỏi đường đôi','1'],['Hai chiều, câu có số 28','2'],['Hai chiều, không có số 28','1'],['Xe gắn máy','40km/h']]},
+{n:13,g:'chu',t:'Ngoài khu đông dân cư',r:[['Đường đôi','Mốc 100'],['Đường hai chiều','Mốc 90'],['Cách tính','Mốc − số trong câu, bỏ số 0'],['Xe chở hàng 4 bánh có động cơ','50km/h']],x:'Ví dụ: 100 − 90 = 10, bỏ 0 → chọn 1.'},
+{n:14,g:'chu',t:'Cự ly khi có số km giữa câu',r:[['Câu có 60km/h','1 (có “Cả” thì chọn Cả)'],['Không có 60km/h','3']]},
+{n:15,g:'chu',t:'Văn hóa / tai nạn giao thông',r:[['Có đáp án “cả”','Cả'],['Không có “cả”','Dài nhất'],['Riêng câu 186','2']]},
+{n:16,g:'chu',t:'Số tự động',r:[['Câu có “số tự động”','1']]},
+{n:17,g:'chu',t:'Cấu tạo, sửa chữa',r:[['Bộ phận giảm thanh','bắt buộc'],['Kính chắn gió','kính an toàn'],['Động cơ không nổ','tạp chất'],['Dây đai an toàn','giữ chặt'],['Động cơ 4 kỳ','4 hành trình'],['Hệ thống bôi trơn','cung cấp dầu bôi trơn'],['Niên hạn ô tô tải','25 năm'],['Niên hạn ô tô chở người','20 năm'],['Công dụng động cơ','nhiệt năng → cơ năng'],['Hệ thống truyền lực','truyền mô men quay'],['Ly hợp (côn)','truyền hoặc ngắt'],['Hộp số','chuyển động lùi'],['Hệ thống lái','thay đổi hướng'],['Hệ thống phanh','giảm tốc độ'],['Ắc quy','tích trữ điện năng'],['Máy phát điện','phát điện năng']]},
+{n:18,g:'bien',t:'Xe lớn, xe nhỏ',r:[['Biển cấm xe nhỏ','Cấm luôn xe lớn'],['Biển cấm xe lớn','Không cấm xe nhỏ']],x:'Nhỏ → lớn: xe con, xe khách, xe tải, máy kéo, máy kéo kéo rơ moóc.'},
+{n:19,g:'bien',t:'Cấm tải, xích lô',r:[['Câu hỏi có “cấm tải”','Cuối'],['Gặp xe lam, xích lô','Cuối']]},
+{n:20,g:'bien',t:'Cuối câu có “móc” hoặc “kéo”',r:[['Cuối câu có “móc”','1 và 2'],['Cuối câu có “kéo”','2 và 3']]},
+{n:21,g:'bien',t:'Cấm 1, được 3',r:[['Biển cấm mô tô + ô tô, câu có “cấm”','1'],['Câu có “được”','3']]},
+{n:22,g:'bien',t:'Biển cấm vượt (2 chữ cuối câu)',r:[['“con vượt”, “phép vượt”','2'],['“được vượt”','3'],['“tải vượt”','Cuối']]},
+{n:23,g:'bien',t:'3 biển cấm rẽ và quay đầu',r:[['Câu có “và”','2'],['Không có “và”','1']]},
+{n:24,g:'bien',t:'Hình vuông xanh có 2 móc câu',r:[['Có đáp án “Cả”','Cả'],['Không có “Cả”','2']]},
+{n:25,g:'bien',t:'Biển có dấu trừ',r:[['Có đáp án chứa “và”','Và'],['Không có “và”','2']]},
+{n:26,g:'bien',t:'Ngày chẵn, ngày lẻ',r:[['Cuối câu “ngày lẻ”','1'],['Cuối câu “ngày chẵn”','2']]},
+{n:27,g:'bien',t:'Tốc độ tối đa, tối thiểu',r:[['Vòng tròn đỏ','Tối đa'],['Tròn xanh','Tối thiểu']]},
+{n:28,g:'bien',t:'Biển 3,5m · 7t · 10t',r:[['Câu có 2 đáp án','2'],['Câu có 3 đáp án','1']]},
+{n:29,g:'bien',t:'Chiều dài hay khoảng cách',r:[['Biển phụ có mũi tên','Chiều dài'],['Biển phụ không mũi tên','Khoảng cách']]},
+{n:30,g:'bien',t:'3 tròn đỏ có biển phụ',r:[['Câu có “hai bánh”','2'],['Không có “hai bánh”','1']]},
+{n:31,g:'bien',t:'3 biển hình người',r:[['Tam giác vàng','Nhường'],['Tròn đỏ','Cấm'],['Tròn xanh','Dành']]},
+{n:32,g:'bien',t:'Đánh vần “ư”',r:[['Đếm vần “ư” trong 6 chữ cuối câu','Bằng số đó']]},
+{n:33,g:'bien',t:'Trái hay phải',r:[['Xe rơi xuống nước: biển 1 / 2 / 3','Trước / Phải / Trái'],['Vạch sọc vàng đen: biển 1 / 2 / 3','Trái / Cả hai / Phải']]},
+{n:34,g:'bien',t:'Biển 2 người nắm tay',r:[['Có biển 2 người đi chung','2']]},
+{n:35,g:'bien',t:'Biển dốc (chữ V)',r:[['Hình vẽ đi xuống','Dốc xuống'],['Hình vẽ đi lên','Dốc lên']]},
+{n:36,g:'bien',t:'Biển nguy hiểm nhiều chữ',r:[['Dấu ! có sóng','Lún'],['Đá rơi','Sạt lở'],['Xe làm bắn đá','Rời rạc']]},
+{n:37,g:'bien',t:'Biển làn đường kèm tốc độ',r:[['Câu có “và”','2'],['Không có “và”','3']]},
+{n:38,g:'bien',t:'2–3 biển tròn xanh chỉ hướng',r:[['Câu có “ngã ba”','3'],['Không có “ngã ba”','1']]},
+{n:39,g:'bien',t:'Biển 50 gạch chéo',r:[['Có đáp án chứa “và”','Và'],['Hỏi tối đa','50'],['Hỏi tối thiểu','60'],['Hỏi hết mọi hạn chế','2']]},
+{n:40,g:'bien',t:'3 biển chữ ZONE',r:[['Câu hỏi nhắc biển số mấy','Đáp án số đó']]},
+{n:41,g:'bien',t:'Cầu vượt',r:[['Biển chỉ dẫn xanh (Quốc lộ 1)','Liên thông'],['Biển tròn xanh','Cắt qua']]},
+{n:42,g:'bien',t:'Bóng đèn ô tô trên biển',r:[['Thấy bóng đèn (nhìn trực diện)','Có'],['Không thấy (nhìn ngang)','Không']]},
+{n:43,g:'bien',t:'Luôn chọn 2',r:[['Biển mũi tên vàng đen','2'],['Cửa chui, hầm, cầu hẹp, đường trơn, lề nguy hiểm, ùn tắc, TNGT','2']]},
+{n:44,g:'bien',t:'Vạch kẻ đường',r:[['Vạch trắng','Chia làn, cùng chiều'],['Vạch vàng','Chia chiều, ngược chiều'],['Nét đứt','Được đè vạch'],['Nét liền','Không được đè']]},
+{n:45,g:'sa',t:'5 nguyên tắc sa hình',r:[['1. Vị trí','Xe vào giao lộ trước đi trước'],['2. Xe ưu tiên','Cứu hỏa > quân sự > công an > cứu thương'],['3. Biển báo','Đường ưu tiên đi trước, tam giác ngược nhường'],['4. Bên phải','Bên phải trống thì đi trước'],['5. Hướng đi','Rẽ phải > đi thẳng > rẽ trái']]},
+{n:46,g:'sa',t:'Có xe công an',r:[['Công an đi thẳng','1'],['Công an rẽ','Cuối']]},
+{n:47,g:'sa',t:'Có 2 xe ưu tiên',r:[['Thấy 2 xe ưu tiên','2']]},
+{n:48,g:'sa',t:'Xe nào phải nhường',r:[['Thứ tự chọn','Xe khách → xe của bạn → xe con']]},
+{n:49,g:'sa',t:'Ngã tư có 6 đèn',r:[['Có “chấp hành” + có đáp án “chỉ xe con”','Chỉ xe con'],['Có “chấp hành”, không có “chỉ xe con”','2'],['Không “chấp hành”, đường có mũi tên đỏ','Loại đáp án “xe con”'],['Không “chấp hành”, không mũi tên đỏ','Đáp án có “xe con”']]},
+{n:50,g:'sa',t:'Xe tải dừng, đỗ',r:[['Đỗ cùng chiều với xe khác','1'],['Đỗ ngược chiều','3']]},
+{n:51,g:'sa',t:'Xe kéo xe',r:[['Thấy xe kéo xe trong hình','Vi phạm']],x:'Chỉ áp dụng cho phần sa hình.'},
+{n:52,g:'sa',t:'Xe tải + biển cấm màu đỏ',r:[['Xe tải đi thẳng sang hướng nào','Đáp án đó']]},
+{n:53,g:'sa',t:'Đua xe',r:[['Câu có “chấp hành”','2'],['Không có “chấp hành”','Số bánh xe cuối − 1']]},
+{n:54,g:'sa',t:'Đáp án nhiều chữ',r:[['“An toàn”, “nhường đường”, “giảm tốc độ”','Chọn'],['Câu có 4 xe phía trước','Ý 1 và 2']]},
+{n:55,g:'sa',t:'Nhìn hình chọn 2',r:[['2 đèn sau của xe tải đi trước','2'],['Xe con màu vàng bên phải','2'],['Xe tải bên trái + có biển báo','2']]},
+{n:56,g:'sa',t:'Biển cấm dừng, cấm đỗ',r:[['1 vạch chéo','3'],['2 vạch chéo','4']]},
+{n:57,g:'sa',t:'Có xe đạp',r:[['Xe đạp cùng chiều xe mình','2'],['Xe đạp ngược chiều','3']]},
+{n:58,g:'sa',t:'Xe nào được đi trước',r:[['Mặc định','2'],['Câu 525 và 591','1']]},
+{n:'Đèn',g:'den',t:'Đèn cảnh báo trên táp-lô',r:[['ABS','Chống bó cứng phanh lỗi'],['(!) hình lốp','Áp suất lốp không đủ'],['Hình động cơ','Cần kiểm tra động cơ'],['Nhiệt kế ngâm nước','Nước làm mát quá nóng'],['Cây xăng','Sắp hết nhiên liệu'],['Bình dầu nhỏ giọt','Áp suất dầu thấp'],['Người thắt dây','Chưa cài dây an toàn'],['Xe mở cửa','Cửa chưa đóng chặt'],['BRAKE','Đang dùng phanh đỗ'],['Tam giác đỏ','Xe đang ở tình huống nguy hiểm'],['ECO','Chế độ tiết kiệm nhiên liệu']]}
+];
+const G=[{k:'chu',t:'Phần chữ',s:'Mẹo 1–17'},{k:'bien',t:'Biển báo',s:'Mẹo 18–44'},{k:'sa',t:'Sa hình',s:'Mẹo 45–58'},{k:'den',t:'Táp-lô',s:'Đèn cảnh báo'},{k:'luu',t:'Lưu ý',s:''}];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/đ/gi,'d').toLowerCase();
+let done={};try{done=JSON.parse(localStorage.getItem('gplx-done'))||{}}catch(e){}
+let tab='chu';try{tab=localStorage.getItem('gplx-tab')||'chu'}catch(e){}
+const save=()=>{try{localStorage.setItem('gplx-done',JSON.stringify(done));localStorage.setItem('gplx-tab',tab)}catch(e){}};
+const $=id=>document.getElementById(id);
+const badge=a=>{const l=[...a].length;const cls=l<=2?'b':l<=5?'b m':'b w';return `<span class="${cls}">${esc(a)}</span>`};
+const hl=(s,q)=>{if(!q)return esc(s);const ch=[...String(s).normalize('NFC')];const n=ch.map(c=>norm(c)||' ').map(c=>c[0]).join('');const i=n.indexOf(q);if(i<0)return esc(s);const L=[...q].length;return esc(ch.slice(0,i).join(''))+'<mark>'+esc(ch.slice(i,i+L).join(''))+'</mark>'+esc(ch.slice(i+L).join(''))};
+const card=(m,q)=>`<article class="c${done[m.n]?' ok':''}"><header><span class="num">${esc(m.n)}</span><h3>${hl(m.t,q)}</h3><button class="chk" data-n="${esc(m.n)}" aria-pressed="${!!done[m.n]}">${done[m.n]?'Đã thuộc ✓':'Đã thuộc'}</button></header><ul>${m.r.map(r=>`<li><span>${hl(r[0],q)}</span>${badge(r[1])}</li>`).join('')}</ul>${m.x?`<p class="note">${esc(m.x)}</p>`:''}</article>`;
+const tips=`<div class="tip"><h3>Thứ tự áp mẹo cho câu phần chữ</h3><ol><li>Từ khóa trong câu hỏi (mẹo 1–3, 9)</li><li>Cụm từ trong đáp án (mẹo 4)</li><li>Hình thức đáp án: “quan”, “cả”, “4 ý” (mẹo 6, 7)</li><li>Không trúng mẹo nào thì đọc hiểu câu</li></ol></div>
+<div class="tip"><h3>Chỗ dễ sai</h3><ul><li>Câu “Hành vi”: nếu đáp án 2 là “Rải vật sắc nhọn” thì chọn 2, không phải đáp án cuối.</li><li>Hạng D2 nằm ở cả nhóm “đáp án cuối” và nhóm “số + 1”. Gặp thì đọc kỹ đề.</li><li>Câu 16 được ghi làm ví dụ cho cả nhóm chọn 1 và chọn 2. Xem đáp án trên app rồi học thuộc riêng.</li></ul></div>
+<div class="tip"><h3>Trước khi dựa vào mẹo</h3><ul><li>Mẹo bám theo số câu và thứ tự đáp án của bộ đề trong sách. Làm thử 2 đề trên app ôn thi xem có khớp không.</li><li>Câu điểm liệt: sai 1 câu là trượt. Học hiểu từng câu, đừng chỉ dùng mẹo.</li></ul></div>
+<div class="tip"><h3>Lịch 3 ngày</h3><ul><li>Ngày 1: câu điểm liệt + phần chữ (mẹo 1–17)</li><li>Ngày 2: biển báo và sa hình, mỗi mẹo làm 2–3 câu ví dụ</li><li>Ngày 3: thi thử liên tục, câu nào mẹo không cứu được thì học thuộc riêng</li></ul></div>`;
+const cnt=k=>{const a=D.filter(m=>m.g===k);return [a.filter(m=>done[m.n]).length,a.length]};
+function renderTabs(){$('tabs').innerHTML=G.map(g=>{const c=g.k==='luu'?'':`<b>${cnt(g.k).join('/')}</b>`;return `<button class="tab" role="tab" data-k="${g.k}" aria-selected="${g.k===tab}">${g.t}${c}</button>`}).join('');const t=D.filter(m=>done[m.n]).length;$('bar').style.width=(t/D.length*100)+'%'}
+function renderList(){const q=norm($('q').value.trim());let h='';
+ if(q){const res=D.filter(m=>norm(m.t+' '+m.r.flat().join(' ')+' '+(m.x||'')).includes(q));h=`<div class="ghead"><h2>Kết quả tìm</h2><span>${res.length} mẹo</span></div>`+(res.length?res.map(m=>card(m,q)).join(''):'<p class="empty">Không thấy mẹo nào có từ này.</p>')}
+ else if(tab==='luu'){h='<div class="ghead"><h2>Lưu ý khi học</h2></div>'+tips}
+ else{const g=G.find(x=>x.k===tab)||G[0];const [a,b]=cnt(g.k);h=`<div class="ghead"><h2>${g.t}</h2><span>${g.s} · thuộc ${a}/${b}</span></div>`+D.filter(m=>m.g===g.k).map(m=>card(m,'')).join('')}
+ $('list').innerHTML=h}
+function render(){renderTabs();renderList()}
+/* quiz */
+let qz={cur:null,shown:false,ok:0,no:0};
+function pool(){const left=D.filter(m=>!done[m.n]&&m.g!=='den');const src=left.length?left:D;const p=[];src.forEach(m=>m.r.forEach(r=>p.push({m,r})));return p}
+function next(){const p=pool();let c;do{c=p[Math.floor(Math.random()*p.length)]}while(p.length>1&&qz.cur&&c.r===qz.cur.r);qz.cur=c;qz.shown=false;renderQuiz()}
+function renderQuiz(){const c=qz.cur;if(!c)return;$('quiz').innerHTML=`<p class="score"><span>Nhớ ${qz.ok} · Chưa nhớ ${qz.no}</span><span>Ưu tiên mẹo chưa thuộc</span></p>
+<div class="fc"><div class="lab">Mẹo ${esc(c.m.n)} · ${esc(c.m.t)}</div><div class="cond">${esc(c.r[0])}</div>
+<div class="ans">${qz.shown?badge(c.r[1]):'<button class="reveal" id="rv">Chạm để xem đáp án</button>'}</div></div>
+${qz.shown?`<div class="fbs"><button class="fb no" id="fno">Chưa nhớ</button><button class="fb yes" id="fyes">Nhớ rồi</button></div>${c.m.x?`<p class="note" style="padding:12px 0 0">${esc(c.m.x)}</p>`:''}`:''}`}
+$('quiz').addEventListener('click',e=>{const id=e.target.id;if(id==='rv'){qz.shown=true;renderQuiz()}else if(id==='fyes'){qz.ok++;next()}else if(id==='fno'){qz.no++;next()}});
+$('qbtn').addEventListener('click',()=>{const on=document.body.classList.toggle('q');$('qbtn').textContent=on?'Xem mẹo':'Ôn nhanh';if(on)next();else render();window.scrollTo(0,0)});
+$('tabs').addEventListener('click',e=>{const b=e.target.closest('.tab');if(!b)return;tab=b.dataset.k;$('q').value='';save();render();window.scrollTo(0,0)});
+$('list').addEventListener('click',e=>{const b=e.target.closest('.chk');if(!b)return;const n=b.dataset.n;if(done[n])delete done[n];else done[n]=1;save();render()});
+$('q').addEventListener('input',renderList);
+document.addEventListener('keydown',e=>{if(!document.body.classList.contains('q'))return;if(e.key===' '||e.key==='Enter'){if(!qz.shown){e.preventDefault();qz.shown=true;renderQuiz()}}else if(qz.shown&&e.key==='ArrowRight'){qz.ok++;next()}else if(qz.shown&&e.key==='ArrowLeft'){qz.no++;next()}});
+if(!G.some(g=>g.k===tab))tab='chu';
+render();
+}
+</script>
+</body>
+</html>
