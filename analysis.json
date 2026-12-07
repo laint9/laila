@@ -2,20 +2,20 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "flat",
-      "headline": "Vàng thế giới đi ngang 0.00%",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.56%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới 0.00% so với phiên trước",
+          "title": "Vàng thế giới +0.56% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 17,25 triệu/lượng",
-          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 16,58 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,67 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -26,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-07",
-      "at": "2026-12-06T17:47:44.031Z",
-      "worldPrice": 3795.149902,
-      "worldPct": 0,
+      "at": "2026-12-07T00:06:28.835Z",
+      "worldPrice": 3816.409912,
+      "worldPct": 0.5601889398043589,
       "news": [
         {
-          "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Sun, 06 Dec 2026 16:14:51 GMT"
+          "title": "Giá vàng miếng, vàng nhẫn 9999 sáng ngày 7/12 tại SJC, Bảo Tín Mạnh Hải, DOJI, PNJ,...",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaEJKOEhQN0NPSUU2WmtIZFlFdFU2SGdlaE1BTWwzSExjVm5DeURIbGNOSlBYMGdrR2E1SmhmR2RDbnQ1VVRvdXB6VEFEWjY0RjlLTjhKMUlPazBvM2VlQ1hJYUVtRkZRaHcycTY1RXMyekpYcG1QQWRtYnRmY2FKdm1oMTBCTmUxSlZPbEN2R0J4M2M1UlVkUVZMTnUxSmYzS0hOdldjengxSjI1cVN6LTRBeTVJLXJLdVE?oc=5",
+          "source": "CafeF",
+          "date": "Sun, 06 Dec 2026 23:29:00 GMT"
         },
         {
-          "title": "Opinion | How the Fed’s Regulators Failed at Silicon Valley Bank",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcVRYNWpOa0R6MnlZNmYwZU9DQVhodThoa3h6WE80UW8xLWxDT0V6RkNnLWoyNk9hTUlleXVBLXFvQUdVYnFxZ0l3OHA2SU5mem1ETjhkUndXcmwwTndIMjhvOGZRaWI1cVdzc3ZhZnVJcjY3UUJzaDlfeVd6Nm5SSlFRcTNBQQ?oc=5",
-          "source": "WSJ",
-          "date": "Sun, 06 Dec 2026 16:13:00 GMT"
+          "title": "Stock Futures Edge Higher Ahead of Historic 23-Hour Trading Launch and Fed Week",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc2FoNzZob2otakc0d2hNS2ZwdW9FZEMzMGZVS0NhdUl3TEtORkJxYlVIdElDenlwMk4wV0V2eHFUOW1UV1Ywa2R4cnRvMlJmR1QtZlR0eGlrcUtXSFFLOUNfUFQzODE4NXFreGJVUVlLVHl6QTZ0SzhVSkw5MHAyT0tIMlpFb2xFdjZPZFA0eHkyRDV6QXQ1TQ?oc=5",
+          "source": "Barron's",
+          "date": "Sun, 06 Dec 2026 23:27:00 GMT"
         },
         {
-          "title": "Trump demands ’giant’ Fed rate cut, blames central bank for ’dead’ housing market",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQQUZTNlFwOG9RVU9BVVNzOGJ5OWpaeXQxelFuQW5WdkJnM2pWOVNLOE12SXhoZ2tMbnRWczBEaGc1R0dMN0g2S0diZEtqNFVPeTBRLUE4SUJsd0VWRHR0anIxSU9ONzNPVlNQR1dCc0RRazRhNGxFQzBKb3lKVjdyZm1uVU03UllCSzR2WnFDLWZyMzRqQ3lPZUdrN0JTemRXTUQ4elczTlQwMG5kYU9ManU5aURXM3ROQ0hLZkt3ZWFZbzJzX1pUaS16QXpTZw?oc=5",
-          "source": "Investing.com",
-          "date": "Sun, 06 Dec 2026 16:01:54 GMT"
+          "title": "Giá vàng hôm nay (7-12): Đi ngang",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5mR2d6MXg0Q1FQRmVOX0VPLU9oci0zdXl5akQ1RXNJWlZZWTI0cV9OS3gzME1uQmRYT3pYb1NBZC1HTS1Tdi1NVWxIdXRKQ2VVNDNQeFZ3bVllazRwUGdxZXpXNWpTbmE1ZXN6a0xadFBXYzk2eTc2RTB6M2FEVkE?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Sun, 06 Dec 2026 22:35:32 GMT"
         },
         {
-          "title": "“Expansionary Monetary Policy” Is a Mythical Keynesian Falsehood",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSEo3akRBU0YtUGlqeDJNWHV3bnVyZ19sbTVUSHpxbjYtQ3VHX0VQLXF4ZUJyanB4TTA5VEhibEVNdXY4THcxQkkzWjBMcE5ibk5aeDg4WXRXaFRGRm55cTVjekhZNzBLT3hfMm00V21GTW5kSERiekhBeUNrNGVnRkU3eVdSLXZ0d2Y1Q2d3ZEN0YnMzYVhsc2NWTmc?oc=5",
-          "source": "Yahoo Finance Singapore",
-          "date": "Sun, 06 Dec 2026 15:00:00 GMT"
+          "title": "Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa3VGWUJKYllqaDFkXzBuZFlYa2V3WXF2dzVhbUdnYzFNODluRlRJeG5McEhwaXFBajZkUWRhQWdVVWFZY1J3bnlZb2FKQmpfemFOczM4cU5LejdleWlvZFZ5bi1MTTgwY2lKQWZpblo2QWg5LTZ3WlNESnMyWUlEa0lncE5GVTZXRUZOaFYzOXBDVmYtX2d6eEFQcDY5MkcyM1VrMlBZRUJLUUxnRGlF?oc=5",
+          "source": "Bloomberg",
+          "date": "Sun, 06 Dec 2026 21:46:25 GMT"
         },
         {
-          "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOXJMUmFCdFJLQi1HZTFjbTYxdDV1UEpHa0F0NUN1S0FEaFdZTlR4NlJZTTJPZ2xUbTc2MGI2Y2c5WjN2WmNUYXhNVlA4WW4xc2JISHZjdkdtSWxkRHhKLXVrSkFUR2VuVHdrdHE5YnFfUHF6VnJiRnBpSFlOQlNJaW5UX1RQMktIellzR1FvcGN3Ry1Lb0lZRw?oc=5",
+          "title": "Chuyên gia nghiêng về kịch bản giá vàng đi lên tuần này",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0FhY290ODhDbDBrQ0diTkY0dzRIOHdvckN5dFRzOURhVFNrY0pZejdMTTFHWjItRE1EMWhpdFRpM0VLeTl0SW53NkRPamRiWDRsYWhNNlNiSzBldzhJTWpJbDgyZW5vTjJ0WmtYNlZKMmN6aWpoM0xCaXhPdE9tdlg2RzJSTWFaTndBbHJNbjg3N1Ux?oc=5",
+          "source": "VnExpress",
+          "date": "Sun, 06 Dec 2026 20:26:27 GMT"
+        },
+        {
+          "title": "Bitcoin Climbs 8% as Trump Calls for a “Giant” Rate Cut: Will the Fed Comply?",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPSkE4ODdNWlZTaGNSUVk2TGtlb2lQdHJFUHRDV1ZaNDBoWExtd1NSdGY4OWZseWs1VW1aVk5tT1NCZVpnZ1AtejlGTG1xOVNjQXJVOFhWeGEzMkpZZnNrU2psX2xCejFKTmNoRkNiMnFWcmxMZE5JbTdEOVI0N3VYWHBnVDVJdG51b2VFQWlWcTVKeWZxQ0Zhcw?oc=5",
           "source": "Yahoo Finance",
-          "date": "Sun, 06 Dec 2026 14:21:18 GMT"
+          "date": "Sun, 06 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "title": "Bond Traders Guessing Fed’s Path in 2027 Are Casting a Wide Net",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXVQeWtQVEJEWDYxcDlBMDZvZmFfOWxXZ3JrWEhnbVhuLVB3TzVIZU53YzRMQXVIcHZuV1l1ZVlHOUNXdjk4WW8tYWRhamlEM1VibzBQbVFyNWc2Qy1vOVJsaGlxTXE0OTdRaGp0U2tXYUdLM1JtRlBOclptYzVTazdYUUtPMW5BM2twSWlZR3dyNjVRVEpkeVV2V2ZKUDZZM2FCM3RsTm1tUmtLa09XNjZtaHk?oc=5",
+          "source": "Bloomberg",
+          "date": "Sun, 06 Dec 2026 19:53:07 GMT"
+        },
+        {
+          "title": "Investors expect the Fed to pencil in about 2 hikes for 2027 — more would be ‘a hawkish signal,’ a top economist says",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOEREbEV6N2w2Mm1ZYldqLU9jTzduNTlLSnpBNTlNV2taMUt1X3pFbzBWdUQ2eWl2MlVNV2s2bWpHdmROaFhqVGZSLTRIcUhQdzZvWnk3bEE4RkFFM2Y4eFlma25veWJ3aXZQZjdYUU01M05GM3pMOGVaTnFRS1MydE9ONzBIWmFQMGExNE9UV3dxVm5iOThuRDl3?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 06 Dec 2026 19:30:00 GMT"
+        },
+        {
+          "title": "ECB’s Moulin Says December Rate Hike ‘Probably Necessary’ as Inflation Persists",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR1R6d1hXZ2tUc0xvNVpGT1AxbVNjT0Fjb3pneWV5MURMTDdCY3JacVZtUnEtd0pnemRqSlNUNmlZU2JZaTdQelBpcEc4U09XUFpWdnhaSF84cjFlNnpJMFQ4SUpyUnFncWtncl82TEx1MTA2Q3A4eWZoY2J5VHVGalNBTlFiRUpYRTh5Sk5NN1FfV3ZPbmJPSU1aRGkxaGd4LVhZa1RscmlQZw?oc=5",
+          "source": "Bloomberg",
+          "date": "Sun, 06 Dec 2026 19:09:48 GMT"
+        },
+        {
+          "title": "Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMXR5MTBCM0V1R01QT3NrVFlySWczUmlUT1JNRV9BWG95UmFSMWVjM3dfTnV6WGNsQ1pheDR5SkdIZU5ZYVJXT3kySVp1T3FLWWxiRVB4cGFhSUltaDUyUnpoVkw2ekxqV21tZ2M4TXowVDRDZTdKdWJjaVZsQ25odm10RE5jS1AxeXRkalBsWldNV2VLenhBc1BUT1pDNzY4YXREaTBDXzBQLUlMTmRhSGVnd3plZU9faWc?oc=5",
+          "source": "Barron's",
+          "date": "Sun, 06 Dec 2026 19:00:00 GMT"
         },
         {
           "title": "Fed interest rate outlook set to test US stocks’ fragile rebound By Reuters",
           "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQ3oyU3hPOG53b0VXYmp6N05WbTJyd3QxcDRja0tvX09jdURjTjJMY1lMUVJoRU54cV9jYlhHTlhBQjl2MEZOZzNDR2RiMFRQbFhxVTBibjI1MXl2eVBGdDY5ak8wR013SDgyclpNcldLV1NkbWNuRW1fS1JuUnN4c3lSMDFxUjEteEt5U1B6VHJkdE5jWndrajlGcTR2RnZQbjNTbE94MDFpdEVGR3NVVzBfUURiQQ?oc=5",
           "source": "Investing.com",
-          "date": "Sun, 06 Dec 2026 14:04:30 GMT"
+          "date": "Sun, 06 Dec 2026 17:58:34 GMT"
         },
         {
-          "title": "Stocks face two big headaches: fresh AI doubts and the Fed’s next decision on interest rates",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNzdyVUk0TGxUQzZLUXRuSGh4MXZTY0dRWWJnZ0drVmp2RzBmaW13T214YTJaOURldEl1ci1faGRkWVFBNF82THFneG53ZF9oeV8wWHZYcVBrNmRLdTd3bzNOVDJmdWhtZEVkTno5b3o1ckdYMHd6NkFMNWQyLUJvajdPdHR6bDY3aTN1bmFQdW9ubzdiSTNFTXNOZmp0b04wR01PZXFnOFJQUGVwbjd3bkUzdlVPd2J1WDJxeFVGTk9xM0V2SzFNcFd3amZFUQ?oc=5",
-          "source": "MarketWatch",
-          "date": "Sun, 06 Dec 2026 14:00:00 GMT"
-        },
-        {
-          "title": "Opinion: U.S. dollar rally faces a major test as the Fed and a key inflation report loom",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMVk3VmNfMGUzLVVDdUhVV3ZrWU1PekFleWFRMEVoQkNQNThlaVVTbVRwdTJuUktPR3k2NEVkTC1CMlR1MG1Rc2NiNmVSX3VnNlk3WWZPTkswWVRlVFZfcHBzcWk2RGE3SVZNSG5zSXd4TlF6SVNuNUhLQk40Sk1qSzluUktQUnA2THdHQ2hhUDh3MVdublc1ME9HRmpDV2VkMEZDZ1RNVWRkWnhvNUdDOXBpR3N0ZHlXdHZIZ0VR?oc=5",
-          "source": "MarketWatch",
-          "date": "Sun, 06 Dec 2026 13:00:00 GMT"
-        },
-        {
-          "title": "US Unexpectedly Sheds 6,000 Jobs in November. Will the Fed Still Hike Rates Next Week?",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTR6YU80UTl3cjBGV1JuZEFPeE5zc0lOZEZaUlVJYzJ6RjFYOS1DLXJkOXotZGtQSmxDMmF0ZXdGYjlkM3g4dTN2T05XbnBNbkREMUJwRk5ZOE9GbkJaSF9rR3R6dmdDSGV5c0I2NWJJaEFrQ19DTVBoVDFnNXhqamVJRnhTN1JVLXVIT1VnZXV3dlV2S2Fr?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Sun, 06 Dec 2026 12:30:05 GMT"
-        },
-        {
-          "title": "Lực cầu châu Á dịp Tết 2027 có đủ sức đẩy giá vàng tăng?",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDdSTnQ3WmhpYy1weVpCb0V4RWtlSE5zdG5OWmh2TTlXTm45XzFUQlRDeTBTNkxpNG5KQ25jWXZmejdnR2tZZVdwYnVFU01nZVNvQzRzVFVGVVRZWERLeEdFVnFLMmVwY2lXRVhvRk1xWUE3aTRKNjZhZzZvaVQ0X1VBNHFUbFBCZjUtb2hneTFPcktx?oc=5",
-          "source": "Báo VietNamNet",
-          "date": "Sun, 06 Dec 2026 11:50:00 GMT"
-        },
-        {
-          "title": "A higher-stakes Fed meeting, chip earnings, and more Nvidia fallout: What to watch this week",
-          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQVFZnSEx4c21WLWxRX1RVLVpHekVoWDFEVGI1REMtdExWb0xvR0xURmtnc2U3eHViaUhUZWRLUktuU1Q5eE1OeWxDNjRUOFFGYVNkeTFMNTE5bGsyOW14RnU1dUZrS1ZzbGNGQUM1VVdLZkRzcnBnbnpyby1sUWpscG52SkdQQmozOW0wYmFuWmV4c0RLVW5HWmlYdXpXa05xNzY5a3plNmlRX2c2d0xoYV85ZzRjWVFVMmJlMFRhUnlSOWpyUmhvaGQ3WGYySFRpOXY5UmhHVjVFdEFLbGZj?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Sun, 06 Dec 2026 11:08:00 GMT"
-        },
-        {
-          "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 6/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải và Phú Quý",
-          "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNSTBkWEFueUZac3NvX3lrcUNscEUxX000eUFFRWVVSUViYzY4VklOUlNfODRSZXQ2ZW92MGdzRVVoajh5ZUNHdnhic2NTVUQ2ajJIWVBYOHduRk9GN2RoNzBFX05qTGJCbTEzSzJlOERpV2NadjNRYTNmM2pFUWpjLU5keFdKb2M3cHV2WEVUUjdYdFotRml2aHVKLUhqZkpqeXBqSkpJS3FwWkx2UFlYYTJkTXowQmRqa3o5WE91VU1TcXVhMmdvS1I0QlVuaEVQYkxQcnJIMFd2OThRNEdkeg?oc=5",
-          "source": "CafeF",
-          "date": "Sun, 06 Dec 2026 09:32:00 GMT"
+          "title": "Trump Demands Fed Make ‘Giant’ Rate Cut Ahead of Expected Hike",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcmxMaGNtWTMyVnNKamluNVRSd3JrSl9SOUtJSmVid2w3QXR0QmJXeDFKQVVnOWtkUnRpRktpWXdxWXBQRU1nUnBfSjMzMHJWVlZ2cDlUVElmQmVNT0gwajk4OElXeVBfd09Yb2FoMHBabHlNYm9XSXkxeU4yUzMzR1o4ZGxPSDZUcnMwdm13RWU5ZWdfajFfQV9BZWkzRlNqRWg5RnhKbjJhbFRsUlVvVQ?oc=5",
+          "source": "Bloomberg",
+          "date": "Sun, 06 Dec 2026 16:14:51 GMT"
         }
       ]
     },
