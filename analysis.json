@@ -2,6 +2,128 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.37%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.37% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Đồng USD (DXY) -0.16%",
+          "detail": "USD yếu đi khiến vàng rẻ hơn với người mua ngoài Mỹ, thường hỗ trợ giá vàng tăng.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá dầu WTI -6.54%",
+          "detail": "Dầu biến động mạnh làm thay đổi kỳ vọng lạm phát. Kỳ vọng lạm phát cao hơn thường có lợi cho vàng.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "Tỷ giá USD/VND (Vietcombank) +0.19%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 18,51 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,67 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-08",
+      "at": "2026-12-07T21:45:04.865Z",
+      "worldPrice": 3778.540039,
+      "worldPct": 0.37215904774300584,
+      "news": [
+        {
+          "title": "Wall Street drops as AI growth worries mount, Tesla tumbles",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSGpWN0Y1bUNFR3Y2RHEySTRFTy1JWEhVWmNXSTk2X1YtY2VXNmV5LWVMajJlNlFDQlFuQkU1Rkl1UmtEQW4zaGN0c2NDaVhHU3FfcXdhU01rSmxkQUd2ZG9xWmhhblAtWmV3c2xXczlmZ3hDQW42RWdlaW42SGVSQTRka0R6YlpQTlFKMklkV0RuM0JKMG51RHJZcXdYMGx0N3VfNFE1OUZRa3FxYkE?oc=5",
+          "source": "Reuters",
+          "date": "Mon, 07 Dec 2026 21:00:57 GMT"
+        },
+        {
+          "title": "Gold Declines as Traders Assess Fed’s Appetite for Rate Hikes",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZ0pDNmJrdVRNNlZUZTRNcGpzc2lKbHdpZmdjb3ZIWk51aEptdTZTNG5nT245UVk2a1BwOUNQMW5SUTI1WjBYelRVZ3NEYWMwYkx6WW8wZWhHNVhkR05Xd19RdXRXZmpYOHVvejhXclhoaTI5d0xhazM4Z3c3aTlOM2duQW5pMi1mbk5oNEF3UTJpWG5SbjllcmxEMHNWTnJwOUwtUGc0QnB0VTRQVTd3VzhB?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Mon, 07 Dec 2026 21:00:22 GMT"
+        },
+        {
+          "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBQcmJSeFRTVE1NQ08wOWFLcnlQcE92RjhCcnlGR2t6YjBiZEF1dGd6YVVzaHR0Z3g1VVBBY0JCWDN6NnZjTVJHRUlFaUdiMkY3NDA1SENlemZJY2VsSHhZd051djBha09lN2dGUW5RcUJkck1ta0VaWnNmNkzSAYIBQVVfeXFMT3JEQi1zV19nV00tVmxueERrTHhIYkJGSmlORWp5dXJJRDB3MExsMWFHLVRydUNIMjFtN0tyZHZUNVRUUXR3cG95Y2hMYlp2X05JaXhpczB0Q1JGYnkxSGtVMjRZenNpbVM4ZG5TOUt0WW9yUmh1RWxqQkJtaWswUVl5QQ?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 07 Dec 2026 20:42:19 GMT"
+        },
+        {
+          "title": "India’s RBI doubles down with 50bp hike to 6% as inflation breaks through the top of its target band",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbDBtM0NvOV9XRGxZN2VDazVvLUI4ak5tR2x3QVBGWThRYlgtTDdRT0U5SHRSMTk4YmNvdnZlaURKZVRsbzN2YnhkQ052LUlzS0JlZDhaOEJENkNfMzZMc0FnZFNwVTJveGxyX3g3eWhTdXFISUgwWkt2STAzMjB1MHYwdTRLUFBNZFpBYXVmZXVaN0hJMFBR?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 07 Dec 2026 19:36:34 GMT"
+        },
+        {
+          "title": "U.S. Treasury Yields Steady",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMXdabV9fcWZYV1ViekY4b0JzU0NobGVkSVNSNEJWTG5EX0RUaEo2ZFFQcHFVNmh3NDYweFJEUUY0T28wTlNTXzhQLXRDa2dsSGNNYWlJUG1WNlVQbnF6NnVjT3k2UTNQcVd2enZsYnpHbzVSOTVranBiODdOa2IwWVI0YzFQcnlUakNwcVFMTDVUVEpLN1VjejlVM0Zrczk0ODRFTVY0QUZJOGlkUGc?oc=5",
+          "source": "WSJ",
+          "date": "Mon, 07 Dec 2026 19:27:00 GMT"
+        },
+        {
+          "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU1g3SFRnd1hrTlpLT2NSb3dPdFVnTlRyc2FVdGx5dUc5Y1N2MTRLWk5iZDVnYlJQeXAzZm83UlhMbzdPX3k4ZUpfWmRGTmhrTVh1aWhrbDdwamtRelUtS29mSlBmU1Q2dFc4eG9yZ0RUVWtfalhUREY0cDVUM2Qyd3NkQklkNERmb1VXNk45TVZJdUtRZDFDWlhzTDJoSXRJ?oc=5",
+          "source": "Reuters",
+          "date": "Mon, 07 Dec 2026 19:12:22 GMT"
+        },
+        {
+          "title": "3 US Cyclical Stocks That Could Benefit If Fed Rate Cuts Slip Further",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPR1FkaTY2NzNHSDFwa3N6eUpMVmhBMXR4UVlYQVJjQ3lZUG02SUkyMlRmNEVFMnBGWDMxMGZLOHAxOGtGTm9HY1RQams4MGhCTTY0Z09GUGJqWmZzWDhLQnJyMVJZU1lVMmVCckR0d0tpUWh0X1g1X0w3Z3BSMm5rbHEwWDNEek1nYjV6SDVpRWctb1dkMFE?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 07 Dec 2026 19:10:33 GMT"
+        },
+        {
+          "title": "Fed will raise rates by 25 bps this week, says Jefferies’ Thomas Simons",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQb3I0VjktamlfVmpsUncxbjZpcEVDeXh2SVNfNEtNWnNBbW1ZWlNSNjJEekVfQU01YXhkVFZFVTM1b0dQSFJwbUNVeDNmaFpRN3NjbzY4bGtoVnpscXdvTi1nUlVHdi1OUi1NeHI0SVM3N0NKTGpmN0s5LWcyNHdFME1iaDhBaGNsUnNVNHc1VXlibDhsaGp3MncwV0ZIT01EdjlZSVpyd2F5YVV5ZWtsQTVjNA?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 07 Dec 2026 19:07:28 GMT"
+        },
+        {
+          "title": "Trump Blames the Fed for a Weak Housing Market. Does He Have a Point?",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVWFPYmdPNC1FaUxzdWRtV2dfemtMRXg4Sm0yR2UxMjI4YUJkZW9wcnFOZlBYUjhmeEUweHRSOGxCVXFUY2RvRW9WakJicHVBWWZfVEl1R1VNWlZob2R2NzE5NzdyZ2JIX3J6U1laYW83UklBZnFocE5CbG5aenlaVQ?oc=5",
+          "source": "Barron's",
+          "date": "Mon, 07 Dec 2026 18:54:00 GMT"
+        },
+        {
+          "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+          "source": "Reuters",
+          "date": "Mon, 07 Dec 2026 18:40:49 GMT"
+        },
+        {
+          "title": "Bond jitters ahead of the Fed: What’s the smart play for ETF investors?",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPc1JuTEwxYUFCTnBMUVhVbzFvQldKZmNpOC04d0VVamV4Qjh0LXZtWjViRlVBdU40TmpsQ2tMdlRqZ0FQS0lqZDN6OGU5bTBlLWpQUGk2M2NkR0RFMGVRS0NxM3NTUGU4RjVrVk5maWd6MU9oMmk2aHlSdkw2c2FXYnFwSG9VLUsyUV9IN2xmaFpaSlVrN3V5N092RVVZaU1obnlvcElYNUxMUVdBaV9Xc0Z3?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 07 Dec 2026 18:13:02 GMT"
+        },
+        {
+          "title": "New Zealand Set to Resume Raising Rates as Currency Languishes",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa0RJRG9nQ0xCdnRLRGlzQ0s5WnNPYXlEckpjYWFST1N4ZWFtUGE3TmlKLWU0d2EtVjlwaXZMcmdYdXRtdF9nUmRiNnZ1RERFLV9fOFdmcUZfTmYtZjllZjZSX2x5ekpiOVJnZ2VfRmU5b08yUThsYU91RDVBOGhTS3d3WGVFNzhfck1uOVhRWmlLUGx5WGhNZ3RtZWUxOXdENF9YOThsYklQZzJoeVJvaWJMQQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Mon, 07 Dec 2026 18:00:00 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "down",
       "headline": "Vàng thế giới giảm 0.64%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
