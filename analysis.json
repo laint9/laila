@@ -2,26 +2,32 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "flat",
-      "headline": "Vàng thế giới giảm 0.07%",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.63%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới -0.07% so với phiên trước",
+          "title": "Vàng thế giới +0.63% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
-          "kind": "su_that",
-          "title": "Tỷ giá USD/VND (Vietcombank) +0.11%",
-          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "kind": "nhan_dinh",
+          "title": "Chứng khoán Mỹ (S&P 500) -1.99%",
+          "detail": "Chứng khoán giảm mạnh thường kéo theo nhu cầu tài sản trú ẩn như vàng (nhưng đôi khi nhà đầu tư cũng bán vàng để bù lỗ).",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 17,26 triệu/lượng",
-          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 16,6 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 1,16 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá trong nước đi ngược thế giới",
+          "detail": "Khi giá SJC đi ngược thế giới, nguyên nhân thường nằm ở cung cầu nội địa, điều chỉnh của doanh nghiệp hoặc thông tin chính sách từ Ngân hàng Nhà nước.",
           "sources": []
         }
       ],
@@ -32,81 +38,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-09",
-      "at": "2026-12-08T19:46:06.615Z",
-      "worldPrice": 3770.47998,
-      "worldPct": -0.069174602249087,
+      "at": "2026-12-09T04:43:21.131Z",
+      "worldPrice": 3782.719971,
+      "worldPct": 0.6331598171815286,
       "news": [
         {
-          "title": "Watch Nvidia Rebounds as Fed Decision Looms",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMEkyR1EzTlB5YWhIbUxNa04tVGZrdF9CbU43SGpnbUhEdFJoMVh0d01BR3VYaWxqajF1aF9VUlgyRlpNd3llaVp0ODFJRWp1U0ItZHluYmpQZmE0anVPV2JxUWZWU01qWlV2TzlXOG84YnhsWndjVnJvSEhHMmZyaTBadFhNWmZqYWFDemhKTGQ4UQ?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Tue, 08 Dec 2026 19:38:53 GMT"
+          "title": "Giá vàng trong nước giảm 500.000 đồng, SJC về ngưỡng 136 triệu đồng Theo Vietstock",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNM3dnczhDbWlIYVVPYVpkNGlZMjU0Z29qRVpIYUFfWktUb2JtLW5aNWM5bFgybHJCOTc1dGMxUDNKeUFfUzVqai04N2s5bVVyalBGTDE5VFk3SzFESDJEZm9fanA3MmpMRE1lY1NWQTVzZGtaYWNnWFlkSDh4ZUY4bG9JNHBnWGxwVzJXTWJLby12cXF1bnhTb041Z0hPUHBxT3FlSUJ2b3Q2U2ZlUlZ5ZlBDZGVnOGtlejJMcA?oc=5",
+          "source": "Investing.com Việt Nam",
+          "date": "Wed, 09 Dec 2026 04:01:00 GMT"
         },
         {
-          "title": "Fed is \"blind\" to the job market and Warsh is \"playing with fire,\" former Dallas Fed adviser says",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdXR5ODE3aWE3SHZydjM2X3VvbU5sWURWTTZ5VlJua29ZQ2N0QVJBQmswWXJvZ0owOTNkM3prdUFRXzhxZ2hsUlJDcWlNbUx6dHEtMG0tNFlTU2ptek9EbFhDbW4tNDkwaFo4aGJBck8xb3hfdU5uX2N1UTI5Q0V5U1otQzdTbmQ5Z05uRXVUZFNhSTJ3YjhnZ2Z6c21CWFV4OUYwbnlNSEVidlFGaldRcEtsX2N0UFBoTkhlRA?oc=5",
+          "title": "Trump Demands Rate Cut in Reported Email Appeal to Fed Governors",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQenQyV2VXYnFzNFo3d1owNnlIYy15SEVsVlBHN2hRS2E2MVNRSnFSYk9WM2FMODNibk40WEJQTmpRdDIyckk1enRNVjQzaFlGcTF1TnRVRUhqRlJJVXNuZnRmeWEtNkEwQjBoUmozTDBZdXBIc21hTWtjTVVKU0JuaXZkMldoVUxrUmJfNGdBaFZHdUpLUkN0RzFvU29TR2FLc1JHcVBRMEpuWWlicDVaWQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Wed, 09 Dec 2026 03:58:00 GMT"
+        },
+        {
+          "title": "Indian shares inch higher ahead of Fed rate decision",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbV9YNjk5LUJQNVlwSEd6Q21NWkl4d3dsSDQyQW1RYV9YMng5YzVMM05tREphMWtlY3lKeFAyaXVfWjVDTF9Rd3dOMTZiVkZhNFV6dzJBQkpucmh4cFdGQ19KbE53dURqWWl2TWFLb2FHeTkxS2UyYklEd3NQVV9vd3dUUWZOaVV5dFFBY2pBWDBBNFR4bVNHdzBwanFWN0loUjFnR3RVcw?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 09 Dec 2026 03:57:04 GMT"
+        },
+        {
+          "title": "New Zealand Resumes Raising Rates to Combat Inflation Pressures",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTEhqQnhJT2xhbmFJbGplTFBDaHNFelBMUGJrR28yM2NhOGRIdXkzSGR1NDBwWHVWSmRIMXRSeVFJNmVjWWtpT1pCUkVXYTN5Q3luSHNTbjlLQU5VVVJHbk5hSEdTMVAxb2lNWE5wUWppOFRnVFNVRjc0UmdtT21CbXprcWt2dU1YYlBWSmQ4THRMQ2tuUzVweEtSc1loVk1VNTZQSlB4R0EwbWNiRUdDT1ZjOXg?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Wed, 09 Dec 2026 03:56:15 GMT"
+        },
+        {
+          "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVFnS2x4UkhvMFVoM3Exc2FmS19DaURtYmc1dXdOTUU3eXczcm1pYVJVSXI0Wk53N0sweHhYWW41dUhjdmNDVGtGeS1lV0Mxc192c1VFRDlBSl9lMGZWbW9Ob2ZaWmk2Y0txVzVKX1dXTjhwd3RKWFpLMlNRWVo5ZVg1OHNILW05RE1RWEU1OFRwUUU?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Wed, 09 Dec 2026 03:52:00 GMT"
+        },
+        {
+          "title": "Bitcoin steadies at $47k with Fed rate hike in focus; GameStop dumps all its coins",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONF9aamFwT0ZobmJuOXNDTHkwV3k3LXJuTWd4TlVrVXFicmFSYnpFeXdzWmtQYlFHajFiMUlrMjhBcUpKVXRmY3hBV21fMG9YeTlucThrcFhSaTZVVF9ibXBQU3hUYW5MMzA0R2RyT0tOOVExVG1xX01Bc1NFU2I0UVRRQTQxcW9Sb3dXaG5LUDdDSnp3UWJZTmRn?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Wed, 09 Dec 2026 03:44:00 GMT"
+        },
+        {
+          "title": "Giá vàng giảm 1 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53czQ4WHRRRUEwdkFpLW14dzVqTWhPb25YTTdLYzhLQkltMDNjNGZwYlZwZzRDQk1KU2tTMEg1bndveFl6bU1IUzZYZG0tNGQwczNGWUxZYkM0Q3VKVjV3eno2Y05LLWdGWS1UYlZucTd5c0JjUTNGZnFjb18?oc=5",
+          "source": "CafeF",
+          "date": "Wed, 09 Dec 2026 03:29:00 GMT"
+        },
+        {
+          "title": "China’s Producer Inflation Cools for First Time in Four Months",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkVVcUFhY2hkU1JUdWkzSmZZam9FeGxKb0huZWN5ZjZpd21oMXlBYlVPOUg4Qk5OdHZXZDI4WS1YSm9wRjQxUHpFYWRBc3g1YVNTWU5NdFZ5bGIyZmx6TVVMOW9IOEdHb1NDeDZtWjY3S2RqUG01SkZmaUk1VEVVTHBrMUJ4REpLb01NRENnOGRTcVpuTXlvTWE0MS1sYmRIVnJab191U0gwNGREUkpyN0ZVMA?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Wed, 09 Dec 2026 03:28:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng SJC đắt hơn thế giới gần 18 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN1lwaUlVVXBHbWJmNmxVNGNKMTBjdjB5M0lQSU1pT0pQcFA4RHBOa0pxZG1QdDkzMVVZazN3aHU5M04tS09WeVFDYTZVRFVDMWQ2U2FIdGgwRUNjT2pnY1E1N3ZyNU4wWUc3Wk5pVm84eGYwQjEzam1xX25ucnJiVkxySzg0X3VKSk96Uk9JNnFXcGFNb0MwMk1KdVdQMXVnMVZKazlLc2ViZDVVbEp1cnlESQ?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Wed, 09 Dec 2026 03:05:10 GMT"
+        },
+        {
+          "title": "A money-supply model says gold and silver still trade below fair value",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNXy1ITDlTSF9OVmxhSGRicmJFZnBCNnU1d0RtckFhZHpqd0dwX29TM2NLZHR6LVlTR05zZjBJYS1OclJtYmdDZUxYVjlfdVhLbldlZlhLU0ppRDBWRGxQVEExYlNRVUtTTjRHSWFGSFpXcmQ2dnhfcXI1ZFRPLVBjX2lsNjRkSHRDa205ZGtYWng1N242cHNGbXpUaDJzRVpuMF9EZlp2VlR6YU5YU3c?oc=5",
           "source": "Kitco",
-          "date": "Tue, 08 Dec 2026 19:18:31 GMT"
+          "date": "Wed, 09 Dec 2026 03:03:26 GMT"
         },
         {
-          "title": "Fed's final interest rate hike of year may be last we see for a while: Morgan Stanley's Lisa Shalett",
-          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxORmtsb2hWMzZOd3pDcldDalRMTmp3aTRKRjZaWWo0Slo3R2VMMFVDbC1ObktUR2dSN25BMG5GWG84OTdQQWxEZkF4TDM5eUcwZ2JpUnlpTHJZSHV2X0E2Ym9EWmFPU3YxVC1TUTJGaWtYS0lObnRLVXRuSWMyczA5TlFiZEJ6Y0dhODBlSTA0cHZWejNETmc0WFBObDlraWxFS3ZoR2I4MDc1UzhpQTN4dm9kc2JjSzRGZG5PVG1zWFM4UFZmQ2kzMTlhbFZOa21taXFJNmV4Yw?oc=5",
+          "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5BRUstVHctSk5KTGNkMEpFSGZ4c05kSm5KQUNXSU5Fc3B3X3RyNWRkbDZ0N1g0bWZ2NVdmY19DYjNHa0xROWs2eVlZUVA3Z3hadm1PMTRzRHhXQnJPSkN2NHpBRmtRQl90Q2NDSlNVY1FFMjJOZkd1MXpVYUZoM03SAYQBQVVfeXFMTVhDMy1Uck9JQmpjdmhWUXVINGo5d3ZrbFdPQWE3UHAyaXlTcEc2bTRKanlHNWgzemQwQWZtblFGWXhtSmF0emNqcHpzd042d1dlUE5GOVdSS1pzdDRRdUMwRm1Pall5QlNEQ0JQUjdIbnNkMGF6MjQ0cTNRdWxsNVpxX0VG?oc=5",
           "source": "CNBC",
-          "date": "Tue, 08 Dec 2026 19:11:35 GMT"
+          "date": "Wed, 09 Dec 2026 02:55:00 GMT"
         },
         {
-          "title": "Opinion: 4 reasons why inflation may have peaked",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNSUNKOWVGLU5XZXNNbWxXZnVSTi1yMDlHMjIzT3NXMWI1XzM3dUdvVUpLbUhpNmlGU2dGT2Z3bEFEV1FUaDhkVlp1dWVHbmlUR0tVRnNvd1dmcFhOYjV6TEE2b1dJd2tTT0JHOF9ZR3piSkpxYkFiZFYtVTN6ZTJ0STRPZVg4azlqbXc?oc=5",
-          "source": "MarketWatch",
-          "date": "Tue, 08 Dec 2026 19:05:00 GMT"
-        },
-        {
-          "title": "Pressure building for AI limitations, December Fed Rate decision looms, divergence inside Nvidia",
-          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQUlVIWGljTERPak9SWENMTi13OWxfVDZJR0RYZzRSY0lxZVl0ODl2dkZyVWZqbnExN1Z3ZUhsX1pCWHlWZFF1UVZGZlRqbkE1RUp2Z0l2cXpoWXF5d2ZGVFhxRmJWN0V5SUwxTU96TXdHR2tNT3dvR1ozZWJrTDE2SGQwdGdwSllhSW00STAyWUJDZE1ieVNsa01TcWpvVFJrbzhYMHdVVk1TVVVZTzlEM2JnTmdBM2hvWnNtS0xaRThMSVBPVUJXaEQ4Q3lCREJzWldyYzMxRHA?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Tue, 08 Dec 2026 18:53:08 GMT"
-        },
-        {
-          "title": "European markets close weak ahead of Fed rate decision",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUXlEX0t5dlBGbmpjZWFQclRIeUhaRFNGeDVQTkh6LVhjOVp6Nm51czFyQjhiaEcwTU0yWWFVLS1DTjB3QWgwV0syVENtNW1Xd0V4aFhsVEdaVS1SYW5WZkxoY19FWUZrLWJWM0N5SEVtelg4dTlibS1Bd3ZPODBWT05hUUVIeEd0NUtzLVB2Y2xEVUFhY3UteWRrcnQ2YlpFSzJSb2RtZDg?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Tue, 08 Dec 2026 18:48:19 GMT"
-        },
-        {
-          "title": "US Stock Futures Rise as Nvidia Gains After Four-Day Rout",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVTkzNGdHTEhpeXlZQVhRZlp5TGtNRjZpZWFDcW1kaHcwZlROTVBSUjBqb0xYRGZwaUN2ZHpzVXF0NUtRYkRsaUt2RGxDTVZoSFFJVXFIUnVwZU5rM09jUkJSWUV4WUNJZzhBMU1PZ1hhdXdWV1FpbXhLOXltR2MzT2NRd09QT1BfWjNjVDVuWVRDSmFfQ21oeWhSbnkwVnR1bGlaSHFhZGVPcFJs?oc=5",
+          "title": "Copper Rises as Market Eyes Demand Signals From Fed Meeting",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcVVGNXJ5ajZTU2tRLXNHczJCUGpTVW5mazVtYUxETFluTk01N2x1Q0JIVFhISlp6ak8wRFRiN1M3TGtuRjdUczhvWjZfaGdBTUFHRDVGVmFCMDdaMFBvN0xZQTBHZ2JEeHFHYVdpZXdNOTdpcGIyUk8wSFp3LWhneWV1SkxnWk00dFNTYndINUdHLWNKWE1GYV9aUTdEU3VuUzB3UW9xaHlWdEtZWE5B?oc=5",
           "source": "Bloomberg.com",
-          "date": "Tue, 08 Dec 2026 18:41:14 GMT"
-        },
-        {
-          "title": "Why markets really need to hear some 'normie Fed talk' from Kevin Warsh",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQkNCeUpRMnBCNFNiWFM5UkV5S0N5MHo0NUtMNlpIZkRkLUJPUGhPQ0NrQ3lHbU5VQ2lUZnlJWW9mQWNYRGsxVVkwaE5FNmJHdi00eEFYTVcyQzFsRGxURHdCbkRIWS1iUUtKbzMzZFB3VGVYVlphZjMwYW50YnZHZmV3WG1qR2M3RXhzWTFQTUY5eU9PUFBJOS1MUTZLbmp4SWZJV2wyUm44dXJ0WVFCU3FtVlRsVUk?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Tue, 08 Dec 2026 18:40:19 GMT"
-        },
-        {
-          "title": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYWJnNzRORjZIRURteHRYMS1zUThlOVg3aFFVVTFiUmtSWW1faHJWNC1HbFVndW9CelVJVTFPeW10Nk9LQV9wb1pmWXh2TjQ4aFFlbEg2X21mcW9WeXB4VWtRcmNDTlptNHlIdk02UzdXSTVlUTRrUlNwcGVPTWJXMHA3cGF0V2Y3M2VGYjhESS1oUWUzc2FRT3JYM1FxalNmMjNiTXNQUUh6VDlhSGhZSXZSNGI?oc=5",
-          "source": "Reuters",
-          "date": "Tue, 08 Dec 2026 18:16:49 GMT"
-        },
-        {
-          "title": "The Fed has to hike rates tomorrow and they'll need three more in 2027: Wells Fargo's Christopher",
-          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWVlkSDF2dnpMU1Zvd1ZfemFGTXcwWHQzclRwNURWdFFnWHFmQ0g1NmtpZVhWd3Yyak56b1dOV0xVWklYYVdjU2FpQS1MbS1rb3pkNXdFcDFsVDBkRF9LYWFZbTA5dWR1dTZLdm55MDJsZklET1J5TFY4TGJFMXdtU1dHZXFoc0QtcXk4ZE15WDdiYUhHS1BMODN5MFI1WUZWX2xDVDYwcU1md01NamFGbVJsVGFSbVdndTFHa1AwQWdpUGR6OWhFOHg3aXcxTDd6MHBv?oc=5",
-          "source": "CNBC",
-          "date": "Tue, 08 Dec 2026 18:14:58 GMT"
-        },
-        {
-          "title": "Ahead of Nigeria vote, Obi pledges to slash deficits and inflation in one-term presidency",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPT1I5OFJzcmhlSTlGeTJacmRvX0JMZ1FsQ29Bd05ybUppTkRvZWp0RVNFYkoyaWdJQTVwc2RYbUQ3Vm0yZ21FOTF5Z3BGM3g0WU91SWh3SGN2VkZlUHF0YnZCb1VHMkVDa3RmQy1KMGZpNkRTT1F4R05zVXh5RDlvTTVOMjk1Q3FmbFhJRnl2b1owajRMcnhBQjFYUmNHSjEtblZpSGJJekJIWVo2QWdoMkhud2h4SVNMWUNBZmY1ZXF6Zw?oc=5",
-          "source": "Reuters",
-          "date": "Tue, 08 Dec 2026 17:57:30 GMT"
-        },
-        {
-          "title": "Fed interest rate hike anticipated with inflation remaining stubbornly persistent",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
-          "source": "AP News",
-          "date": "Tue, 08 Dec 2026 17:44:00 GMT"
+          "date": "Wed, 09 Dec 2026 02:35:00 GMT"
         }
       ]
     },
