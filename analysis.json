@@ -2,6 +2,116 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "flat",
+      "headline": "Vàng thế giới tăng 0.12%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.12% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "Tỷ giá USD/VND (Vietcombank) -0.15%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 16,81 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-10",
+      "at": "2026-12-09T18:50:00.030Z",
+      "worldPrice": 3781.860107,
+      "worldPct": 0.12284449939373855,
+      "news": [
+        {
+          "title": "Wall Street steadies before Fed; chips offset tech weakness",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 09 Dec 2026 18:21:02 GMT"
+        },
+        {
+          "title": "We all know the Fed will raise interest rates 25 bps, says Harris Financial's Jamie Cox",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcWF1QW1RZnhnem1zYXNTOFh5SHNBbFJOVjI4OFJncFBDZlVOd2poek1pY3o3QUwzM3k5eG8zeEFEd01fRC0xQXRDRWxfRGpNSHpxd2R4NGVleXdkQ1F3bWRqbUtrR0I2ZTR5VFdqMlFxa0dtb2o1eXNlUVpQazJXYmk5RDhGRVFaZGVEeGVqMFM0aExWbEZjYUU1VFRLT3pCMk1Tb3Rpb18xSzlRZVA4bXhNcHZzdDhvcGJWbS00T1pDS0RzMXI4?oc=5",
+          "source": "CNBC",
+          "date": "Wed, 09 Dec 2026 18:18:43 GMT"
+        },
+        {
+          "title": "Countdown to Fed decision: What you need to know",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQXpqa2xvZEFCQmhhOTRKX09NLTBId1QySV9xM2YwT25WWENBWG52ckRGd3BWTTN2OVJuX1VoZ2d5TzJZOFBFZzFNd3hxaGVJMjBycFlNbVdyUk53XzVKTWlNRFNsVjd1ODF5eXJNWUJibnNxNVFuYTZONGxIU3NlbXV0eWtZX0djOTc1cG9XMnhtZlZM?oc=5",
+          "source": "CNBC",
+          "date": "Wed, 09 Dec 2026 18:13:20 GMT"
+        },
+        {
+          "title": "Major U.S. Stock Indexes Down Ahead of Fed Decision",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSmJNSkltc05lVDFIUTh3bkEzR0U0ZXpCTFlUcmxqeTdfbl9fQkVEcGo1US1KMm0xclBwQzRZWktSMk54Sk9nNEI1UGZlYldJUHg0SXdiajV4TjY0Ty1zQTdSQTdlMnZhNUs2eGhLQnZvV05IQUFxWWxZek95U0tPUEc3ZDV6ZFg4cEQ2VU42a3RWdjNXdEZjQUExYw?oc=5",
+          "source": "WSJ",
+          "date": "Wed, 09 Dec 2026 18:01:02 GMT"
+        },
+        {
+          "title": "Bitcoin vs. gold: When encryption risk becomes investment risk",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdFVuQk1QWk1VMmVMd1RCQVFyTTBSdUJwczljNGhzcE93cGVETmI4VGcwckd1X0Z0bEhkTDNLbUVfNFJxVmRzbEFPeURRbGdPdGs5Wi1QaUdheloxQWQ2Y3dobUd6T3pzcGlsa3JtX3N3WEZSb3pRZWhVRUN0SjRnT2ticEZXWEJaOXZBbWZTck9ncXFCTTFJbmoxcUdQOFpwMC0w?oc=5",
+          "source": "Kitco",
+          "date": "Wed, 09 Dec 2026 18:00:25 GMT"
+        },
+        {
+          "title": "Gaming out the Fed's next move: The Investment Committee weighs in",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSHJjUUNBXzhWcXBjc1JTRlNPVGpHS1Flajdfb0pqUUF3azYxRVhhWXFXS0JJQ19pMFIwU0Z5TDdVM3FfM3UxMXJuenZNYlU2dUZoX1lncU1WRGJJTFFfT3VHOFBFUER1LWdENWFoN01nV01EOXV4NjVFTUY4OFhWLUFTQzFMYksxeGRpbzYyMjlvWl9qV2F3azdXZndadzEtQWh6X3REQi05Rnc?oc=5",
+          "source": "CNBC",
+          "date": "Wed, 09 Dec 2026 17:46:22 GMT"
+        },
+        {
+          "title": "Gold Gains Ahead Of Fed Rate Decision — Strategist Says It’s Making Him ‘A Little Nervous’",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUTJUVThJZndjaFdBNS11b0xxZlVFNW43ZlFkZWZVTWUyWFhoMkNOWEl4NnB5Ulh5dWVPRzRQWXBQeHl2WkJ5d0lEcmNSc3hmbnlua1ZWbVlqUzEzaHh3ZFd4Y3FBNXI3YkNMeUZwN1JTMTNINWF0WnRlNDc1SjlVZUJzc1BUTkxGNTJNc05jdGZRbVVha0hHQXExdw?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Wed, 09 Dec 2026 17:31:51 GMT"
+        },
+        {
+          "title": "Stocks near flat, US yields ease ahead of Fed",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPa1pEQXRRWEVodDc3WlRrYVQ4YnZrcWoyd2tMYW1CYXdiZklmVEVEVU9QdjRZM01xbnA2VjNmLWhRQkFFeTBxaFBoVXdadlgxS0RwYk5ZSjZoX0FKU0c0dGpFRGF1MkExNXg2d25XWTBwU1RGSi1tX1J4azllVWVsb01sUQ?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 09 Dec 2026 17:26:44 GMT"
+        },
+        {
+          "title": "Dollar steadies ahead of expected Fed hike",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 09 Dec 2026 17:14:44 GMT"
+        },
+        {
+          "title": "It will take some time for inflation to diminish, says former Minneapolis Fed president Gary Stern",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPbzY2QnhGRzNtTWl5eV9zUWpCWHRPOThjN05PN0c5TDFFZkpNU1FXSE8zd1lFeHF1NjFaamIzUS14aXJfQ0VuNmVtbXZ4UFZMSHdtQjVMdVZtcmpnRldaTVM2N1BaLWJtQm0yRnZfMTZJQ19md0pPcXZCWllQNnVFbnJFN3FSbm50OGdsZGE1bkhZSlUyWFNuYXphOWdUWG9EbFdMcWtGQlE1cjZHT2cxTEt4UlBHQUxudk1uTThKRi1zUHdCTEkySmVrRGFNbGZMVUtaSVVCdw?oc=5",
+          "source": "CNBC",
+          "date": "Wed, 09 Dec 2026 17:10:37 GMT"
+        },
+        {
+          "title": "Jim Cramer Says the Fed’s Rate Hike Is “Not Going to Work”",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMjd4ZEN4X0F6dkdlNkJBajFtT1FROVVDTXhoN3Fma0ZCbV9sSFlFaVA0dTZwWG5obFVkOUxzVE5VdDVXWTRrLTVwOTVKZzQ4b0pPNV9GSmJkWnF3QkJUVElac0R0R2g5bVlIRTdMNWpSOFVxM3FNRVBhNzd5MTZuRTc4aVF0SHVrM3BEdWtCWldBUWc?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Wed, 09 Dec 2026 17:07:03 GMT"
+        },
+        {
+          "title": "Bank of Canada Raises Policy Rate to 2.75% to Curb Inflation Risks",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMW1mT2RSLVZ0VlB2NTY0MUxBa0c2VFJNMHp0RXRCSDN6OGU1S3BCMXVHMnh5YXlrUGZ0NHBrbVhlM3Bjd3hPai0xTTlpV25XbXZIYUEtbnh5dGhxOFJkUzMtQkdMaVFCcDU0NVpwdUpjZld3eENGMHhnV0hlWW5ScTZKTGducUpCSVVlbFM0X0FxeVEzc2s0dmx3cWc1QnlfR0loQ2E3S0dacmlVUXpDbUtQZXo?oc=5",
+          "source": "WSJ",
+          "date": "Wed, 09 Dec 2026 17:07:00 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "up",
       "headline": "Vàng thế giới tăng 0.63%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
