@@ -2,6 +2,110 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "down",
+      "headline": "Vàng thế giới giảm 0.69%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.69% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 21,05 triệu/lượng",
+          "detail": "Chênh lệch nới rộng 0,71 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-11",
+      "at": "2026-12-11T01:57:18.315Z",
+      "worldPrice": 3657.629883,
+      "worldPct": -0.6864169094547462,
+      "news": [
+        {
+          "title": "Giá vàng hôm nay 11.12.2026: Bốc hơi 1,2 triệu đồng sau một đêm",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMEEyMDBRUWhHbVJMcU5rNHZuNzZ0WWhNZkxaT2hwQU9neGhyNnQweTNFaHJWdkFLNHBEelZDWUVvU2swNzJxY1RFa2pjbk5jSTN6SDFFTlFRXzM4SW9mTEFTN3lrbENjdTZlZENXYjBBTWhOdVUyUzYwd0puS1EwRDVEZXYtUE9GdS1BWG9ILWZCSzZ6NFlNai0xZ0ZKRUZMZnZidTd3?oc=5",
+          "source": "Thanh Niên",
+          "date": "Fri, 11 Dec 2026 01:51:00 GMT"
+        },
+        {
+          "title": "Giá vàng tiếp tục giảm, giao dịch dưới mức 3.700 USD/ounce",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQTRDYW5UdG8tUi12SklLYUI0MkZTOHZZMTZ6VFBIVk9VNDJ5SzFFeTV5R0lST3ZIaVN0ek9JZDhLZEJVby1QSFoybFlfT3F2bzh5VTJUQ2lHV21vY0tGTm5SR2FYTVFKX3BYYmlhcGFvaUZxZHY5UlhwR0xLM1MxdHNPa0JrNDdM?oc=5",
+          "source": "Bloomberg Businessweek Vietnam",
+          "date": "Fri, 11 Dec 2026 01:45:00 GMT"
+        },
+        {
+          "title": "Nghịch lý của thứ tài sản trú ẩn hàng nghìn năm tuổi: Giá vàng càng chịu sức ép khi Fed tiếp tục siết chặt chính sách tiền tệ",
+          "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPVlRRcUw1anVTd0k3alI3SHVBQjN0VW5sV3ZkeTBrZjEyVWd5WGIxNlBxQ3ZyRmp2cVpqanVfM3hTV2pVM3ozWnF6YkJSY0RITXU1WTd6S1RTUGNRWTV0b3JLZEVuZXYyOGlEWkE4LW9NWk9Zb0oySktMblAzc3g0MHhYcnpuT1JlUk93NHBpS3pZY255RzI5enZPaUY0YUp6WFJJenpNUmFObzFMeEowRUtibWl2UU81M3JwaXBLSkFYbEM0RzBZdVdmdF9NY2tKN2pxcHlyQTMyMUdyNDA3SUtrbTZXZUtBUlQxZWxrbUdGdUctWk1N?oc=5",
+          "source": "CafeF",
+          "date": "Fri, 11 Dec 2026 01:18:00 GMT"
+        },
+        {
+          "title": "Giá vàng thế giới mất mốc 3.700 USD/oz trước sức ép từ đồng USD",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdVdnclVWLTRSZ0NSc2N0Q0pDd0tVN3oyTHJVRVE3Q2JVT2t1cTNxNGppZmlZUm4xaGN2ZTNvMHAySTQzXzFua1Z0eEZmY0tnNnVxM2d3TjNQXzNVRm1FTDFaaWN3NWhiZ0Y0OGV4elJsUWVsUmYwb0lpQzNpeGlUdGpRS3dWUkUtUGtyMll5U3JRYU9FWVBvWW9jNXlGUFVjQWc?oc=5",
+          "source": "Thời Báo Ngân Hàng",
+          "date": "Fri, 11 Dec 2026 01:05:09 GMT"
+        },
+        {
+          "title": "Cú trượt mạnh của giá vàng thế giới",
+          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEQm1lSjR1ZEZacUxITWZ2cHlmTUNJeC1mSF9nQU1mSVVUUzVzSnNfdnBUR1RFMWNDMWN1LU5iMk1NUkVSd25WdWlUaFVYTjFjYUJyczhrdVU5VjQ5dXF0bkhuS3BPdVRRbWVlMzZPNG1yQkJWeld4Mw?oc=5",
+          "source": "Znews",
+          "date": "Fri, 11 Dec 2026 01:00:47 GMT"
+        },
+        {
+          "title": "Gold prices extend losses as sticky U.S. inflation strengthens Fed hike bets",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOVhsa1RHZDVtdEs1bG5RNGFXREozQnVxTmRCUVUxUncyYkcwVDZHMC0tQi1HWE1kaXVWdDRIQVdwTTFueW5EMTloa2RvSTZBOXBEMmhkcjV4UGxHa2FrUnZHTlE1YWJLSjVrcUJoTXBKUDZ1cU1qQzFNV2gzVU9QTXA5UVducThpalZXempXZjliSkwwOGdEYmpqUXFQYkl5NGtSemNndVBiVUxYMEg4WXFTRi1yem1GRmgzNUFCZFo3RHdoOUc2T2k1TQ?oc=5",
+          "source": "Investing.com",
+          "date": "Fri, 11 Dec 2026 00:59:25 GMT"
+        },
+        {
+          "title": "Giá vàng “bốc hơi” gần 150 USD/oz vì mối lo lãi suất cao hơn lâu hơn",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYjRPMnNQb3pJQ3d6Q1M5MzdOQXpzT0I0Z1BUZHM4S19jQnBaWExNN1FlUGtBQk1XRkJSMnpfY3IwREVKRXRUanhncXk5cFFjaWF5OVc5OThsRFhnYUFzVDM4MlhMZ1RhR2xSNFFLcXJOM1lkVk5GWEE3TXY3eVZGWmVYY1RnZFJ4N0xSdVdiMGJLWDVS?oc=5",
+          "source": "VnEconomy",
+          "date": "Fri, 11 Dec 2026 00:49:12 GMT"
+        },
+        {
+          "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+          "source": "Bloomberg",
+          "date": "Fri, 11 Dec 2026 00:45:00 GMT"
+        },
+        {
+          "title": "Wall St tumbles around 3% as AI fears jolt tech, more rate hikes seen",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWDdDZ2hodmNZQ3dVQmVNajJUalNUekI1anpPUUJhZDg2aENDRUl6dXVZVjAwemhDT0pBVUhiU0JZQ1VTVGdyeTV3bThRbk1ZLVBPMndZM3JTUWtzUllOZWVzb091V3Vwem5sSFN0LU5oSkJFME83TGQwUElITmlWcHgyUE1DSFROZllqd1d5OFJMVnJERmtQczkwWFp5VVVqUjVYVGV3Y29yQQ?oc=5",
+          "source": "Reuters",
+          "date": "Fri, 11 Dec 2026 00:32:15 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 11-12: Vàng thế giới giảm mạnh nhất trong hơn một tháng, SJC vẫn 136,5 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNb3lCSHlaMUc2WDEyRnE3OVBmQ1RYS1UwbC1JVXhBVnBGdVF3WmR4MW5IdmpNSXcxdTRNMFk5ZWtCd3lkaVE3UU5RbFp5M2FEdUNLVURWV3JXdm8zZzJMRWxrY0lsTFBRdEt1TnAxUGE2U3R6SjFIYWJXcjM2dWc2dnpQODZmUndqXzgxYkMtbG5oZnhTdGdsX0ZoS1F3MXFKTm9oZ3Z4OEtBZEE0ckZRbThpU0N4SlR4OFRob1BQV3ZOWnJzVkZ1dnFRRGpMc3RJWEQ5ZFlmQk9KVGc?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Fri, 11 Dec 2026 00:29:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay ngày 11/12: Vàng, chứng khoán Mỹ cùng bị bán tháo",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1zcUVPWkRYZW0wb3hQd2stX0E2d1d3YXhQMEYyd2ctUU5QOWVTaDZVbkhvQ1dNcG5UU3BGclIyQjZ3QWhFbGxKdENYQ2t4OFhobEcxd0ZnT3JPcjM0ZkMwUW9IQXo5azdkTm0tY2g5UW9FQjhoMzNzMTdPRQ?oc=5",
+          "source": "VnExpress",
+          "date": "Fri, 11 Dec 2026 00:26:09 GMT"
+        },
+        {
+          "title": "TSX tumbles more than 800 points as tech shares retreat and gold prices slide By Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOEwwdDB5MWgwaUNNTjlOZmlxRlBla2lRTWtIN0FxMVJPeWxSOVdjSkVkT0NNTW9uRWhCSVdpX3Z6bEFNdndUZU5mZ3NKYlZsRnhqRG1oQTJsR1NZWldoUC1BSE13NXV2ZHJSQXJMSFVpYTRGSWtsWjVBUzJkdEQ1aW16eUFlNkt5WmVQb3BqTkJEMXlacXpjWVF3SXNIY3k2QUp3Wk1lTGg?oc=5",
+          "source": "Investing.com South Africa",
+          "date": "Fri, 11 Dec 2026 00:22:30 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "flat",
       "headline": "Vàng thế giới tăng 0.12%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
