@@ -2,6 +2,128 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.20%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.20% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Đồng USD (DXY) +0.86%",
+          "detail": "USD mạnh lên làm vàng đắt hơn với người mua dùng tiền tệ khác, thường gây áp lực giảm lên giá vàng.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "Tỷ giá USD/VND (Vietcombank) +0.27%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 17,55 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 1,75 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá trong nước đi ngược thế giới",
+          "detail": "Khi giá SJC đi ngược thế giới, nguyên nhân thường nằm ở cung cầu nội địa, điều chỉnh của doanh nghiệp hoặc thông tin chính sách từ Ngân hàng Nhà nước.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-12",
+      "at": "2026-12-11T18:00:08.504Z",
+      "worldPrice": 3720.570068,
+      "worldPct": 0.20226088455344238,
+      "news": [
+        {
+          "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbE9EalBwZmJGdDZmaUs4dWFYcWFqM2pQLTJXaXVrV3JYSTNHb01ULTZoRTA3MmwyU282cUR6YnRrVzNjQ05EbWZvcnZJcHBlMTVkUXV0bWJvSmN1ekdNZ3FVSnR2WFpPOFJ1aEoxeVV4UkhBTTFnUTQtSWxhcEI5eFJXYkl6QzBFcGhsU2RwMjRhVzk1dEh0V3FjN3FyOVNmOWR4Mzh5TlNlYWdkVGhOT2xWckFzZw?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Fri, 11 Dec 2026 17:44:03 GMT"
+        },
+        {
+          "title": "Vanguard Drops Surprising Take on Fed Rate Hikes in 2027",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOXzA0UzNVcDBOMGVIU0lYZGV5WGlUWmdJT3RjSTFBRnNIMGxvYldxbV8yenc0RWhJNnNBTXRZNm10S1pkcXRoVXl1OFZYQlBBcTE4UkFocU93eklXQkJSbVI0NFkxV3g1MFkteFRrTDNVWm9hem9ONEladTZtekNpSU5hSW5PTVg0YnprcW0wNlozbkFwNEdLYWEtRmpnZUFt?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 11 Dec 2026 17:28:00 GMT"
+        },
+        {
+          "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3?oc=5",
+          "source": "Reuters",
+          "date": "Fri, 11 Dec 2026 17:02:04 GMT"
+        },
+        {
+          "title": "The economy will be a sacrificial lamb as Fed hikes rates, says Rosenberg Research's David Rosenberg",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOemUwSjF4UGswTk1TeUREUm9jMEtMZjEzNDJQMEcta2FDeDJKaHNTSEhpeWJ4QkRJZGhYSHotWnpJVHdEXzM0enhndkxGTXA2VnVQd3pnc3liRDBBTEJhLVNKN29FRnpjaU9ZNGx1aEpXVW9mTVNnU3VLVzRJdE1DdldzaFBQMXJjdWg4ZDUtX1dKZU9TbF9oN2RhNWFaQWpVaUxMWThJRGY1QV9rV3NidXR0eGREelVoUEg1bEdCcmFweHpKRUxIREtxdTI2bnlDdXZINFgzYmE?oc=5",
+          "source": "CNBC",
+          "date": "Fri, 11 Dec 2026 16:56:18 GMT"
+        },
+        {
+          "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
+          "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQbEVzbC13cTJVUDlNcXFndWFQZm1qVGVnY1dwQmF1dzRJb2FiQUlQYnN5QVpNR21pN1ZTUUt4UE9Pem5LYWFEMmtuWWpuNzVhdG9Kaks2WTh1UTQydnZKMTRkM2lIbzdSZ21VdXFVWkg2YnNQMk50U0FtVWNEalJES18zRXFmbGxvQ0w1YVJGWDBhS2xkQXFsbzVuenMzNTR4LXY3N3B4NGVIMEU5M0RjZ251UXB3QW5JT1g1TVE3UGpEYnpLNXNwQ1VJdTRqRGZCZkxhd0JSRFdIR01tbmJhVHV1Y0poMzRSVHF2aURCckV3QQ?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 11 Dec 2026 16:52:04 GMT"
+        },
+        {
+          "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOWG1xWnlZeS1jYmtBc0NHLTNhRW1MWDZkUDU4TF9YdllHQ2xMWGNobHpqOHR1amEyN1lqaUEzTDZiMHZuV2lDVy1zYm9GeXRLakoxbFVwUnh2M0tQY2dEVDdzTWtzR1JsQW95YVplMllqZ3ROdC04TTZPZ0g5ZmxwX1FJamphcExmVF9IRXFWbkVDck1fbnFPaXhldm44RGdMR3ZzcmRsNll4b0HSAbABQVVfeXFMTzAzMnlFTTNGbm9RS29jb1NTTHJTLTdDSUlHS1diU1pfaVppRTN3SGE5UzRNWVpybUo4UlNQcmtVS3l2bWVURmZhS1ZJSVhfaTRRMVc5RnZpYk92dXZpMWtLaTRvLVctdUdONG03Q3Y5aGx6TmRTaTMyRnltbDE4VnJaQWlVbHJsSHBmRWxnaTRzYmhLRmJERkZaTVl3eVJ4SWlOR1E2QmE5MkFST0prcks?oc=5",
+          "source": "CNBC",
+          "date": "Fri, 11 Dec 2026 16:11:23 GMT"
+        },
+        {
+          "title": "The price of gold today, Dec. 11, 2026 — and the best places to buy",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MTElWazREM0J2QmhIM2thZnY5THJsLVVWVTNhX1JYZ0NRSkp6dFRKaHdIOWpXWEdveXd5SjRMOTloWmRaNndqVEZRd3hPVlZWdEw4cDc4UXJlZ01yM3V1WDhfRlFGSEhWb2JuaTZkd01sd9IBd0FVX3lxTE0yaVVRaFJWMnpGTmdKaVVEaTBvUU1XTUZOLVVGalNObHNCQnBqcUlBSHE4ZkdUVkxOTWpMQWg3RlBvWl9RV0FMRGdIZkJiTGNuZHNSbGQ0TnVOQ0wyeExCcWlfdzl1bEVhZ3VvUlhtcGRNeWFxNXNJ?oc=5",
+          "source": "CNBC",
+          "date": "Fri, 11 Dec 2026 15:54:22 GMT"
+        },
+        {
+          "title": "The Fed will hike rates once more in January, says JPMorgan's Phil Camporeale",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPcTNTVlRRVHloMmhveHdkdk5kdVJyV3VKODNIeEt0UUo3ejBtOGZqdVZ1RnVnQXZ4UG9oUnU5cjY1Snl6M2dEZl91LXA3U0ZEWkZRTlRSVHM5UDIyTWtwaTBkUkxTdWtuamZ2Wmg4aFZ1OV9kWG5pSWtuY1ZCVU1qOEh1UjFhb0FucFZ3Z0tEdGFFbHFzV1BDdEplWnFVb3JmZHdvLXl4ZkZxTzVGb2VibjExOHJQeUVuSmc?oc=5",
+          "source": "CNBC",
+          "date": "Fri, 11 Dec 2026 15:15:10 GMT"
+        },
+        {
+          "title": "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOGxoeWw1dHpfZGtoZDVEYmVkRUZHbkR2STlrZjN0YWRkZ0pOLU9hQzhkVmFRMUdMMG9sWXBOOWNmaUxab25HeENFT0F5ZXc5NS11eWVfNnpWTlhVZUZZTlowMjFvVE1xWS1jVDZWM1lHSHZRNk5RYVdZQU54b29RaEFQM0ZvajdJdFZFQ3prS0d0N3hENnVQVVFWTlVjWjV3?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 11 Dec 2026 15:13:38 GMT"
+        },
+        {
+          "title": "Fed tightening is the market's biggest concern, Costco sees panic buying, AI stocks hammered",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNa0NzVzBERzFqZy1zRm5GSkV3TXRuZ19KU05RVGRtX0s3YThsVndRbDg2YnF5eWJCaW00bE9vbjlFa19aTWl4cGJ5d080Z0ljZjFkS3hpNW9LQ21qNW5SRTVmdElDRlhOUF84ZzF5Wm43eWlJVXFNM2YyYU1acVl6MmhXSnY3YjVBeVJtOE9LNmhhTGllZVRQZmp0VGZMbzNPQmxWNUl3SE5wT185dHJ3SWpfczFKUkRPYVo3NGR2MkRMamR6VEFNV1VnUkRka2ZNRXc?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 11 Dec 2026 15:12:18 GMT"
+        },
+        {
+          "title": "Tối 11/12, giá vàng, bạc tăng trở lại",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMDVHMEVRTlRSZ0RyNUdyVGExc2JtSGNvY1lUQ29obW9mZmd4UVdLaDlsUDB6NHpjMFpURW5IZzZHTHhKMU9fblR2WVpaWjZjNGJudFZWMWxMMFBrai14Q1JYR0pEZWprbXdSakU5QWVtb19FRGtRdV9WWVYwRlVkWDlZU0hfTEd1TXVrTGF3Rmp0Um8?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Fri, 11 Dec 2026 14:54:08 GMT"
+        },
+        {
+          "title": "Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI?oc=5",
+          "source": "Reuters",
+          "date": "Fri, 11 Dec 2026 14:38:56 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "down",
       "headline": "Vàng thế giới giảm 0.69%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
