@@ -3,6 +3,128 @@
     {
       "engine": "rules",
       "direction": "flat",
+      "headline": "Vàng thế giới đi ngang 0.00%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới 0.00% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Lợi suất trái phiếu Mỹ 10 năm giảm 0.12 điểm % (còn 4.88%)",
+          "detail": "Lợi suất giảm làm giảm chi phí cơ hội giữ vàng, thường hỗ trợ giá vàng.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá dầu WTI -5.38%",
+          "detail": "Dầu biến động mạnh làm thay đổi kỳ vọng lạm phát. Kỳ vọng lạm phát cao hơn thường có lợi cho vàng.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Chứng khoán Mỹ (S&P 500) -3.16%",
+          "detail": "Chứng khoán giảm mạnh thường kéo theo nhu cầu tài sản trú ẩn như vàng (nhưng đôi khi nhà đầu tư cũng bán vàng để bù lỗ).",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 17,21 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-13",
+      "at": "2026-12-13T01:30:44.850Z",
+      "worldPrice": 3731.419922,
+      "worldPct": 0,
+      "news": [
+        {
+          "title": "ECB, BOE, BOJ Rate Hikes to Complete G7 Sweep in Finale of 2026",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQWklvMG8xSl84Vnc2eGduSzZQSVZET1B6bVFvVEFQM1J1X1ZobVJ2VzAzMTBFdjhxMktvcjNaamRmbDVob1M5R3YyeGwyOE9oSnhIVTJOc215TEZCRHZMZnJMaVg4NHVZS2RSdGJMbFdBTUxHdmQtWTVXNjBlT3EzR0RIWWF6VkdEZk1fZHpodlNUT1lQSHA4eV9wVGEyYjl3ZXdZNWdIUnJtbEU5QjRINGhDMA?oc=5",
+          "source": "Bloomberg",
+          "date": "Sat, 12 Dec 2026 21:00:00 GMT"
+        },
+        {
+          "title": "UBS makes a bold new call on the Fed's next moves",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdU5RMGtVS1ZlTDZ6YWktVmVqeFA4WTZBNFpoOVQxVGhxUUE1NzJvTGdzSU56SXBIUm5lTmpjOEFwVnJWWVpIWWdNOE4wTUg1eFphdjM1R3lSZTdtelFTQnNaQURGWnREdHNGa0NucXgyeDFQY3p2eVJVZ1l6czB3SXdBWkx5c0F3TU1kVEZiNTFhVWM?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 19:17:00 GMT"
+        },
+        {
+          "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZXpZRnJKbUZYMjRkM0JmT01pUTZEdVNOTTdpamV2VFBaUFJIRDhQb2tYZ2tXd18yckZtWlA2QVZteHE4R0lKZmNheXJ2S016WU1FQUNtMkptd0h4U2lpWFFrdjlWT1JYeXpFZ2s2UEF6MUtPVzVpZXRYNmhmWU5nazhqd3lTTlVKSG5NNU8yaml4NHphN3ZNcHRKRTZhOVh1M0pJSXpKS23SAa4BQVVfeXFMTlVxS3FjN3RfdG1oaU5seFdwYlQwUXh0X1dLWkhGYS1CUFFLWG1KWWRMNDN2c0tsNmo0c2pBWk9FMFZXXzZicGFERGpGOS1Xa1J4N1YySU1Kb2tZalFCTzc0UFQ4QUtGMG1BZGg0X2gtVXB0OWM3WGRYb2VnNExkc1plWFpTZ09KVWs5V1pCN1AxcU96V2I3TXNscFI5ZDIyQ215RUNCZHIzWm5ON1h3?oc=5",
+          "source": "CNBC",
+          "date": "Sat, 12 Dec 2026 18:00:01 GMT"
+        },
+        {
+          "title": "Inflation Eased, but the Fed Raised Rates. This Week’s Economic Data Show Why Families Still Feel Squeezed",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTzBSMkl0eXVKRHNaTDk4czZ3TVNJVHZnN3drb3VPWFJLQVNHVlR2TlJhVE1oRDJFRGJlTDhTR1FicFdIVDJtME9qeGd3cEtUNmZTeWJ5WXY3ZWh6SXQtcG1zd2htSUxDQWE2d2J6b0dCc1VLQ0ZyQ3NQNnFNYzJmbmNKTzRRbnFPN1hGWkpNdVoxbWdy?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 16:51:00 GMT"
+        },
+        {
+          "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOMkNkckZhUWsxZUZhaVhWd0RqNG1kQlZFRW9ZTzFvT2R1U2JLRXpFNG8xWktUaUVGMzVQR2xZa1JaV0pNU2xlcXBMR1luQzJhOFZ2T2MyWHZXS0xHaDVvcjJnRk9odDFNdzd5aTlYbmViU0IzLWxNMnNPUlJnOEloY1JVN1NTeWhSaFYxTHlOSkJKdmdjNmVkOEhId1pPaXdZTXhjREg2cVhCa2xKZlhONWRaRWUtNncxQ0RtTEY1X2JGbFNwX1RqUkUyOHpSd2JHWWc?oc=5",
+          "source": "CNBC",
+          "date": "Sat, 12 Dec 2026 15:33:14 GMT"
+        },
+        {
+          "title": "UBS Sees Increased Risk of January Fed Rate Hike Following Higher Inflation and Growth Projections",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQRWRhUHd3empjS2ZrQmo0b2ZxVXZvVTFiNFRjQ2djU2ZXeHk1RmhqekYyQjdsXzBOeDQ5VTJSczItQlZlVHZUcFNVckVQV21FSmFrM2VjZmZ4U05kU1FZN2tMbkNuVl9lWE5qRml1SEJPdkFycGFYa01nd2toa25vb2FNd2ticDY4RmkwcEhQbGEwRGp0SkduQTRBdDM?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 15:29:02 GMT"
+        },
+        {
+          "title": "UBS Highlights Possibility of Earlier Fed Tightening as 17 Policymakers Project Rates of at Least 4.63% by End-2027",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMnkzQ0RkX3BiWFFpZ3kzc2x6LUJRQ0F2OExPRy1RalpXY0VTSnBOc24zRGZtaVZORm90V1dTYUVNWXVILWhyTU5ORDc0NGZDa2V4b2k3SlFQNzFZek80SFl5dGNFbGtqVTZ6Y0lua3dTY1J2clYxSnVUdUgwRUU3alB4ZzloTHprR0FHZUxGbU8?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "Sat, 12 Dec 2026 15:28:33 GMT"
+        },
+        {
+          "title": "'We are right to be concerned': Fed chair warns of AI's ability to 'disrupt' the financial system after recent outages",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTEtQR3U5X2NDMnA2b0g2YlBkVnFxc214M3l0YzlKbndBWDNQOUozQWpmbmpnQ1ZnZDA2dVhrei0zZ0pSYVdMb2M4RDAza1Bia0lDd3czeXNJZm85UzRGUjNuaE9FU0dnQWNfb1BZY0V1LXhmSnVySzJDS1AyMmZmWVJHTXRsbEJBaEp3aFp3QkE3NW1GYTZ5SA?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93UzJreHhXb1ZIdXNFaXlxUV8wMjdlQmVDWktKYjBlSHJEQjMwWlZ0MEJXRkJWWURJZ2EwUk9zWGVFLTUzaHk1UWI2bU1NTU45Rm5ld1ctaVBJcFI3VnRza0RncjdpeGxEVTBTQk41X3FpcktvdzBnYWhhU0hMZ9IBgwFBVV95cUxNMGw1YmZGMk95bmw5WjRqMVFVMURkT2ZtUTdmQnBOS1dIRmVKcUxkaGUzNkxsejNBUXhhOXZWUThUeHp0bW1fMFdTTFAyYVFTZEZhdjVPZUNwZ2pNN09HRWdpRkhheTZkY0dLaXZEdEFkOFFuOXpGTGtxdEtYVi1ab1hRdw?oc=5",
+          "source": "CNBC",
+          "date": "Sat, 12 Dec 2026 13:01:01 GMT"
+        },
+        {
+          "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMHJ4Y3NLSmpSamJ2V0NkQnUwXzBCTmNrMVV6U2h3MVVxemJyTG8zMk00VC0zcW5tbWZvM1Y1UmNTQ0g0Rm11NnlxeWloaDVmY05va25XY1NfX3RKcXFtN2NKbGpZSUQtNjdJRk02dHNmVFE2LUtRcmQxeHZ1QUROOTktek5LMnM3bkt1NXZZMUdVbkUwM1BfMEpGMU91RHN4MnMwUzhB?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 11:50:51 GMT"
+        },
+        {
+          "title": "‘We Should Audit the Fed,’ Says Rand Paul: Mohamed El-Erian Calls Interest Rate Hike ‘More Hawkish Than the Consensus Expectation’",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMUNERE5qUGZvYmtUX2ZBanVFNzV5M2NzWVlTOFU3MU55MDFzQUZRaVdHczRaTEgyTm83dlRWY2FaM2l6ZndEbVozZmh3MVlDc2kyZ3FGOHhMcXZFMTZ5NmlQYWgtQ242clNFajAyNkFKbkZXc2RTNy1wdHNaNnpMWmQ0Q3M0RmJLdEtTQk1mU3U4OVE?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 12 Dec 2026 11:45:06 GMT"
+        },
+        {
+          "title": "India Central Bank’s Jumbo Rate Hike Means It’s Serious About Inflation",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNU2NkM1JYaHpQRjJXbF9qLWxEaFJTSDM3a2N5Qng5SU5EUk1Xc3B0RnFmZXFGN1d0MEo1NVpHX3pxbEtZT2NPRXhUWlM5MXZqVE5XWTlPdHBzVGNZODNyNkRlQXd6QWxYN2tyOThMMUthMFhHSXA1NUdpbk53Sjc2RWRxRVMwS3lmTHpqWDRCZ3M3ZjRVbDE5WXlEVGJHQzBhZWs2N2Y3MjFiZw?oc=5",
+          "source": "WSJ",
+          "date": "Sat, 12 Dec 2026 11:24:57 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
+      "direction": "flat",
       "headline": "Vàng thế giới tăng 0.01%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
