@@ -2,6 +2,116 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "down",
+      "headline": "Vàng thế giới giảm 0.64%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.64% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 18,71 triệu/lượng",
+          "detail": "Chênh lệch nới rộng 1,5 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá trong nước đi ngược thế giới",
+          "detail": "Khi giá SJC đi ngược thế giới, nguyên nhân thường nằm ở cung cầu nội địa, điều chỉnh của doanh nghiệp hoặc thông tin chính sách từ Ngân hàng Nhà nước.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-14",
+      "at": "2026-12-14T05:36:01.810Z",
+      "worldPrice": 3707.600098,
+      "worldPct": -0.6383581719002291,
+      "news": [
+        {
+          "title": "Quit Bashing the Fed, and Look at AI Again",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMFFUZVNUVUxQVGVIdHF3bnZVZkNZeWR6TllOTHFLbkxvX2w3T0tRRlh0cWZUZXNYRlF6S3lSam1IY1Y1T1Vvb2c0MWtsOUVzWG1CNUR0NFd6bVpfQ1JldUwxY0Q3THJ3dy1ONXFURG1uSkE5b2NuUXB5ZENtbGMteG5qczBsNWNLWlVDR1JOcnNYWk9pZG1GZU5BekFvRWMtNzcteHFEdW1rcTlucE5N?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Mon, 14 Dec 2026 05:11:41 GMT"
+        },
+        {
+          "title": "Gold holds steady with inflation data in focus",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQQVVUeklyY0E4eWgxMUdhZFM4WGN2NlF0OW9LVjdyUDFMM0RVNW1DUXlRSjNablRDTW00eHQ1WkxKNWRYYWRid0dCeFlRYWU0TWtZOXVDQndjWFdxeFdINDFCNkZJekltNzNFdTVFSFFYUnpqX1Q5MnlRcjNDN3ZUaWZR0gGHAUFVX3lxTE1sdGhiVW45U2dJWHFJRnpLNDc3bnpGZEt1b3ZseHFjY0d0NVdBczdmQ0RyM0RNcmV6bl9VU0FxRV9wV042c3FfTWNFTy01X2FNUUN2UEIxclRtcFRTTmlPaHRhaExNclBjcjJkNVIzSlNGTU56NTlXWGNLNnVIYjh3RnJQcW4yOA?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 14 Dec 2026 05:07:28 GMT"
+        },
+        {
+          "title": "Markets Are Freaking Out—and That’s Fine With Kevin Warsh",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFN1TW1VTWhKdjdQSVlDdHJvSjV4VzFLd2hWbzRCWTJXUzBTUFFCNGVkTTgxbXREeHUtRHk2RHBpalZkWjQyOWdPSjBwMkFPNC1vUkJad1g5VVgyWXZGNm9raFkyMlVJMUJjTjk2SjFoMVZPUUI3aXhKeV9fSkhoTEVDSk1yRmkya1RRTDNsNURZczhTT1ZxQjhhOF85NVdq?oc=5",
+          "source": "WSJ",
+          "date": "Mon, 14 Dec 2026 04:56:26 GMT"
+        },
+        {
+          "title": "Gold slips as stronger dollar, hawkish Fed outlook weigh",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOa29yVkVuanNxaWJEVGo4dGhFQmRlVmxrcWdYOVJDaWo5NFFzNEhCTnpEeGVaWWJUR1lzNENYTmU5ZU8wVU13eXF6TnhPSlZ3cGU5X3FPUkhjSlFhLWlFUFZ6YmNkQ1AzalV3c0Jwem1PRnhrYkRkX1owYjZ4VEEzMW1MR3JudThtZFlfM2U5SlVITHRfNDhpME54WUJUd0M0aW1sanhVeVlPNUo5QV9qTQ?oc=5",
+          "source": "Investing.com",
+          "date": "Mon, 14 Dec 2026 04:08:52 GMT"
+        },
+        {
+          "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+          "source": "Reuters",
+          "date": "Mon, 14 Dec 2026 04:03:17 GMT"
+        },
+        {
+          "title": "Indian shares open higher as investors assess crude oil prices, await inflation data",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWXRkQ3lqNzNYNHFhRUpzZ3pxWVVtbldYSGYtMkRXVGxqajI3UUdhOVcwUGdyck5KS1d3OTREbGdOOHg0bjZUZV9lbEJRTlJ5X2ZZT3hJWmNVRUoxNU5lVzVlZFBPVkFNbE1ydmNQYW1XZ3hJM05RdkNzQjlXOVRFU0FxWTlwRHhZTVFMS3c1S0FrUkNGNnFDMFdUellQQWJxOXlWdW5aalUxdUpvS3N3RDV4ZjQ4U3ptRnc?oc=5",
+          "source": "Reuters",
+          "date": "Mon, 14 Dec 2026 03:55:47 GMT"
+        },
+        {
+          "title": "Giá vàng bất động, đối diện một năm “thất bát”",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRWg0V0xfdWxhX2Y5cUxrbl92Z2Nic3AyamphMTI5Y3RPeWphWktoR042anZhWjE5RVd0UVc5aGdXbmpHSkdLQmFVdXdvZ1hrZU5BYzBsWDR0RVpIalNfeDNsd0FNYTc1MWlPYmpKeFNfd0gxZ3ZrYnpDVkFaM3hadQ?oc=5",
+          "source": "Báo Công an nhân dân",
+          "date": "Mon, 14 Dec 2026 03:29:50 GMT"
+        },
+        {
+          "title": "Vàng trong nước đứng giá, chênh lệch với thế giới 17,6 triệu đồng",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYU9fVEtlc0VKMkpUdEdPNV8xbXU3c28yb1kzdlRGZUczX3N5blliWjJVOGxreG5IcGU5bW1pSVJVMlJXZlU1ZEZsT1p3em94WEVSbURSNzZwcUdENUVfVGlpUERWdGJnT1AxMWZxSWVaLWN6UGlId3VCNWhqTl9ybmRYRnBmTkg0QS1WbkdNTWEtdEk?oc=5",
+          "source": "Bloomberg Businessweek Vietnam",
+          "date": "Mon, 14 Dec 2026 03:15:00 GMT"
+        },
+        {
+          "title": "Giá vàng ảm đạm giữa mùa cao điểm cuối năm",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNMjMxRDRGb2NrR3ByS3UwUHNoQW9FN3h3aGZhdWJUM3Z6ZVdyWkZ5VE04LTFNUVhVVDJwX00xazNoU3BNNGt1V1hVQUJLZm9leTl0eVozc0hIOGZZc3o3ejZEd0o3NkNvd1M1QlBBb2E2ZEZ5VWUyNmNLMnhPZElzV1pn?oc=5",
+          "source": "Znews",
+          "date": "Mon, 14 Dec 2026 02:46:33 GMT"
+        },
+        {
+          "title": "Giá vàng trong nước đi ngang, tỷ giá trung tâm tăng tới 15 đồng",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV21CZkdPNEhmdWlZRUdoZTlrYjZxLXVVNWZlOEpoUTA4NHo4RFpUMWxyQnd3Wl9qQ2tQTS1URXB1ajVfSlNyM1N4a1hFdUlIMkVQYnJiWUFaZlpsYk5jWkYzVmJIVk9NLXBqMEh6ZXpFN1dLYnpxTjBUUzhWRnJFaXhQb3RqNHdnVnNOZm1LX2RKNmQ5Nmw4a3duZHh6SF81NFZNMFNOVXM?oc=5",
+          "source": "Vietnam+ (VietnamPlus)",
+          "date": "Mon, 14 Dec 2026 02:29:55 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 14.12.2026: Thị trường ảm đạm ngay mùa cao điểm",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOY1p6ZDZDNGVXTGtGc0l1NExYTFBfc2dRcFUwNnhublNOS0E3bXdHM0toX2lQS1Iya2Y1N011VFU1dlpsTF9fM3huM0lmalJOTDByMVhBLWVDS0VZT3pDTW1PRUhvSlBUMEdOSzZpM0VVeEdrWEgydHQzZUpEcjJpWGtIUHlxSmtNWGtjanVLVVRkWXRNZWtLWVlPOThiNjlJdnlHNl94OTQ?oc=5",
+          "source": "Thanh Niên",
+          "date": "Mon, 14 Dec 2026 01:55:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 14/12: SJC đi ngang ở mức 136 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPczhzeFBrQjVnWW10THdOaVRXN1Zab2EtQnNndUZSTk53WlVYeEQ3M3FoX3ZSMjZfVFBiWUpLZlhhN3ZsNGQ2TDRsOURBVFF0YW9hbWpUaVZteTlqR0NjWnpmb0k3M3lHV1BWbEphdUs1VnBma2FLbE1kNHBkU0Izclk5LUt2cU55bEcwVkRteXRYMHFmaXhZWGZNVFU?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Mon, 14 Dec 2026 01:52:00 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "flat",
       "headline": "Vàng thế giới đi ngang 0.00%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
