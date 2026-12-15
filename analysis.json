@@ -2,6 +2,122 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.37%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.37% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "Tỷ giá USD/VND (Vietcombank) +0.23%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 18,44 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 1,19 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Giá trong nước đi ngược thế giới",
+          "detail": "Khi giá SJC đi ngược thế giới, nguyên nhân thường nằm ở cung cầu nội địa, điều chỉnh của doanh nghiệp hoặc thông tin chính sách từ Ngân hàng Nhà nước.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-16",
+      "at": "2026-12-15T17:00:03.955Z",
+      "worldPrice": 3700.320068,
+      "worldPct": 0.36589883450010074,
+      "news": [
+        {
+          "title": "The Fed’s Next Rate Hikes Could Hit These 3 Financial Stocks Especially Hard",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbmY0aVk5c2MzNEpGZGx3aFdoT2RNWGhTeUhUdWkzaXkzQ3lfTlhIUklkX3pxSUI4aWFCTnBueUdVbjl1RHFWNkd6dnlyVUxoTlY4dG1yYWhreFRVeVc1Rm9aR0N4cS1vZHpQVkMtb0lyOW5QUDRYMDJ6b0pyQnlSUWZoam9JLWl4T1ZWaHVFN2dsdFhQ?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 15 Dec 2026 16:45:00 GMT"
+        },
+        {
+          "title": "Goldman's Ashok Varadhan on inflation: I'm fairly constructive on the outlook going forward",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWDVua3hObXpDM1hrNXZlWU82YnFYdmxuVkVkRnZPbnZaN1pvMWRrX3BIQlFQWGx2OU5aZ1dKc0dlQnhIMGZ1bkIwNURtR3Q0d0NHMHdYcVNrQ2tXVmM2aGlwS3NtaVNiY3lfUlcxUEhLSG8xR284S1RzeF9PYlFKTHdMSmtLN3lwZncyVFkyUGZNaUNfRVBMR2J3LVk3WVMzNmV5X2hfLUdnSTljWDJncmdQdWhMQzlPVjRiMnpqcFVJN3BWaEVWaXJxbw?oc=5",
+          "source": "CNBC",
+          "date": "Tue, 15 Dec 2026 16:26:51 GMT"
+        },
+        {
+          "title": "AI in Data Modelling: Princeton Fed Challenge Co-Captains William Neumann & Michael Tsangarides, Live at NYSE",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZTJ5bGxYV0hnSGxGM204VW0xalhnUVJRSndnU1QyTENFdDVyQXNMdGZ5bmNDV2NMcjV5ZVBKMEd2SHV1QTlON2s3MDNONUxHTE9SRDFFd2loUnFkR1hCWXhQN0tqVHROWkNsQ0wwT0hjR2RnTHBvc0pkdTNtN0RrcG1PUTFRZ2FqemxjVi1ZaTFVQzhmLXVsTWx3ZHg?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 15 Dec 2026 16:03:08 GMT"
+        },
+        {
+          "title": "Wholesale Inflation Dipped 0.1% in November, PPI Shows",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnRiZWJFZ051c0FyTk16UjNDNFhBaUZVZ1dIR0hhakxGSXAyMFkycWtjWXdxYUtkMWF4OURSaVdqU0VKamFJYlBsa2dlTFdMUmtCVllxTWtqTGFmSjR6cHh5YUV6TWN1X2VnY0Vma1IxYURnR3REZmZ2Y3dUd1VsdWhDaV9rMnJs?oc=5",
+          "source": "Barron's",
+          "date": "Tue, 15 Dec 2026 15:53:00 GMT"
+        },
+        {
+          "title": "Amid the Fed’s recent rate hike, here are the 10 best savings accounts — earn up to 4.6%",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORXJrSlVLOUEtRkNINjdWcHpwc0kwLUFvVjBkbFQybkQ1bGFWMXNBQ1ZwUTVzOHRRR0VVSXNuR0loM3FTV2FxX1h6OE8wSjJnWEItNGUxU2lmVDRUY281Tld3RmRVV3FyOFJFb1lEX2xvYXZnQ19KMERsRTJYTFo2SjFpVTdTLXJJY1FiUk5OZXBaOERHbjNfOEV5XzZfS1NOU1d1YXlCbWg5S0g3NG8yWWt5cHBXeFREX0ZpM19GT2ZaXzU4?oc=5",
+          "source": "MarketWatch",
+          "date": "Tue, 15 Dec 2026 15:49:00 GMT"
+        },
+        {
+          "title": "Nigerian inflation continues gradual decline before January’s election",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNlBMQVhJQWkwRFpUbkh2R0daaklfTTZuNG1WRzJvTlhHWkVVeDB5cmptT0w3aTVzXzg4bWJXQWJQVWRiTDRVNldGbFdueEVZWFE2cmVQWDNTc3hWX0JIWDJ0QmF3MmQ3eDZlaXBVOTlKSXc0TTlKci1qeGF5R3NhSGo5bTN1WlBqTDhjQW03SnFaelpraEV1ZkJTQ0lvZkhPRm9F?oc=5",
+          "source": "CNBC Africa",
+          "date": "Tue, 15 Dec 2026 15:18:17 GMT"
+        },
+        {
+          "title": "Hungary Holds Rates as Central Bank Opts for Caution Over Cuts",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMG5XYXdXR3c1WGxVd1J5QmJMcXkyRFYxcXQzX0FQSzF0VkVUQ3R4Z3Q0bHdKa3hMdlhycU1VOVVzbkFDM1lCazFfYm5zTDlWUVhzUzlJaUdEVndRNWxDRDJoUWxwWVFndzc1TW9lTUdCMmxpRzhFWXdFN0V5Q0JJRnZZRTFSX1lWN0JVQk9pYXBjc2dUSmtIQ1MwcDdsdzhYLUgtamtDY1dCQjRJMFctSE0wQQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Tue, 15 Dec 2026 15:17:01 GMT"
+        },
+        {
+          "title": "Oracle Earnings Give Nasdaq a Lift",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQLXNmeWtDQmlxaE1aSnN3eUN4UTBPZ3hGUlZfcmFlWmQ4TjNNdS1GLWRiM1plUDJyeHJfYlh4cXpBdkdvWEVwdE1NYl9ORHhuZVRNQ2tSRjBFck5abjFlbTByNHpodFRiaUZBLXhRZlJwTkE4MVB6c3JqZVhJTHMzd3NIN2tSbGY0eHZ0cA?oc=5",
+          "source": "WSJ",
+          "date": "Tue, 15 Dec 2026 15:05:00 GMT"
+        },
+        {
+          "title": "Cheers To Michelle Bowman & The Fed For Shrinking A Bank-Harming Rule",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMWFidXNMWFQ2RzhBV1Y5ZGowbTlkZzNRWFdvZEpPa2FtLVpGelotT01hQzdYM2txOThKX2pjd2c2UHBfV1JwTGVQek5XM0x6TWNqTENsOU1nYU8wLXRtZ2h5dkhVZHYzY3lvWWFoS2NFcHpRb2poRmFCYWVlSzdsUWNMU1R5WjBUT014b1VTbWxELXJmWUpjbTJySzJNeG9VRTVn?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 15 Dec 2026 15:00:33 GMT"
+        },
+        {
+          "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
+          "source": "WSJ",
+          "date": "Tue, 15 Dec 2026 15:00:00 GMT"
+        },
+        {
+          "title": "Why falling inflation could be trouble for corporate earnings",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZW54ZGpVaGRNWXkwSnp4ZnYwWjdZUWpVMmhac3hSdjl6Wm9rbUdQTURtbGVKYk5JZ1FXaFFoZEVPMEUzVjcyUVlucjltSmtvbDlSUHNsVlFCX0RqOFE0Uzk4RXNJSWVtcVR1MkRKNjJLUTN4NEJXT0h4c1M0RzBmS0w5TFlLMWpCbGdlYVNXLVBBUFBQeldGQy1Fc3UweU9WNXp0WE8zUVQ4SEd0?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 15 Dec 2026 14:58:11 GMT"
+        },
+        {
+          "title": "The price of gold today, Dec. 15, 2026 — and the best places to buy",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1sVG9EcmFjUW1Fbk0tZTFkbWlCdnFsY0VnMENqVndvWjdIbi1DdDZQODE4alVaMkR6a21uWW9KMVRXSHk4TWFHSENjQlRkQVRuZ2hIYkFfTmlnRTJrdDVQZjhYQ2ZKOUphMHhIRTlGbmJRUdIBd0FVX3lxTE9TSEhhY3BzMVEyVzhjaUFxemt2SnFybDBlUjJFSmhaOWN1XzR6Z0QyQmpuVlRrWXRHWl92QWdnVHNPaGREVjdiaHM2Vjk1ektsVm15b2p3V3R6ZUstdXdyWnlmWFdyal9lUzNiSEUwTUpsZWFoR20w?oc=5",
+          "source": "CNBC",
+          "date": "Tue, 15 Dec 2026 14:53:57 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "flat",
       "headline": "Vàng thế giới giảm 0.14%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
