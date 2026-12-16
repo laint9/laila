@@ -2,6 +2,116 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.51%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.51% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Đồng USD (DXY) +1.05%",
+          "detail": "USD mạnh lên làm vàng đắt hơn với người mua dùng tiền tệ khác, thường gây áp lực giảm lên giá vàng.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,33 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,59 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-17",
+      "at": "2026-12-16T18:52:12.240Z",
+      "worldPrice": 3637.75,
+      "worldPct": 0.5128219297688141,
+      "news": [
+        {
+          "title": "TSX opens lower as gold price drop offsets oil gains",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV3hXM0tfN0RWNE1UaWhWX1dtZV9YMElicjJpdGlGTnp5NHQ1NkRvd1BLWG5KVVZWU2JQazU0bVVVLWJwb2lweVpVeDNDUVUxcHB3Y2stYURUd0VjSk05WmxyamlMaFE2X01DOGM4ZVVPaHJkU2N1R3ZvVWtRRV9fODF4bjE4eGdsTWJEWnpLLWxHYjkwelJoYzBGSTVLWlFxRXc?oc=5",
+          "source": "Investing.com",
+          "date": "Wed, 16 Dec 2026 18:20:34 GMT"
+        },
+        {
+          "title": "Giá vàng thế giới giảm 90 USD/ounce do đồng USD tăng cao",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZUxyTi1Ma1ZjbEo3YTJmWTVGeEw3ZVBzWHZneXV6c091Yi11eFFWdWRDNGh4TzZnb1ZMVDlPd2lLcDJ5OE1DZmRwRXhQcW0xNGRHY0tLZ2Nlbm9lSEJTTnZ3b3NMXzR6VDVuZ0ZRcXdldDhOUmZreGVJOGtJVnY3T2p3ZWtTa3ZVVzllS1JpR0FvU21UZnBJMkY5WnN3NVk?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Wed, 16 Dec 2026 18:09:00 GMT"
+        },
+        {
+          "title": "Giá vàng nhẫn trơn, vàng miếng chiều tối 17/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX3p1enIzMGRKMHJsVl9WNjNNNlBLQ1o1S0hiQk5wamZBcVZmNm9yTkZScXM1Mzhjd3BSY1AtRTJKQVNVd3Bmd21iYkJHOG15aENnSnZLTFBCdUIxMlhZY3hFWWRHdjFsTTY4ZHNFUVprbm5BdnlPY3pFS19ibEJuQmxmT2lfSDhXMXRoVVNfTkt0c0Y3SGJNeEp1Sm9mTDlWVUhya2QyX0xkTlRRUGp1Zk84Tk5DdmJCOWUtTGZUZ01JNW9TbWJySDFMTVpNemktYXRoNHN6dw?oc=5",
+          "source": "CafeF",
+          "date": "Wed, 16 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "title": "Emerging markets lose their shine as Fed tests two-year rally",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQLThSTzBmNUJQSEV1SDhyRHU5VHR6MkR2ZEtLOXdMVHJybGJLX3ZxMm9mdzJCQ3lSeDRZMFl6S0RZSUdCOWFWVjNpbE9yaF9FTU9QMFp4VzZUcGxmRW94NV9MMDJJUlpmdng4UFhEV19ETUx2WTRNb3ZXcDJCRnFsR2pVbkszS2FJUF9sWHNYWU5JUU1NWjlFQmpRakxCNmhCZFAzakVYYS1KNVR5VW1rV2ZxSQ?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 16 Dec 2026 17:55:39 GMT"
+        },
+        {
+          "title": "Poland's core inflation rises to 3.2% as economists split over early-2027 rate hike",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTBLcDJfTFE5cHo5ekRaWE9IZjdVMlNPb1A1bmZMWUliaHMyYTltRGQ5WXRsdmwwTS1BaVhUaF96UzM4ZldZcjdKaWVEVV9CWGJoVU5vN3hPWWhTdmh4TUk5akFTdUp1LThpTnB6OW5CWTR2Zm5CTGFwZ21mR2doTzVIUnlCbkhnSmJlSi1zZF9YZ3NHN0hxWVNGcw?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Wed, 16 Dec 2026 17:51:26 GMT"
+        },
+        {
+          "title": "US oil producers grow cautious despite rising output, Dallas Fed survey shows",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNzVubndnYXY0T2hKTERnTmpyeXJSc3pSR3h0ampxUkpyS3hWSkZDSUpoMGJlbUR3WGJsa2w1M3F5M2ZLZGQ4QnJ2RlF1c1VPaEtYWGJqYWlVQjRsX3gwWEpiWk8xS0FQbzhlbnY5V3pfUFc4ZTdOa1BELTBnZWVIWldwX2QxYWZfTUlBWkItXzJmSVdBUlR2T01oYlhjdWdjNVJ4SWlBUEhmRnB5SEVGZFdISVJXNVZTUDlNb2pnem5jTUdPaWpF?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 16 Dec 2026 17:38:40 GMT"
+        },
+        {
+          "title": "FTSE 100 falls 1% ahead of BoE rate decision",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 16 Dec 2026 17:26:09 GMT"
+        },
+        {
+          "title": "Wall St inches up in choppy trade as AI rebound wobbles, Fed hike bets linger",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 16 Dec 2026 17:23:41 GMT"
+        },
+        {
+          "title": "Giá vàng còn dư địa tăng vượt kỳ vọng, HSBC chỉ ra một chất xúc tác quan trọng",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbE83ZlhMSHVmSlpiM0FXT1BWSk9qQjI5Ny1GRGZlcURodHlJeG9vU2FScmlHNUVQTXNTbE9NS01xaDM0V1NGTE9BSFM3ekc3YnNqejByaWRTQXo4RDBnYnZBY3AwSm1aSmFtM0VJMFBqSV8taVBvU2xDWUJjMXFQQUoxUk5lc1N5cXdTVTFDRl9kQ2R4bmtZSnNOM2RKVTZwVk5hLW5KZUtsX3dpczBBQjR3c3loamFo?oc=5",
+          "source": "CafeF",
+          "date": "Wed, 16 Dec 2026 17:04:00 GMT"
+        },
+        {
+          "title": "Gold dips to two-week low as dollar, yields rise; Fed hike concerns loom",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNU2ppajdSUU5uUWVjcVFwNUp4M0p6XzEzQU9QRmFkSzlfajZxY3dNOWg4Rmxlbzl4YXNsZlZaT2RLTkRLLVFIaEt0OGR3LWRxVTRTS0U5TVdTenZPdF9oZ1d5VHhFS0pOWk15S08yMEdGd3NCMHo3NGhFUlFYak9veVdkSQ?oc=5",
+          "source": "Reuters",
+          "date": "Wed, 16 Dec 2026 16:56:42 GMT"
+        },
+        {
+          "title": "The Long Bond Is About to Make a Comeback",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLURvWW12Tlg1WDZVdnNEajB4SDUyMXpYdUtnQ20yNXgwVEFsdG5iaXp4SzhlQnQ2QXFFVURlMVZycU9ibExFZ1BZbTVQSUlVNG14T20tZzJtNW8tWWpjM3JoMnVtcXlXWjlrUDhPQXZtZ205VU5NUEJFRmRFdU1RajhTU0NwNGhuWVRCR25KNkJHWXRhNXlFYnV5U3Y1MzVWUnRMWjNYbVRoMEZOQTIwQmFuVmg?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Wed, 16 Dec 2026 16:49:28 GMT"
+        },
+        {
+          "title": "British Shares Extend Losses; Inflation Holds Steady",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQdFZqcnp4V29KbFFrNDBnLTVGZU91THg1NkRpNGFweV9QOTZUSm5WZkM4XzV4b2ZsWklZOGFjSXY5MXlwdlRiZGVFbHljWlV3NjBUODBrZ2YzeWE5emUxOFZHRWhEQjJKblhSYmJkLXRfSHVOVnRwZkRiQnNnRm1zb09tLXp0cnFUSDM5ekxJd1I?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "Wed, 16 Dec 2026 16:49:04 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "down",
       "headline": "Vàng thế giới giảm 0.79%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
