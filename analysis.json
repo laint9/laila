@@ -3,6 +3,110 @@
     {
       "engine": "rules",
       "direction": "up",
+      "headline": "Vàng thế giới tăng 0.91%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.91% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 17,92 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 1,06 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-18",
+      "at": "2026-12-17T19:17:27.055Z",
+      "worldPrice": 3709.659912,
+      "worldPct": 0.907157231027855,
+      "news": [
+        {
+          "title": "The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMnNoS3NBZnVUaXNMcnFQcHJQMlRtSy1CNDBoN20zQ1lzNGlPRmpuWlk5bnU5eU5XdzRKM21mTEVaVzJPSGFZWUlpcWd6N2FMRWdjVHhnaGtNb0dIZk9lZFNqWkFzSmxleUlIUXVfOXRXM0hqai1EQVhTVllNQlctRnZDdVZSMXBEcS1ORjM2OFZzdkktUENpNkxvNFJYaDdUTFRCR2syRlZNVXFTbnZsYnB6cnNJVllzSlM0OVJWQmZDbUxVcWdtdGxhRXE?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 17 Dec 2026 18:51:17 GMT"
+        },
+        {
+          "title": "Egypt central bank holds rates steady as inflation accelerates",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 17 Dec 2026 18:27:06 GMT"
+        },
+        {
+          "title": "Is Loblaw Companies (TSX:L) Fully Valued On Its Latest Food Inflation Update?",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVDM4YUNSZU83VnZFMWgzWTRCRmU4d3JKNHhkc25UbVVIUEpoczFtYnZWSTllVVo2RXBuVjJyZVN2MjduZVZVNy1PV2tFdVhYNnNvaGczeHd3NURyY08wVm92SFBGSXhiM1VXT1ZFcFJXY3lsc2ZfbkN6ODhhYXotdTFUTlFYOEZEc2FJeDMzcXg1ODRmVk9MSg?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Thu, 17 Dec 2026 18:08:08 GMT"
+        },
+        {
+          "title": "Giá vàng nhẫn trơn, vàng miếng sáng 18/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRXNMSllCMkNmZklndHhsUUl1bUFCYUxpaHB2TTI1TGF1MHJCN1VxZmJCYkRPandFR2VWN3dSZGVZb0VHWFQ5ZU5mOFNValRjeXN3MnhkWEozbGVWZTlsN1J6Y2FaS2RaOEdfbVN6cHQxN1NBNG53SlZ5aFdRb2hZS3B0MDlTOGRRVVNmNTE1TWpiY1Vjd1pSYnpUcGRhNjZ5NFc3anFSVEJReVluTm9pMHEzM3F6TmVRNVhneWpaZnJLSndwQlVWX3NhTWx5V19q?oc=5",
+          "source": "CafeF",
+          "date": "Thu, 17 Dec 2026 18:00:00 GMT"
+        },
+        {
+          "title": "Fed officials united on inflation fight, but keeping rate view cards close",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 17 Dec 2026 17:56:45 GMT"
+        },
+        {
+          "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 17 Dec 2026 17:42:28 GMT"
+        },
+        {
+          "title": "ECB raises rates and opens door to further hike as inflation rises",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 17 Dec 2026 17:36:34 GMT"
+        },
+        {
+          "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 17 Dec 2026 17:12:52 GMT"
+        },
+        {
+          "title": "Gold can still push to $5,000 in 2027 after Fed hawkishness peaks – State Street",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRjFrcjAwR0I4MFlqMzlOak1pQmJwa0h2ZU5zRFptMlRUbWpmdlVVWDFNNTdGVzhWaDVqT1dqQnlfVXJkal9rQm14ZmZ0UzZHYWxBU3VlVndia2xESUw4Rnc3RFN6dXlBTWNUTU1PNURUX3FwVm9nWl94YWlUMEV2X25DLUwzcllxU1ppWU9rS0dFeDFDNE9wd0UxMjJRZFEwcW1DZ0tURjUxczE2Z0RmMGx1UGVONVU?oc=5",
+          "source": "Kitco",
+          "date": "Thu, 17 Dec 2026 17:05:21 GMT"
+        },
+        {
+          "title": "Bank of England’s Next Move Hangs on Whether Inflation Hits Home",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNd1RoaWpYQU5tZUs4UVhIZ0RtU2ZSTEF2cnpsYXRMV04tRmNYTFJUazQ2a1pfTjVwenQxanpEVzdycEt6TW9NcnN0bGc3RGNfa01uaWtta0praUs3Y0N3OEZGNW0tdk1sYlhBRXNiTWpZbWt1cnpzZFdGMlVIUl9JMlhRV2ZOQ3h3RjF6MzQ5U2gzVWhQMi16MzBQX09ZeUFUZ3FQaWxaVzUtVXBLcWVua05uZnNFNmNydFFFQl9sM3pkT1hFNmRqSXJObjlKa0Z5?oc=5",
+          "source": "Bloomberg",
+          "date": "Thu, 17 Dec 2026 17:04:23 GMT"
+        },
+        {
+          "title": "RBC expects gold to grind higher in 2027 despite rate headwinds",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdzdTQUk3dGc2V1UyenJ4eG91eTdwN0lPcHZaNkJHSFJDcDdza1hNOGJhSUtQU05QUWs2LTZUNDVHeFEwT256VjBlY2k3aVo5bk1vTWk0UjJyQ2lOQzN2cnRGVnpteEU4YkZ2NmgwX1ZoZ1p5WW1tQXAwaE82TU1SY3k5VFU?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "Thu, 17 Dec 2026 16:00:00 GMT"
+        },
+        {
+          "title": "ECB Officials Weigh Further Tightening on Sticky Inflation",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVDBzeVk4cDcyRi1PMUhLbWRLU3F1LXVCY2hkaU5kdVA1R2h0dGNoeGM1U2tDVkdzSVNkeU10aGVkNFVkTk9aS3dFX05rNEN1YmFLRVJUeVh2MlpyZFVNLWpHdWlnSTg1eXVVd2tLbzdrY012bHFyZmpZVzlqVlBaZ3ZvMGhuRjdkNWZXV013NkRDQVllQ2pzaXNlWVlsTDh6cjdCLVZYTk9JM2tRWnc?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Thu, 17 Dec 2026 15:46:37 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
+      "direction": "up",
       "headline": "Vàng thế giới tăng 0.25%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
