@@ -2,20 +2,20 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "up",
-      "headline": "Vàng thế giới tăng 0.46%",
+      "direction": "flat",
+      "headline": "Vàng thế giới tăng 0.01%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới +0.46% so với phiên trước",
+          "title": "Vàng thế giới +0.01% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 20,35 triệu/lượng",
-          "detail": "Chênh lệch thu hẹp 0,53 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,24 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -26,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-19",
-      "at": "2026-12-18T20:27:56.428Z",
-      "worldPrice": 3654.110107,
-      "worldPct": 0.4638161628047693,
+      "at": "2026-12-18T23:51:55.355Z",
+      "worldPrice": 3657.75,
+      "worldPct": 0.006014988257097,
       "news": [
         {
-          "title": "Opinion | The Fed’s Inflation Target Will Hurt Our Kids",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmVYUWY0dEc2bkRXNEVHNU5qMnJ4YXNod1FMUjR0ZzBPTjNTNEhuTXFiY2pkeG45SXlpbDNDZk5sRW9IbnczVUp5QURtcGh5NVVoRU4zSDR3T0tjcUJVR1JWRGNYR3NadEVDbFY5QnNYTEtmdk1RdnZjd0Z3SjMxWVdOaFBXaUtq?oc=5",
-          "source": "WSJ",
-          "date": "Fri, 18 Dec 2026 19:42:00 GMT"
-        },
-        {
-          "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+          "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
           "source": "Reuters",
-          "date": "Fri, 18 Dec 2026 19:21:40 GMT"
+          "date": "Fri, 18 Dec 2026 23:27:43 GMT"
         },
         {
-          "title": "Most of the Fed speak this week pointed to higher rates, says Steve Liesman",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNck9Nc3lLSFR4ZXFzWS1rbDc4TkdWTmhtT0NrSVZHUFpodWpVZXdhRWxNalB5QmhvbUhpOWdDQ2lzUkI2WmxheTFjZGE4anA5WjEyY1hWNlJVbjZoNWZuZ24tdDNqMTJSRGVQdE5jemJaWk9QOURiQ2NOZlZ6S1JiQmtTc3JGVjZuYU84MlRDVUpqcU5KeE1XNGpRYURMUVdYekx6cTlFOTg0R1ZLYTBnYXNFZGFWOVNa?oc=5",
-          "source": "CNBC",
-          "date": "Fri, 18 Dec 2026 18:46:47 GMT"
+          "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5",
+          "source": "Bloomberg",
+          "date": "Fri, 18 Dec 2026 23:25:07 GMT"
         },
         {
-          "title": "CFOs Expect to Raise Prices 4.4% in 2027 as Inflation Sticks",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQTg4OXktemZGMGk1U0wwWm9SN2hWVjhGTzZTZHl4UGFYYTd5TlktUWlmbEtUVC1EV3FxUk04UDlJOTNtOUZwOW9sY0syeHljeEgyd1JvUlIxeFkxNWUtUzhULW5tZ01IWjFXN0hJMUJpckVNaEN3aHZnYVVrSGJmbF9WWWpqemJSRi1WNW9MVko5NkM4OG85YWpKYlJRVlp1dUE?oc=5",
-          "source": "WSJ",
-          "date": "Fri, 18 Dec 2026 18:31:56 GMT"
+          "title": "Trump Renews Critique of Fed’s Lisa Cook With Report Due Soon",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXRZc3RnczdteDFpT0VkcVRsV3J6LV9sbjd1djN3R0tjc2JUQVAwRFloNlZGalNWODRfVmR4TG8xTFhFWWN4aXZMRm4tQnRpUkxIbFlfeWhVUlE4OFlhSENFTnl4YUFkMUZMOGV2Z25kb0dXU1dhWk9Cc0N3cTNuOVdFYkxRSTJmV0JkUWk1VmtJNW9BMVBSNDZIUER4cUxEeDhJb1UwOFFCa3dSMk5FdA?oc=5",
+          "source": "Bloomberg Tax",
+          "date": "Fri, 18 Dec 2026 23:25:00 GMT"
         },
         {
-          "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQ2cyYU55TndyM2JhNWNIM3dvWnk5eVZLbTlYdFROVHN1Z2hDb1MtNnU1UG9wRWlocEpwd3VpckFPXzJYSXRpMnFBVGhiVmlXWjhGei1jN3dRY0Y1eWF0QzFfWktiVFNSMWFRMXJURVFyRXNDaFI3STBSNmZNMFJaTnU4RVloX2lVR3plVE5UZWtEU2xDMTg2SUp4OHpKNWlkb2RnSWxxR0N1cXJ1Y2p6RXJrYnNyVDc5SkU3SEJ1NjFWS3RZN1RqaFgwRjJVUTVS?oc=5",
-          "source": "CafeF",
-          "date": "Fri, 18 Dec 2026 18:05:00 GMT"
-        },
-        {
-          "title": "Giá vàng biến động mạnh do áp lực lãi suất, về ngưỡng 3.650 USD/ounce",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWThRa25tMVRNTXM3VzdWTXJHOFV2TFRsTFJEWVYyM1VFTkFOekRxNDlQRW1vNVFTNkJ1ZERsVXU3TTVGNzlSYWpzVHJqV1M2b0lqSGh4ajZmSHBmenMwUWhselRsSEVIUmtEajU3aWplUWxaU3MzODdQRkpHVk5MTUg0UjVhYW5sajZoenRsTXZhSjBBeGs3c1RzT3JCc19Qc1VKSDhtWDJZdDJFTWc?oc=5",
-          "source": "Báo Tuổi Trẻ",
-          "date": "Fri, 18 Dec 2026 17:26:00 GMT"
-        },
-        {
-          "title": "Trump to review White House report on Fed's Cook 'soon,' Hassett says",
+          "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
           "source": "Reuters",
-          "date": "Fri, 18 Dec 2026 17:12:09 GMT"
+          "date": "Fri, 18 Dec 2026 22:54:46 GMT"
         },
         {
-          "title": "Asian Stocks Mixed as Investors Weigh Fed’s Next Move",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUExT3lRZ3hqRHZhbVZMeFVVN3BqdHdFMlhueDFjbFBGLWFXbGlPbWdmQjQ3clozS0NhS3BFTmRZYTd6NDRLcFBTU2k0SnJaOGNsRERfTHlBS054cWhadVBRbksyeDJSTVFqVTFERDVyTEpRX3g1bGpPS2JfSzBqRXBRUkJKSDlyenJzYUxuZVhNdENmTDhoSw?oc=5",
-          "source": "WSJ",
-          "date": "Fri, 18 Dec 2026 17:10:41 GMT"
-        },
-        {
-          "title": "ECB’s Wunsch Says More Tightening May Be Needed to Hit 2% Target",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWGdTUUJQLTV3cmNUSjJqbmxiOFN2d3p0bTR1TVBsRGQxYWVIVmEtUHhLQm4tSlNsLU9LYl9jdEgxX21vWk5UNTlQV3d0TnZ1a18yYVd2T0hHa2NaaG0zT2FER1FNcGhseGxGaVVTNnBEUDdWeHdLNXR6WjlfcWhVZnlyT0l3cGtMU0d4Mk04UW1rNW00WndqeGNMejlKVEpQN1FObVNvYTRBV0hfQ2pBNDVDVWs?oc=5",
-          "source": "Bloomberg",
-          "date": "Fri, 18 Dec 2026 17:09:39 GMT"
-        },
-        {
-          "title": "Ifo Cuts German Growth Forecasts as Iran War Fuels Inflation",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRTBHX2U2dXBPOWJReThuZjBpN29mS25RTXltb1FnZTNoNmFHc2FZSElKUm1zVjlndVFtOGgzMnp3MHlHbVhLRWZsV0UzZWhQZWxWYjU2dWxqTEE2U2U2amRlUEZXV1ZZVUJrQ0d2U0FXdWZRc3R1c3IwaW9FcmY3cE1lYllmaEFrRE56XzZKelB6MlhnMWpfbHJjQ09ReDlkc0x4UQ?oc=5",
-          "source": "WSJ",
-          "date": "Fri, 18 Dec 2026 17:05:46 GMT"
-        },
-        {
-          "title": "Inflation Finally Hit Reverse in November. The 1 Thing Families Can’t Live Without Is at a 3-Year High.",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPajRwckh1VHhoSFB6ZFlyMlB3a1NiLWx1SXdkVkR0aWhWb0hBZWcwRktNMXRZeVhhZXQyX21Wb1o3OGJLWUdGX25pcVUzaDYxekpYN2RsdzdMcDQ3cVllb3E1eTBGdXpIRkxHVzZGcGM2RTVMWVZIOFlmUWJRRndvWTNLbW5WU2xmRGZTTlFCb1U4Rk5uWUdEX1kzRGE?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 18 Dec 2026 16:48:44 GMT"
-        },
-        {
-          "title": "The price of gold today, Dec. 18, 2026 — and the best places to buy",
-          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtUWlPS0NmbW9XTW44Z1oyZ3RoWGVZeU4yRTZmblVha1pfNDZQRUE0QmtOQWh5Z2RLcVhVMGRLcXhhSEZCZXNWNGdjTkZzVENxeTNzMlVkV3F5WkN1a1pnZVhqcEhPa3JMMkdSajItdnV3QdIBd0FVX3lxTFA5RVk5VE8teGtLa19ybzNuZjVkLWh1c204V0szX29BWDVrWDZwQ1laMUNkMXg0S2JuVFU0UjdxNVpaY2piZFliVnhqeGwyVXgtSUZUZGxHSTBpSkRyUjlCVjlZamdkTjBiS293YlF3QkhGbC0wSEM4?oc=5",
+          "title": "Fed may pause in January as AI trade and credit markets wobble, says OnePoint BFG's Boockvar",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5",
           "source": "CNBC",
-          "date": "Fri, 18 Dec 2026 16:46:55 GMT"
+          "date": "Fri, 18 Dec 2026 22:51:51 GMT"
+        },
+        {
+          "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5",
+          "source": "Kitco",
+          "date": "Fri, 18 Dec 2026 22:36:19 GMT"
+        },
+        {
+          "title": "Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM0FhS0V4cG5KdnBVMUxtVUtIaTFIbUg0YzE3LV9pVHdOMWttZnpuUm0tSHRDY05mR1c0bVZHMnROT3VRNGU1SHhka0xBYTR1Zl9SVGhsSWdoZjBKTGtRdnU1MnduM1FqN3YzSUk2SWViTERoWHF5azRNbks5djRVZ3pQR1d5ZUVMRTZsenhhYU1wRlBvb3J4NFhPSVVObnFfX3pEM0hOR3NsNkM3WFNlc2hOSTM?oc=5",
+          "source": "Kitco",
+          "date": "Fri, 18 Dec 2026 22:32:58 GMT"
+        },
+        {
+          "title": "Watch Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzR2OEhuRmZaanMzdjBuaVI5Vl92d2F2emd1X3pMeUZuWGlRODZOQ0Nnd2N3ZFNiMEVTTElMR3lWWThrN0hMUjRld3IyZzNMLVp0UmllUFVKYWM1ajdNbHJobUcxUmtUN0VfVmhtc1hLOC1ER29DZzhpUmtQUmlnUXAySkE1YXVvbkhrbHh1cWZ5Zl8welJ3b0pWTDNoeTg2SVFkWDV3R3pacjMtZjNFOFloYmU?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Fri, 18 Dec 2026 22:27:58 GMT"
+        },
+        {
+          "title": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
+          "source": "WSJ",
+          "date": "Fri, 18 Dec 2026 22:13:00 GMT"
+        },
+        {
+          "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5",
+          "source": "Kitco",
+          "date": "Fri, 18 Dec 2026 21:23:05 GMT"
+        },
+        {
+          "title": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEhaZkJocktPT3lzRkctTXJPMjMzOUQwWk1ZRTJwZ3lqR1AwRGE5WlJjTDh2NGI2bnB1QzFnV3o1TnE5dWFWS1FvNW5DcHVVX2ExSGV5aGRieFVheVZVcGZNRXNod09VOTRQdmRfQnVwZVNJU2o0eFFISFpTQ2ZVal9leEZLTnFfcmhZV0FGUUFWTHFLVExHVU5rRGI1Z3ZiSEpFMkx5WjI0cjBuNjZRXy0wX3BidzhEZm1xSVd2MldQV2cwSzBKZw?oc=5",
+          "source": "CNBC",
+          "date": "Fri, 18 Dec 2026 20:46:45 GMT"
+        },
+        {
+          "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
+          "source": "Bloomberg",
+          "date": "Fri, 18 Dec 2026 20:45:34 GMT"
         }
       ]
     },
