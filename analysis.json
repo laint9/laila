@@ -3,6 +3,116 @@
     {
       "engine": "rules",
       "direction": "flat",
+      "headline": "Vàng thế giới đi ngang 0.00%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới 0.00% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "nhan_dinh",
+          "title": "Chứng khoán Mỹ (S&P 500) +3.33%",
+          "detail": "Chứng khoán tăng mạnh cho thấy khẩu vị rủi ro cao, nhu cầu trú ẩn vào vàng có thể giảm.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,24 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-20",
+      "at": "2026-12-19T19:44:58.765Z",
+      "worldPrice": 3657.75,
+      "worldPct": 0,
+      "news": [
+        {
+          "title": "Quỹ vàng lớn nhất thế giới bất ngờ mạnh tay gom 14 tấn vàng trong một ngày, lớn nhất 15 tháng",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeHp5WXRNM19GQnk1VHFmcWJUa3FHc2Ixa1NzWGk5N204S2xNVHRGZ1BOUmQ0c0tYUlBLSjZQajZFalZtMWU3cTljQ0dmSmJIdGNEOGpaVDdOZmM3TFhjWGZKU0ZxVmUzUzBOS1M5RUlOV05xUFdEbnhDSFo3X0dZaUJMbzU2UHMxUGVTT1JCQ0Joc3ZlaFUtNnlCTFBVdEI0Q2hCQ19TelVMZkg4am5BTEdfbU1KOEZFc3QzbFRUZm5NVm43MVlXU1dMWjI?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 19 Dec 2026 17:03:00 GMT"
+        },
+        {
+          "title": "Trump Says He’d “Like To” Fire Lisa Cook, the Fed’s Rate-Hike Hawk",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdGliR29YOF93TTJxR0JRdFJxeTI2elU1ZVcwbktCdE55TW9TUjJ4enRkdXlWU2RlTVIySlozREJLcGs0YnJTZG40bVlseGxjbTdFRDBPelIyU2JrN19Ra09WeHFtUFBaaUVBOFR2ZW1tTXc1M2N0ZUpDRVkwQzNTdEdpWDM1RHpTVzJvWGJwMzg?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 19 Dec 2026 16:57:30 GMT"
+        },
+        {
+          "title": "Wall St Week Ahead: Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+          "source": "Reuters",
+          "date": "Sat, 19 Dec 2026 16:08:09 GMT"
+        },
+        {
+          "title": "Có 500 triệu đồng, nên mua vàng hay đầu tư cổ phiếu?",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONkFOLTJfcnZfclF1UlBUbDFUQndOeTRpYkoyWEN0S0NCWFFaUWhQbkFoRUM4eVJrNU5DX2tPeWNZX3c5RDJ6enBlR3VneURRVWg4TTRYYmJ0VVNib2VGN2VLSnB3Y0lxOEFndGRFVFNBdllIVWVvWUlMd09TTzQyci1PSXRwdmh6SF9oVmtzenU1Rkl6?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 19 Dec 2026 14:41:00 GMT"
+        },
+        {
+          "title": "The economy is beset by high inflation and an AI backlash. Will the new year be better?",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMFFIOU9EUTZ5d28xMmJoNmhBSFVGSFIzLWk5RzNEdlIxYzV4NDhyNnRvRFF3bUJmOG1jM3VwbjYxc05IYndKbkNWdTlzYlpfOFg1NTdjRnNtRDJMc3Zra25aaEYxeUhaRG9xakNvT1RpeEFrMnhiUkhqVFNkUUYzcktpYXhNY1poVGRTdDNfUGF3WlA5dDB2VC16STR2UHZUYWIyM2pJRXQ1Y0xNdmdzMkhiaGYyUHVTeDBRWmp2LU43Q1V1clhr?oc=5",
+          "source": "MarketWatch",
+          "date": "Sat, 19 Dec 2026 14:00:00 GMT"
+        },
+        {
+          "title": "The Fed Is “Playing With Fire” with Rate Hikes. Bank of America and JPMorgan Are Closest to the Flames",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTWFJUVFtU2VOSHVrN1dENm1FWTZYSnBnQTZ4aDFlR3ZRWGZLMGMxRzVrY0V0X3Bad3I1NXpwQ0lXR0VuaVgxRnpGUkViUTBLeUxfZDRySDVUQXM3UHE0QXYydWZTcUw0WklvQTBpcENqQ0duZkhaS1hSdHBkY1EzSERUQk84Tk5TeUVfS3BPLVJOQ2xSdkZJ?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 19 Dec 2026 13:20:35 GMT"
+        },
+        {
+          "title": "Kịch bản mới nhất về giá vàng trong tuần Giáng sinh",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSlBZdkdZNjJaZEJHTFdiaUZHc3BfVmIxUE50UVR6THpocVBWSy1DTHVXXzhPa0hyUWFkd2VpbUU2SktNeURya19LdEJJc1VSY2diTURNUGJOV3ZHVm9XV3NURXpWcEtIX1FPUFpVNXUydEdmdUFKU3BTQWpvSy1iMG56UGJnX1JDWDZrU0NXSE5uRlJYYWl2Ri1Dd0dkb1g4UWwwMzAtbFJqZw?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 19 Dec 2026 13:00:58 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 19/12 tại SJC, PNJ, Bảo Tín Mạnh Hải, Phú Quý và Mi Hồng…: Mất mốc đỉnh tuần",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPbGRqWm9qME1FcHNCVXpBNG5fcFhHb1ZMeXQ0VlF4a21jZEhLZkVMb2Q3RTNmZEprRUN5SGNHN2wxX1FoUlVzSmpESUN1Z2U5LThiNlNrLXZTazFseUZQSjYwMGh0QzFJYXp4bDRVV05IUVZJbk5kS2hCQmVaZjAzWDNWdEp2bVZIMmJEbmYxVXM1cTBrY1h4WWNQZjljMm41TnpKeEVtbnhCMVZuX3ZDTjJ4RktrZHcwTGt3Zm13Q25Qc0NQbHVZ?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 19 Dec 2026 11:48:00 GMT"
+        },
+        {
+          "title": "Inflation is supposed to cool in 2027, but the flare-up risks are just around the corner",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaE0tZGY4UFZBMkUtanFZRVJueUFxUXljQ1pEeGpWSjRZd0pfakpwVDZqMDU1S283YS1XM29IUWR4a2piUVFJVTR3Y2wzNklCNE1lbUJfRGpsbUw5QUhHMnVXbkhiX2RqTFVZVHBJX3Mxc1dlU3lPVkdTTDYyRVZtU3h6X0lralBpa0gxdDJjbjJuOUtGX1JUUGJBbDY4ak1PNWE5UEI1RTNZX1E3NE54QlJPNy1zeW5aQlItQzI2UEVGZVZjTEVuSUtTeU9QNGpVTWFKamtDY1pYZ1A4?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sat, 19 Dec 2026 11:00:00 GMT"
+        },
+        {
+          "title": "Bắt 3 người buôn lậu gần 2 kg vàng 9999 từ Lào về Việt Nam để hưởng chênh lệch giá",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODVEc3o2X1B6RXRRbVRhRzllSkRWTXJEci1SVmkxS1R1T0lfbml3dHBlQkdxQi04Si1KcmZqbGFvd1hSd0J6aXkwcW52Q1ZMQzkzWEhBR0JxWXhwSUdUQ3htaDRNWkJyRTRmeGhsLXZidWF4NElQeDBrdEtyYW9IbkJkMWlJbWZLam9icXBQNXlqYkR2ZmN3N091YkR3b1lyaHdzYldJSEV6bGpOeUN4QkstM0tleWxIXzA5cGRLWkgyUQ?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Sat, 19 Dec 2026 09:17:00 GMT"
+        },
+        {
+          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+          "source": "WSJ",
+          "date": "Sat, 19 Dec 2026 08:53:28 GMT"
+        },
+        {
+          "title": "Giá vàng giảm tiếp, quỹ vàng lớn nhất thế giới vẫn mua hơn 14 tấn trong đêm",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdjV4T3NnM1dfZlhjanRJM0xMMEhJcjhWZGZJWm9EekJ4WHNGa0M2M0JocVJhN2tPZHhBOTA4TG5KZFl2dXFPUy0xYl9EaGdibDY2TzNHVnJ4Y283YUE2dEFwRWc4dXk2ZWZJckloRnk2WkIwczhoc09rVEdFaWduNTBXLXJ6LURRWk1QdFRzN2ZmOWpJbXRYN1FoSlBEWjlNS01TZ3d5MFViM0ZVX3gtQU9kakFoVTZTVnQzMC1FVjdCbUhfYm9TRQ?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 19 Dec 2026 08:41:08 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
+      "direction": "flat",
       "headline": "Vàng thế giới tăng 0.01%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
