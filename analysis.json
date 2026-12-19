@@ -26,15 +26,57 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-19",
-      "at": "2026-12-18T23:51:55.355Z",
+      "at": "2026-12-19T04:57:17.784Z",
       "worldPrice": 3657.75,
       "worldPct": 0.006014988257097,
       "news": [
         {
-          "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+          "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải có xu hướng giảm",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTE4UnBLVmJMaEVtSTd1cGRCaWxlOHhOaTBQT3ZkM3kxbGtJYnVwc216TjhhbUR2QmNwUTg1T3IxWEJBSV9jV1hKdE5IUXA4VDk2ZVlWN2hLaEMtR1lLNFIwSHBPLWJtdjBOeDIxeEZrZUtBRG14aXJ2UC1Oa3NlYlpaODR4RUo3eWI4YWFBRWE3V1FDTFg1MzJWVVhaSjNMWUJPblZlRS1lTk4zZ3dGLUtFTW1zOG1XeGxiRTlXam54endjMkg3ei1VNTc3bThOLVdfTTh2YW9ZUl9jT241anNTd1NWU2M?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 19 Dec 2026 04:10:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn đồng loạt giảm",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBraHpVTzNULUdHdE1vaGZLYzZyWmgteG94ZGZENzE3cVhjdmVCZUYwREgxYkF6S2JVaWlkSzBFdFhlTTZKQ3pFcjdFZ0hFa1o2LWp6Q3RCM1huMGk0bGsxMVRqMXZmWjZtd1ZzWjdPaWhha01TNkRpcFdiYlQ2dw?oc=5",
+          "source": "Znews",
+          "date": "Sat, 19 Dec 2026 02:49:28 GMT"
+        },
+        {
+          "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
           "source": "Reuters",
-          "date": "Fri, 18 Dec 2026 23:27:43 GMT"
+          "date": "Sat, 19 Dec 2026 02:21:46 GMT"
+        },
+        {
+          "title": "Vàng thế giới, trong nước đồng loạt giảm",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0E0cU1sYUtKekI2VFk1RXNvWkFBYXhhWnFnX2lXeHRiYjFpV2pfYW1wbDlSM2FxTFAzcVY0cUV2OGgyNXdKLVBvYmlSakNYMmlVSjRXZGl4a25MVUlZeVNiWnR6ckxxbk1Nc0R6VnVkVy1JV21tbmlFd0RKS1ltUGRZY3ZNR3JZM0E4VXFxZU54SjlzODk3TGRR?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 19 Dec 2026 02:14:14 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 19/12: Vàng miếng SJC và vàng nhẫn hạ nhiệt",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQW5GQWN1Zi1WYTZKLWJjcHFYNTV3UG9aRmtMM1ZzcjlLTVNUWmhqNUlRNURCd1k1SVE4eW9wZFhFREROVzNNMmVfQ3hBWjBVR0NuNXluRXpPVmxCU1lIQm50cGtlS2lpUERQYTJua0gxTTNWWE1jLWVQUEs1OVhFUUFnWTlEVUJvWDFwMXpGem55ZVVKVHY5R21n?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Sat, 19 Dec 2026 02:08:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 19.12.2026: Quay đầu giảm trong ngày cuối tuần",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcUdNcjlMMjVQTjBrU3ViM2laU2ZkLVM1ZGlKR05GMEJxU1UtSl9vcWxLQ19ET2RxYUxXaDBlVFdibnJTRDAxSE5zYVJ4UmZjNU84N09kVEh1bjdJN0xjbEFRVm9uaGlyWXZpN3hIbFJUSjhDNi15NUZfVXRmX1hMYlludVdDUWsxUUk4NkUxenZOOG9IOWJvSmhwM3NuWHNEQUJMT1prUQ?oc=5",
+          "source": "Báo Thanh Niên",
+          "date": "Sat, 19 Dec 2026 01:50:00 GMT"
+        },
+        {
+          "title": "Giá vàng giảm hai tuần liên tiếp, SPDR Gold Trust bất ngờ mua ròng 14 tấn vàng trong một phiên",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQakx1OS1LOWI0cmhSWnNnRzNqSWpiaEtrdUJ6bnBMbFpGa1NoT0I5VHkwbWNYSExkZ2xyTWNMLUhVMkxTQWNDcks1OGZfQjdNYkhYV1RsV3hWUjMtZkdKcmNtSmZaZDhQbXFtanByVGVIVmFCbS1vbERLSkdNWGMxZGxqbG9SSE5hYm41b0s3Y1RPek5Qa01KZGtweXpVNW5LUnY4cWk4aDlmSVFWSk9DVXRPQ3M1YmFIbmc?oc=5",
+          "source": "VnEconomy",
+          "date": "Sat, 19 Dec 2026 01:31:50 GMT"
+        },
+        {
+          "title": "Giá vàng 9999 Bảo Tín Mạnh Hải hôm nay 19/12/2026 bao nhiêu 1 chỉ?",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1I5cWFOZm9MZHJZZ2oxTmg3akRNY0NCeU11WmtlT0FDckE0SHFETG9KSlBoN3lEZW1RZS1RTFJDbnlvdFVoeHBnZTF3LVhRRTNNczREU01SS3pPaE4xeTFnbzlKZFhKQUNMN1lTSHI5UGhjVXJsd05PT3lzT19tUmN0TXZtVzhQVnA2N1VpWUNNYWpON1hCYjlYTGVBbzZ4TjJPUktBOA?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 19 Dec 2026 00:59:00 GMT"
         },
         {
           "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
@@ -58,49 +100,7 @@
           "title": "Fed may pause in January as AI trade and credit markets wobble, says OnePoint BFG's Boockvar",
           "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5",
           "source": "CNBC",
-          "date": "Fri, 18 Dec 2026 22:51:51 GMT"
-        },
-        {
-          "title": "Gold and silver slide as U.S. dollar rebounds and Wall Street extends rally – Kitco PM Report",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNeTVOVXhwbklPYmt4akg4eE15Q0R3bGk4amJyNVRibkJsVHExLXhwbWloRTk5aDBuVEEySldKb09Ya0s5aWQxcFo3VWNWN0RiMGttOS0zcEwza0VpN05FS0JSNXhrbHV0ay1zemU1cXRvVVpUMFd0NlhJVnhSbFN2eC1RS0loQTdHQWFlMDVGSnFtUkRRVmt0aFQ4VU1tSzhNblp3ekQ3bzhocE8zSXh3MlA5R2dkUzA?oc=5",
-          "source": "Kitco",
-          "date": "Fri, 18 Dec 2026 22:36:19 GMT"
-        },
-        {
-          "title": "Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM0FhS0V4cG5KdnBVMUxtVUtIaTFIbUg0YzE3LV9pVHdOMWttZnpuUm0tSHRDY05mR1c0bVZHMnROT3VRNGU1SHhka0xBYTR1Zl9SVGhsSWdoZjBKTGtRdnU1MnduM1FqN3YzSUk2SWViTERoWHF5azRNbks5djRVZ3pQR1d5ZUVMRTZsenhhYU1wRlBvb3J4NFhPSVVObnFfX3pEM0hOR3NsNkM3WFNlc2hOSTM?oc=5",
-          "source": "Kitco",
-          "date": "Fri, 18 Dec 2026 22:32:58 GMT"
-        },
-        {
-          "title": "Watch Goldman’s Top Analysts on Why They Expect Lower Inflation in 2027",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOXzR2OEhuRmZaanMzdjBuaVI5Vl92d2F2emd1X3pMeUZuWGlRODZOQ0Nnd2N3ZFNiMEVTTElMR3lWWThrN0hMUjRld3IyZzNMLVp0UmllUFVKYWM1ajdNbHJobUcxUmtUN0VfVmhtc1hLOC1ER29DZzhpUmtQUmlnUXAySkE1YXVvbkhrbHh1cWZ5Zl8welJ3b0pWTDNoeTg2SVFkWDV3R3pacjMtZjNFOFloYmU?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Fri, 18 Dec 2026 22:27:58 GMT"
-        },
-        {
-          "title": "Trump Signals He Wants Lisa Cook Out Ahead of White House Panel Findings",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPemJsUFBObWdyMlF2SXVuaF9lZDRBSDlPQlMyNFdKU3lZMFdFcDhwNUE5V1FxY2stS1RweDZFclRmR3dlaXl5ZFJhT3VldXEtcmhybDVVQUpTeC04RG1neEIxVDI3ZnJlRWcxVWFBV2QtOGtleGdGVU56R0hYODhLTkthOVRLM1UzM2JRNUhpVVE1RDRuS3lrZ3c4eHA2MFU3X0pSZHljSVhSVVUtb2tQUlloM2lOemQxX0o3ekNSZ0tTQkhL?oc=5",
-          "source": "WSJ",
-          "date": "Fri, 18 Dec 2026 22:13:00 GMT"
-        },
-        {
-          "title": "Gold’s resilience faces another test as U.S. dollar hits 21-month high",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOcGFJOVpFck5NU2VhWEZLTkxpRVVlTV9fZG5GZnRoYnM4cEh4Qk5qYzF2MENsVmlsZG9pRDZMT0ZWUC1jbU1EZjQtVFZYeUlDSzNPUWN3bnNZYkwtVy1nenFiZ3liajkyWHpRSjhCaUp0eEpRR1pZYkZOc1F3X3h2RXd0eGNZNjdGX0x4SjlaUW1yRWl2enl5cG9zRzlsUzlrYW9fNk5EcTQ3LVJMSHZ3?oc=5",
-          "source": "Kitco",
-          "date": "Fri, 18 Dec 2026 21:23:05 GMT"
-        },
-        {
-          "title": "Goldman's Tony Pasquariello on the Fed: The third and final rate hike will be in January",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSEhaZkJocktPT3lzRkctTXJPMjMzOUQwWk1ZRTJwZ3lqR1AwRGE5WlJjTDh2NGI2bnB1QzFnV3o1TnE5dWFWS1FvNW5DcHVVX2ExSGV5aGRieFVheVZVcGZNRXNod09VOTRQdmRfQnVwZVNJU2o0eFFISFpTQ2ZVal9leEZLTnFfcmhZV0FGUUFWTHFLVExHVU5rRGI1Z3ZiSEpFMkx5WjI0cjBuNjZRXy0wX3BidzhEZm1xSVd2MldQV2cwSzBKZw?oc=5",
-          "source": "CNBC",
-          "date": "Fri, 18 Dec 2026 20:46:45 GMT"
-        },
-        {
-          "title": "BOJ Faces Tougher Path Ahead in Face of Hawkish Fed, Weak Yen",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeGpTTG1OZWx6ZEFITlVIajU0UVhUTDVRLVVZQ0swLWNoTmJIX2NneHFPSzkyS1EwVTc4TXZfUDg4ckJxN3hMY2ZDajF3Um01TWFNMC02NTNXcExWbkpMblZQNlA0NC1Nd1Zzdno2NXpaaVhBc04xYWQyVXZnUG5QaG5rYTUwTVdwd2hyTjJJOGYwRFNrNnAzcnM2aDZUTGt4azZVa0lVMnRXdEdMNjdTNg?oc=5",
-          "source": "Bloomberg",
-          "date": "Fri, 18 Dec 2026 20:45:34 GMT"
+          "date": "Fri, 18 Dec 2026 22:47:53 GMT"
         }
       ]
     },
