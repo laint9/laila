@@ -13,6 +13,12 @@
           "sources": []
         },
         {
+          "kind": "nhan_dinh",
+          "title": "Giá dầu WTI +4.09%",
+          "detail": "Dầu biến động mạnh làm thay đổi kỳ vọng lạm phát. Kỳ vọng lạm phát cao hơn thường có lợi cho vàng.",
+          "sources": []
+        },
+        {
           "kind": "su_that",
           "title": "SJC đang cao hơn giá thế giới quy đổi 20,24 triệu/lượng",
           "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
@@ -26,10 +32,40 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-19",
-      "at": "2026-12-19T04:57:17.784Z",
+      "at": "2026-12-19T10:39:20.221Z",
       "worldPrice": 3657.75,
       "worldPct": 0.006014988257097,
       "news": [
+        {
+          "title": "Bắt 3 người buôn lậu gần 2 kg vàng 9999 từ Lào về Việt Nam để hưởng chênh lệch giá",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQODVEc3o2X1B6RXRRbVRhRzllSkRWTXJEci1SVmkxS1R1T0lfbml3dHBlQkdxQi04Si1KcmZqbGFvd1hSd0J6aXkwcW52Q1ZMQzkzWEhBR0JxWXhwSUdUQ3htaDRNWkJyRTRmeGhsLXZidWF4NElQeDBrdEtyYW9IbkJkMWlJbWZLam9icXBQNXlqYkR2ZmN3N091YkR3b1lyaHdzYldJSEV6bGpOeUN4QkstM0tleWxIXzA5cGRLWkgyUQ?oc=5",
+          "source": "Tuổi Trẻ",
+          "date": "Sat, 19 Dec 2026 09:17:00 GMT"
+        },
+        {
+          "title": "U.S. Stocks Fall as Tech Fears, Fed Outlook Cast Long Shadow",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWW5KNlFWWU5NWkEtbFR4cU9ZeUxlNlo1Y2p3R2c2MGNJbTdrVFlmRGt5UHRNcmgxRG1BOWlBc0NkTzBIbldNZ21KdzFXakw2OGtlMVNCR3hmSGFpN2c2bVlWdUxPMWZuUHVfRW1oaG5GaFRuY3ZYS0JaanByWTlSR3Y5YTduNmtHT1RCRGY3MlZkaGZYZ2lVdXRwMUZHdlFXbGNPQQ?oc=5",
+          "source": "WSJ",
+          "date": "Sat, 19 Dec 2026 08:53:28 GMT"
+        },
+        {
+          "title": "Giá vàng giảm tiếp, quỹ vàng lớn nhất thế giới vẫn mua hơn 14 tấn trong đêm",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdjV4T3NnM1dfZlhjanRJM0xMMEhJcjhWZGZJWm9EekJ4WHNGa0M2M0JocVJhN2tPZHhBOTA4TG5KZFl2dXFPUy0xYl9EaGdibDY2TzNHVnJ4Y283YUE2dEFwRWc4dXk2ZWZJckloRnk2WkIwczhoc09rVEdFaWduNTBXLXJ6LURRWk1QdFRzN2ZmOWpJbXRYN1FoSlBEWjlNS01TZ3d5MFViM0ZVX3gtQU9kakFoVTZTVnQzMC1FVjdCbUhfYm9TRQ?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 19 Dec 2026 08:41:08 GMT"
+        },
+        {
+          "title": "Gold prices slip 0.37%",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPc2wzTnJra055SXdWVnFlbW5xTktVLTFLRXBUQW0zMm82dnV5LVFqUnQ0RkpsSk9qZFpvemNkbmF2QVc3X0lqT0haQlg5bkZCcENMZVZybXBPVE1Hd19Mc0txLTlkcWRWSUF6Wl8tNldZbm1FYU01Zi1uWWhVUkdRMDAxcXltVDg?oc=5",
+          "source": "VnExpress International",
+          "date": "Sat, 19 Dec 2026 07:55:58 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay (chiều 19-12): Giảm nhẹ",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR3I3akQ3TFU4Z05BWXRydUJtVy1EOGpaMnUzQkN3WWZZb1QtLVhjanJ2eFY0NGticzBoc3BUVjhoVHJUUEdFeHFRNGowekJ3U1ZGYmJQOERVeE1NMUJxdS1LLXU0TXRwZmJndkcwMmZzRzFjYXg4dlduMjgyZE5QcG1qNkR5T3BQ?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Sat, 19 Dec 2026 06:02:57 GMT"
+        },
         {
           "title": "Giá vàng nhẫn trơn, vàng miếng sáng 19/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải có xu hướng giảm",
           "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTE4UnBLVmJMaEVtSTd1cGRCaWxlOHhOaTBQT3ZkM3kxbGtJYnVwc216TjhhbUR2QmNwUTg1T3IxWEJBSV9jV1hKdE5IUXA4VDk2ZVlWN2hLaEMtR1lLNFIwSHBPLWJtdjBOeDIxeEZrZUtBRG14aXJ2UC1Oa3NlYlpaODR4RUo3eWI4YWFBRWE3V1FDTFg1MzJWVVhaSjNMWUJPblZlRS1lTk4zZ3dGLUtFTW1zOG1XeGxiRTlXam54endjMkg3ei1VNTc3bThOLVdfTTh2YW9ZUl9jT241anNTd1NWU2M?oc=5",
@@ -37,22 +73,16 @@
           "date": "Sat, 19 Dec 2026 04:10:00 GMT"
         },
         {
-          "title": "Giá vàng miếng, vàng nhẫn đồng loạt giảm",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBraHpVTzNULUdHdE1vaGZLYzZyWmgteG94ZGZENzE3cVhjdmVCZUYwREgxYkF6S2JVaWlkSzBFdFhlTTZKQ3pFcjdFZ0hFa1o2LWp6Q3RCM1huMGk0bGsxMVRqMXZmWjZtd1ZzWjdPaWhha01TNkRpcFdiYlQ2dw?oc=5",
-          "source": "Znews",
-          "date": "Sat, 19 Dec 2026 02:49:28 GMT"
+          "title": "Gold Price Canada Today | Live Gold Price in CAD",
+          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+          "source": "Kitco",
+          "date": "Sat, 19 Dec 2026 03:09:48 GMT"
         },
         {
           "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
           "source": "Reuters",
           "date": "Sat, 19 Dec 2026 02:21:46 GMT"
-        },
-        {
-          "title": "Vàng thế giới, trong nước đồng loạt giảm",
-          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY0E0cU1sYUtKekI2VFk1RXNvWkFBYXhhWnFnX2lXeHRiYjFpV2pfYW1wbDlSM2FxTFAzcVY0cUV2OGgyNXdKLVBvYmlSakNYMmlVSjRXZGl4a25MVUlZeVNiWnR6ckxxbk1Nc0R6VnVkVy1JV21tbmlFd0RKS1ltUGRZY3ZNR3JZM0E4VXFxZU54SjlzODk3TGRR?oc=5",
-          "source": "Báo Dân trí",
-          "date": "Sat, 19 Dec 2026 02:14:14 GMT"
         },
         {
           "title": "Giá vàng hôm nay 19/12: Vàng miếng SJC và vàng nhẫn hạ nhiệt",
@@ -77,30 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa1I5cWFOZm9MZHJZZ2oxTmg3akRNY0NCeU11WmtlT0FDckE0SHFETG9KSlBoN3lEZW1RZS1RTFJDbnlvdFVoeHBnZTF3LVhRRTNNczREU01SS3pPaE4xeTFnbzlKZFhKQUNMN1lTSHI5UGhjVXJsd05PT3lzT19tUmN0TXZtVzhQVnA2N1VpWUNNYWpON1hCYjlYTGVBbzZ4TjJPUktBOA?oc=5",
           "source": "CafeF",
           "date": "Sat, 19 Dec 2026 00:59:00 GMT"
-        },
-        {
-          "title": "Trump Renews Wish to Fire Fed’s Lisa Cook With Report Due Soon",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZzdBUW56bWtPNktqdzFBSkx4cWRicFRUNG4wOUxvRFQtalNVWGJ4bVBVa3JZS1Zpdk1QQWt3UFRVa1JzZHdhSDdVNXZUbVRTVzlxSGU2RVFsZW1CbE5oOFRhTGNyZFNTUWM4WHRhNW01NEdpSHB4VTJXRnl1Q0hOd3BrSU11dnROMXBfZ1pFWlZEakZJVEJiV29LUlNLWXpmUFczVkhpQk5BMEE3OVB2SnNhVQ?oc=5",
-          "source": "Bloomberg",
-          "date": "Fri, 18 Dec 2026 23:25:07 GMT"
-        },
-        {
-          "title": "Trump Renews Critique of Fed’s Lisa Cook With Report Due Soon",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeXRZc3RnczdteDFpT0VkcVRsV3J6LV9sbjd1djN3R0tjc2JUQVAwRFloNlZGalNWODRfVmR4TG8xTFhFWWN4aXZMRm4tQnRpUkxIbFlfeWhVUlE4OFlhSENFTnl4YUFkMUZMOGV2Z25kb0dXU1dhWk9Cc0N3cTNuOVdFYkxRSTJmV0JkUWk1VmtJNW9BMVBSNDZIUER4cUxEeDhJb1UwOFFCa3dSMk5FdA?oc=5",
-          "source": "Bloomberg Tax",
-          "date": "Fri, 18 Dec 2026 23:25:00 GMT"
-        },
-        {
-          "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYnVrNmZCS2hUWkhvN2NvWWtRdWtkeFNMS3dXR0k2WW9OOEdYc3hWOWU2Q3NIaWJwZHllMWJ5QlY2bnl1RGtpZ3lwSXhldU9DWjBhTzJqaENEN2lWaFBTdEpsV0hwQnlTcC1ZT180NkFaVDlacEh2TTJsemFILUpnMFlNMXJISUl0czZEYVp6Z01FSjdtdzFZQ3VQSm9hZkUtelFDeUZ1QQ?oc=5",
-          "source": "Reuters",
-          "date": "Fri, 18 Dec 2026 22:54:46 GMT"
-        },
-        {
-          "title": "Fed may pause in January as AI trade and credit markets wobble, says OnePoint BFG's Boockvar",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMVpJcnNXdDdzd09Db2lQZ1lBTlNqQWJlanlpQVVKcERITUtXUjBDbmExalFrSzRrLWdCdkRNdTRiLTNiYnZhcXZ4c2xaQi1JX1lmQXNMeDJQeThIaXNBNWd1NEFZY2R6anNncHNsWDFZTldFWWw5Y01Ya18wc05nVkZ6bkJrdG52eHZqYmtrUGxrZlVKRENPNU0wT3l4d2NjS0tCMFdtV1VRbnAwZ1U3c1ZTNlhoa1pTdThmeFNTTmUyQTZQdUdDLW43bEFNQQ?oc=5",
-          "source": "CNBC",
-          "date": "Fri, 18 Dec 2026 22:47:53 GMT"
         }
       ]
     },
