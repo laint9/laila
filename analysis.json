@@ -13,12 +13,6 @@
           "sources": []
         },
         {
-          "kind": "nhan_dinh",
-          "title": "Lợi suất trái phiếu Mỹ 10 năm tăng 0.12 điểm % (còn 4.98%)",
-          "detail": "Vàng không trả lãi. Lợi suất tăng làm chi phí cơ hội của việc giữ vàng cao hơn, dòng tiền dễ chuyển sang trái phiếu.",
-          "sources": []
-        },
-        {
           "kind": "su_that",
           "title": "SJC đang cao hơn giá thế giới quy đổi 20,24 triệu/lượng",
           "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
@@ -32,10 +26,34 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-21",
-      "at": "2026-12-20T18:46:40.210Z",
+      "at": "2026-12-20T22:16:23.838Z",
       "worldPrice": 3657.75,
       "worldPct": 0,
       "news": [
+        {
+          "title": "3 US Defensive Stocks for Investors Worried About Inflation and Higher Rates",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPYjAtWnB5YjMtSGozUlBlREhRM3BHR0s4WjRJVURmN3RRRDNVaFRaN2RabU9ZdWQzVnl0eHJZdU12MkhpX0cyS3VONkowd1RDRDE0d1lfOHRxY2JiZ2VMU0NsZ0hIT0RXbTh5dUlKeXY1U3kxRFg0QkdzVGU4Sllhd0U0QkRhd1Q1ejB5R08tVnFSYjl4YWVlVzg2ZUc?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 20 Dec 2026 20:05:56 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn ngày 21/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmFqM0VXT1ZVTmpSUW9mcmoyTGp3NE1Db2NBNGdKS2Z6UEljOTBRYUx4V3ZpUlBNeDBXRzIwbFNGS3pJMm5xSjdJRkRBRC1aZ1ozRWs2SEs1UmdUMzNWWUpIOG9oQllGYzNoQklPMHRvRDhjd1o5c2tWSzZfd01NeXFJd29CWUNYQXVhdFZCX1lkc1BGTkxfcWhSa0JGNzJQNTRpYVlBVUdrVU5nRW9PMndEZDF2dVptSXBxTlc0Z19JM3R4NWZtYzdNSWZuTDQ?oc=5",
+          "source": "CafeF",
+          "date": "Sun, 20 Dec 2026 20:05:00 GMT"
+        },
+        {
+          "title": "Bond Traders Look Beyond Holidays And Expect Testing January",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaThlMndCTE8yR09HUGF5QmV0NlF4TnlXNENRY1JzY0NyUWZ6aVplZXZkY2lkeGYtdzZLSE01eXBjbGtyMUJXWmdRZF9UeENoREJhX3IwaHZKVWNHM2hiOGR5ZmtuTWw2ZmxxajdfU0pFbE1tYU1oamc3anJGQ0hpV1dlc3JzVjhJR0ZDT1JlUjZoRjZKRFpEWTUtS2tLRDFwcnhreEQ3UDdLcEh3eHFQNjNR?oc=5",
+          "source": "Bloomberg",
+          "date": "Sun, 20 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "title": "Anthropic’s Nasdaq 100 Moment, Inflation Data, and More to Watch This Week",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTG54NEl2ZGxVVkRvOGpfeGZ0R1h5RlNfbVFTWUY3ZjhfN28yd00yUXY1RzdyaTAtOVNpaEpYUjhTYUtJSm9Tb19VeDAzRE5jV0VuSlpwMUxjc0FCb3BBTG9rZ3JILXZyZTBCSlQwT0F1QjZXQ1dzQWIxZVhLUE5hYU0zVVQ5NkJ1?oc=5",
+          "source": "Barron's",
+          "date": "Sun, 20 Dec 2026 19:00:00 GMT"
+        },
         {
           "title": "Nên đầu tư bao nhiêu vào vàng để có lãi tốt nhất?",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOdS1na29SRXJrNTRBanlGMlpfM1ktTmdLQWczN2JRMFZfTzBCY0R3eE1Cb2NyV0llanJYbzFBeXJyUkNwUks5OS1NYXF4T2MtX1p5dExxc3U3TTZlSDFucFlVSVIzcEpySmxxbGIzY3FoSEVrUUlZUUNqam9pZHFEYThfRlhROWRob3E0?oc=5",
@@ -83,30 +101,6 @@
           "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
           "source": "Yahoo Finance",
           "date": "Sun, 20 Dec 2026 10:25:01 GMT"
-        },
-        {
-          "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5",
-          "source": "WSJ",
-          "date": "Sun, 20 Dec 2026 10:04:08 GMT"
-        },
-        {
-          "title": "Giá vàng đối mặt nguy cơ giảm sâu trong tuần tới",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTE3bUFpZnN6ekJCUGNFaWlpdmRiMmZfakw0cGxOU08ySVdPdmp0RVhNUi1FUkNlYlNTeHhvWWhFb0x6Uk96eXBDdEVZWGFad1hudkZSdzhJRktMa1VvTThhSTM3WjU0Wk9kUko5MkplZUNHTGFjNXEtSmthRktvMXRzcWFRWEhmakE?oc=5",
-          "source": "Znews",
-          "date": "Sun, 20 Dec 2026 08:45:01 GMT"
-        },
-        {
-          "title": "Biến động giá vàng SJC tuần qua: Đi ngang",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEp1NXJtbVhyUGR0ckM3bThSN0xfbXFLZU01WGMzVjY1UkRocnRRUC1mTTFyb1FIbGUtSW1JN3RjX0dMVnJPMUkxcl9CVXdpaGtPZTV1NFBJaTRHS3FUbmJ3eVRwN1JXZkhNSkhkUVFUQ01ramtKS21OcTBkdXEwbllGc3NuVkhJM1FZWA?oc=5",
-          "source": "Báo Quân đội nhân dân",
-          "date": "Sun, 20 Dec 2026 08:11:00 GMT"
-        },
-        {
-          "title": "Giá vàng nhẫn trơn, vàng miếng chiều 20/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải giảm tới 4 triệu đồng/lượng trong tuần qua",
-          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaDQzMXgtY1hHbUNvOUY1eXlmdEFFSXBManc4UUtjOFJkYVRUX2RsZkg4d3doQ0pzeEQ4YWhRakVpcldFSnBvSGxGLTZuVGQyRTU0Z2h5TXJzQjdXLW52SGRaNUNUT2k4Vjluc0VoVm84SFp3UnM4aEJ0UFN6SThOOHNBWWREaGxCVktfMGx0QXBMTmR2Z2NrLTJPeVJyTnNYSkJUV01aODZpSm93WGtxRDZHQVloQ1RmeEZsLXpncTVVSXhrZVUzWXRhMC1ZSGdJNW1XOXZvVlpSbHU0Vk9qY0xCVkszMG9Ma1RLcnZUeWRydjhGb1BDeVg5eWtBMHB3QnRSWEdoRFJDSm8?oc=5",
-          "source": "CafeF",
-          "date": "Sun, 20 Dec 2026 07:59:00 GMT"
         }
       ]
     },
