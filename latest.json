@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T07:55:59.254Z",
+  "updatedAt": "2026-12-20T14:22:57.275Z",
   "world": {
     "usdPerOz": 3657.75,
     "changePct": 0,
@@ -24,74 +24,74 @@
         "name": "Vàng SJC 1 lượng",
         "buy": 132000000,
         "sell": 136000000,
-        "at": "14:44:17 20/12/2026"
+        "at": "20:34:16 20/12/2026"
       },
       "ring": {
         "name": "Vàng nhẫn SJC 99,99 1 chỉ",
         "buy": 131800000,
         "sell": 135800000,
-        "at": "14:44:17 20/12/2026"
+        "at": "20:34:16 20/12/2026"
       },
       "items": [
         {
           "name": "Vàng SJC 1 lượng",
           "buy": 132000000,
           "sell": 136000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Vàng SJC 5 chỉ",
           "buy": 132000000,
           "sell": 136020000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Vàng SJC 1 chỉ",
           "buy": 132000000,
           "sell": 136030000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 1 chỉ",
           "buy": 131800000,
           "sell": 135800000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 0.5 chỉ",
           "buy": 131800000,
           "sell": 135900000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Nữ trang 99,99%",
           "buy": 131300000,
           "sell": 135300000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Nữ trang 99%",
           "buy": 126960396.0396,
           "sell": 133960396.0396,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Nữ trang 75%",
           "buy": 91835148.5148,
           "sell": 101635148.5148,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Nữ trang 68%",
           "buy": 82363201.3201,
           "sell": 92163201.3201,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         },
         {
           "name": "Nữ trang 61%",
           "buy": 72891254.1254,
           "sell": 82691254.1254,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:34:16 20/12/2026"
         }
       ],
       "change": {
@@ -109,7 +109,7 @@
         "name": "Vàng miếng Rồng Thăng Long BTMC",
         "buy": 131500000,
         "sell": 135500000,
-        "at": "14:49:18 20/12/2026"
+        "at": "21:19:18 20/12/2026"
       },
       "ring": null,
       "items": [
@@ -117,37 +117,37 @@
           "name": "Vàng miếng Rồng Thăng Long BTMC",
           "buy": 131500000,
           "sell": 135500000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         },
         {
           "name": "Vàng miếng SJC BTMC",
           "buy": 131500000,
           "sell": 136000000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         },
         {
           "name": "Nhẫn tròn trơn BTMC",
           "buy": 131500000,
           "sell": 135500000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         },
         {
           "name": "Bản vị vàng BTMC",
           "buy": 131500000,
           "sell": 135500000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         },
         {
           "name": "Trang sức Rồng Thăng Long 9999",
           "buy": 129500000,
           "sell": 134500000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         },
         {
           "name": "Trang sức Rồng Thăng Long 999",
           "buy": 129300000,
           "sell": 134300000,
-          "at": "14:49:18 20/12/2026"
+          "at": "21:19:18 20/12/2026"
         }
       ],
       "change": {
@@ -165,7 +165,7 @@
         "name": "Vàng miếng SJC DOJI HCM",
         "buy": 132000000,
         "sell": 136000000,
-        "at": "14:44:17 20/12/2026"
+        "at": "20:59:18 20/12/2026"
       },
       "ring": null,
       "items": [
@@ -173,49 +173,49 @@
           "name": "Vàng miếng SJC DOJI Hà Nội",
           "buy": 132000000,
           "sell": 136000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng miếng SJC DOJI HCM",
           "buy": 132000000,
           "sell": 136000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng miếng SJC DOJI Đà Nẵng",
           "buy": 132000000,
           "sell": 136000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Hà Nội",
           "buy": 131000000,
           "sell": 135000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI HCM",
           "buy": 131000000,
           "sell": 135000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Đà Nẵng",
           "buy": 131000000,
           "sell": 135000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Nhẫn Tròn Hưng Thịnh Vượng",
           "buy": 131000000,
           "sell": 135000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 24K DOJI",
           "buy": 124000000,
           "sell": 128000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         }
       ],
       "change": {
@@ -233,7 +233,7 @@
         "name": "Vàng 999 Mi Hồng",
         "buy": 134300000,
         "sell": 135800000,
-        "at": "14:44:17 20/12/2026"
+        "at": "20:59:18 20/12/2026"
       },
       "ring": null,
       "items": [
@@ -241,43 +241,43 @@
           "name": "Vàng miếng SJC Mi Hồng",
           "buy": 134300000,
           "sell": 135800000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 999 Mi Hồng",
           "buy": 134300000,
           "sell": 135800000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 985 Mi Hồng",
           "buy": 116400000,
           "sell": 118400000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 980 Mi Hồng",
           "buy": 115700000,
           "sell": 117700000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 750 Mi Hồng",
           "buy": 87000000,
           "sell": 90000000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 680 Mi Hồng",
           "buy": 75500000,
           "sell": 78500000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         },
         {
           "name": "Vàng 610 Mi Hồng",
           "buy": 72500000,
           "sell": 75500000,
-          "at": "14:44:17 20/12/2026"
+          "at": "20:59:18 20/12/2026"
         }
       ],
       "change": {
@@ -324,10 +324,58 @@
       "Diễn biến tỷ giá USD/VND"
     ],
     "date": "2026-12-20",
-    "at": "2026-12-20T07:55:59.254Z",
+    "at": "2026-12-20T14:22:57.275Z",
     "worldPrice": 3657.75,
     "worldPct": 0,
     "news": [
+      {
+        "title": "Experts are Not Optimistic About Gold Price in 2027. Here’s Why",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQLXN6dmhBMXhiTVNIdmpaMVZORUhGd2plTmt4M0NrSFh5T3M5OW53S0NZcXdpQWxjSHdSQnBfYk5FV1NEVDdGMjNEdmJVUjBjSV9uYl9JQklzdWMwNldqT3NPTkJnX0wzRXlMcnlmWGVEU2Fnc1RjOUFjYzItcWIxNUlXTHJKRmt0Xzh3aHl5TE9jbkV3b1B3NUQySkRQSzB5WHRpb2ln?oc=5",
+        "source": "Yahoo Finance",
+        "date": "Sun, 20 Dec 2026 12:42:44 GMT"
+      },
+      {
+        "title": "Giá vàng dự kiến khó tăng trước kỳ nghỉ lễ cuối năm",
+        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQMVZUWGpVQnQyOGdyR2VrMmlkU2FlTjhTdjcyT1k1S0tqNEpVSDVOWDA3ZnJFZVdoYkprRUpjWGxWZWwwdkYxNndoYTFGbFM3dW5yOXgxeEN6NE9zQi1YOFpfMVYzeWhKZEI2RjM0Vm9saGpVTzVXMWwtY2pxYkV5THJrZjFlcmNzR2N4VjBKMA?oc=5",
+        "source": "VnExpress",
+        "date": "Sun, 20 Dec 2026 12:38:34 GMT"
+      },
+      {
+        "title": "Giá vàng giảm tuần thứ 2 liên tiếp, rời xa ngưỡng 3.700 USD/ounce",
+        "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNXo2b1hZR1BaTHN2dVdxZ1ROVEZ2SExCYjRxWUU1bjgweHphdHFiZEJyZGtwTE1RSkN6M2RwMVFiX1ZYWlFpWFVRLThvUk13cURpR1VYM2s1Z2E3clFJSEZqNWxrWkJRdWc5NlJyWnhGNU5ycVRLeTl6Vjl5TThjVjlhVmJZVmVUS2pfMHA0T0JQOEVqN2x1Q0JHUl9JdlhrTlFHb05jVkE?oc=5",
+        "source": "Báo Tuổi Trẻ",
+        "date": "Sun, 20 Dec 2026 12:23:00 GMT"
+      },
+      {
+        "title": "President Trump Picked Kevin Warsh to Cut Interest Rates. Instead, the Fed Has Raised Them Twice -- and Sees 2 More Hikes Coming.",
+        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNZlpIMmNFQ0hDVWpyR1k0QXVOREgzbHdkU0d3Ny1ITlBYNm01TG9uNFhVaFZQVjNQR2I5ckQtMDBjaHNJU3BCeEdid2RKekZzVzBEeDd4RnZWRUJnczczMU5zcHowUF9OMzdXV2Q1RW1wakN3SWREX19CV00tU0gzSlowUml4b3lfb25mYnNIM0N3TzVPdlY5dk10RFBJa3g3?oc=5",
+        "source": "Yahoo Finance",
+        "date": "Sun, 20 Dec 2026 10:25:01 GMT"
+      },
+      {
+        "title": "New York Fed’s Williams: Further Tightening Will Likely Be Appropriate Next Year",
+        "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbTEwY3FWNkRkWmNMbkFYTlppSVNQbjc4WmVlc05KQl9acHhZTElnMGcydzUyaVBfdlNhem9KYmJlbTZUVl9xcXNKVXFxTXFGSGRaeTdZT3g5eTlnOWJEc0w5N0ZKRU44QWJFOWZWOUJTUVJVckFySDNxeG9fOXBZWjlBdXM2cG1GNDFJWVVkRWlIX1JuY3JyTHRtNDN0SmpSWDBMWHctMFpDa3c1cGdZU3hUdWx1czlXMldBNDhVbUh2Uk95Zkl5UlZNYw?oc=5",
+        "source": "WSJ",
+        "date": "Sun, 20 Dec 2026 10:04:08 GMT"
+      },
+      {
+        "title": "Giá vàng đối mặt nguy cơ giảm sâu trong tuần tới",
+        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOUTE3bUFpZnN6ekJCUGNFaWlpdmRiMmZfakw0cGxOU08ySVdPdmp0RVhNUi1FUkNlYlNTeHhvWWhFb0x6Uk96eXBDdEVZWGFad1hudkZSdzhJRktMa1VvTThhSTM3WjU0Wk9kUko5MkplZUNHTGFjNXEtSmthRktvMXRzcWFRWEhmakE?oc=5",
+        "source": "Znews",
+        "date": "Sun, 20 Dec 2026 08:45:01 GMT"
+      },
+      {
+        "title": "Biến động giá vàng SJC tuần qua: Đi ngang",
+        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEp1NXJtbVhyUGR0ckM3bThSN0xfbXFLZU01WGMzVjY1UkRocnRRUC1mTTFyb1FIbGUtSW1JN3RjX0dMVnJPMUkxcl9CVXdpaGtPZTV1NFBJaTRHS3FUbmJ3eVRwN1JXZkhNSkhkUVFUQ01ramtKS21OcTBkdXEwbllGc3NuVkhJM1FZWA?oc=5",
+        "source": "Báo Quân đội nhân dân",
+        "date": "Sun, 20 Dec 2026 08:11:00 GMT"
+      },
+      {
+        "title": "Giá vàng nhẫn trơn, vàng miếng chiều 20/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải giảm tới 4 triệu đồng/lượng trong tuần qua",
+        "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQaDQzMXgtY1hHbUNvOUY1eXlmdEFFSXBManc4UUtjOFJkYVRUX2RsZkg4d3doQ0pzeEQ4YWhRakVpcldFSnBvSGxGLTZuVGQyRTU0Z2h5TXJzQjdXLW52SGRaNUNUT2k4Vjluc0VoVm84SFp3UnM4aEJ0UFN6SThOOHNBWWREaGxCVktfMGx0QXBMTmR2Z2NrLTJPeVJyTnNYSkJUV01aODZpSm93WGtxRDZHQVloQ1RmeEZsLXpncTVVSXhrZVUzWXRhMC1ZSGdJNW1XOXZvVlpSbHU0Vk9qY0xCVkszMG9Ma1RLcnZUeWRydjhGb1BDeVg5eWtBMHB3QnRSWEdoRFJDSm8?oc=5",
+        "source": "CafeF",
+        "date": "Sun, 20 Dec 2026 07:59:00 GMT"
+      },
       {
         "title": "Giá vàng hôm nay (chiều 20-12): Đứng yên",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3NOSDFRTmp6OHF5SE9vT1ZJUmV2M3ZsQWhHNUZQcUVkOGhYeGdaMGp2U3EtaXMtWTdzMFdFR3dsSEVBM2RnNW9aN05ydnM2SUg2X3h2ekhiUVE3bHB6NXhwTXRZak5Fb0ZNbXVzRWlQd1UtaTlLQXN1Nk9XRms1akUzODZROGox?oc=5",
@@ -351,54 +399,6 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BU3JvSXB0X2ljaWRXU3VJZVZYWXZUa0s2U3E4SjdJTXpfX1E4NTRBcmg4UTJHQm54X2w4bkJ6RWtwSG1kUk5kMmdaUW56M3FiUlh6U19NNzV3amJ3N0lZQUdVemFHeWJuVHZB?oc=5",
         "source": "Báo Tiền Phong",
         "date": "Sun, 20 Dec 2026 03:01:46 GMT"
-      },
-      {
-        "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzFjTkdvZ2ItUW5mVUhqMk1qM0JRX3VlN3I5bi1MMTF2RjlKLTVUcVBnLXdyR1BnVzY3Yl9rUEtVelRweUNSTWc3eVpqUktsUWwzX0NsWHkxMUl0ZmRWVDh4WFhlMEVhY0VhTEJwdkJKRE1HMmhfVExwQUtZTjBQbEJDelN3ekZ5YVZtb2JmVGl6SVRMZ09lbGdkMHg2TFU4?oc=5",
-        "source": "WSJ",
-        "date": "Sun, 20 Dec 2026 02:40:11 GMT"
-      },
-      {
-        "title": "Giá vàng nhẫn trơn, vàng miếng sáng 20/12 tại PNJ, DOJI, SJC, Bảo Tín Minh Châu và Bảo Tín Mạnh Hải giảm tới 4 triệu đồng/lượng trong tuần qua",
-        "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOU08zTEZ2RnRKa2dWY3dhalN2WWYxazV6YnF2dWcxamtfRElhQTk5aTd6VHBBMnBNalJIaDl2TW9YbXZ6bkFOTVVvWDFsVmJ4VVNSM1B1TGJLR2gtVnZXYng4cGdRVXZOMXlod3FzSDFRQkFqelozYjBzQkpPTlpFVUd4RGhSMUk1WlByaGVJcmdMZWxRc1FjWnJCNnphZGFSMWhybzNyNnI3T2ZmS0hfUXhuRHVFMVZ2VFhhV2VERk1VVGtPUEFVbHFKcjZOcURVaE5KaXMtTGNhWWJGejl2aHJMVkZRZUdmVXpHbC1yVzBkNWhLT1NaQXhyNUpSVGc3UUI2ZTBSeDhtQQ?oc=5",
-        "source": "CafeF",
-        "date": "Sun, 20 Dec 2026 02:20:00 GMT"
-      },
-      {
-        "title": "The Fed’s New Headache: Cooling a Boom Without Triggering a Bust",
-        "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWHJGajU4TUhSaklaSm9Dd000LTA5U0k3SzQyVFk5Q0pBOGs0RTZEZWZFQ2lpLW5EZy1KRGhiU3QtWVUzbndYZFJxLTA1bHB0eEZwMzJaYlNCOExIa290eU9oZjlOSFd2b25ENkkwQ2g1cWFMX0I0dXk2WGs4QURxS2hHclQ3TkQ4N0loVS16bThmZEQ0U3A4VW1ha0tHZw?oc=5",
-        "source": "WSJ",
-        "date": "Sun, 20 Dec 2026 00:39:42 GMT"
-      },
-      {
-        "title": "Giá vàng hôm nay 20.12.2026: Người mua lỗ nặng sau một tuần",
-        "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQd3V4OXkzbkw0V2pKbjdxdHZKYjF5dHI2ZHZhdmp1eDlaVTV3ajliUVh5T1RBWUxlMVBIZ3BuV3R2a1JBUXh2UlNSWHIwUkRHZXRENjlFTTBSTXV0V0s1M3psLU9zU3pNZ0pLbFJrVENCMWkyeUtIZEwyQ3pLOHJxUjVBMjNXSFZCdVAxRVJOcGI0OXdkZmVjR3VGZE5JSzAzSmc?oc=5",
-        "source": "Báo Thanh Niên",
-        "date": "Sun, 20 Dec 2026 00:13:00 GMT"
-      },
-      {
-        "title": "Rhodium Price Canada Today | Live Rhodium Price in CAD",
-        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAtaV8zMHNaSEZJbEhBeWtNVHNnOFBDeGFiNEx2N2MxS2F1UHFWdUEwQU5PdjdQazNvY1Bsd1kzYTFzc2ZzWm43VEJ5bVFCYWNxOTkwS1Q2aVk?oc=5",
-        "source": "Kitco",
-        "date": "Sun, 20 Dec 2026 00:00:00 GMT"
-      },
-      {
-        "title": "Giá bán vàng nhẫn 9999 mất tới 2 triệu đồng/lượng trong tuần",
-        "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM3hzZl9YXzdpeldwT1BHZ1JYUjhta1BWM0VfU3hqeTZ1Z3V0U1NETmdGOTJNb3RwZklpRjRRMjZJTktWaWt6aWRhU3k4Q09kUTRfR2JTUU9sYUcySHhNU2tNVmIyckFsSUFQMHFyTVZXSGFCUVVJTmp1T3AwVjJIczlBc1FPaDJvT1FNNA?oc=5",
-        "source": "VnEconomy",
-        "date": "Sat, 19 Dec 2026 23:33:00 GMT"
-      },
-      {
-        "title": "Giá vàng hôm nay (20-12): Tiếp tục giảm",
-        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPZzF0UDNiaEsxU3B5NFVfbnhXb0d2b3dKc01xdk1xZ2RyMUNOOEtfWXk5UDJBQUdFYW5RU2h4WFZEVWQySWh1NGk0N2dtejJ6RXNISDZIRGtaNFBTZ2hMSjlSWkU2MEtDSVM5TThhTGFKdm1wN2dxellEQ3VzbDBualNQWjVLMEU?oc=5",
-        "source": "Báo Quân đội nhân dân",
-        "date": "Sat, 19 Dec 2026 22:44:00 GMT"
-      },
-      {
-        "title": "‘We’re Buying This AI Dip’: Tom Lee Explains Why He’s Not Waiting for a ‘Needlessly’ Hawkish Fed Despite an Ongoing ‘Buyer Strike’",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3lKOUtaZjMxbGwtS1VYdktVdm9RX0NOSXRzbDVhdTdCSEdLYmx3dUFpdWRCUktwSUtyOEpuV1IwZ1NTTXhIaDZ6UVZ3R3BpSGJsdXB1SGxoSlRRMTl0ZEtIN2ptRE5PQ2F5OE95a3ZDSDZhbTF0cFV6WExRRzVVeTNILVpCQ3dFNUJycy1jOA?oc=5",
-        "source": "Yahoo Finance",
-        "date": "Sat, 19 Dec 2026 22:30:04 GMT"
       }
     ]
   }
