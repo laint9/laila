@@ -3,19 +3,13 @@
     {
       "engine": "rules",
       "direction": "flat",
-      "headline": "Vàng thế giới tăng 0.01%",
+      "headline": "Vàng thế giới tăng 0.14%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới +0.01% so với phiên trước",
+          "title": "Vàng thế giới +0.14% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
-          "sources": []
-        },
-        {
-          "kind": "nhan_dinh",
-          "title": "Lợi suất trái phiếu Mỹ 10 năm tăng 0.17 điểm % (còn 5.01%)",
-          "detail": "Vàng không trả lãi. Lợi suất tăng làm chi phí cơ hội của việc giữ vàng cao hơn, dòng tiền dễ chuyển sang trái phiếu.",
           "sources": []
         },
         {
@@ -26,8 +20,8 @@
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 20,44 triệu/lượng",
-          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,41 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,33 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -38,81 +32,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-22",
-      "at": "2026-12-21T17:50:19.468Z",
-      "worldPrice": 3623.120117,
-      "worldPct": 0.013805394990367351,
+      "at": "2026-12-22T00:24:15.421Z",
+      "worldPrice": 3623.98999,
+      "worldPct": 0.13677632742384915,
       "news": [
         {
-          "title": "Another record wave of borrowing could shake global markets in 2027",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTGZuNURSOF9IbFVuU3Y0bmZEZ3U2eXRrazJsdDBLNWJXRTZRWWFQdHZYVU1UWEVXSHAza08wUEVudTBYMkVTVW5mU2N3MmM0cVBlNFp4Q1ItSnlGNTlwVWxERFJaaURsMDYyTkxieF9HSEpHTFl2UGJWd0xwNHZNWXV5MURZV1hvVnpzOWZLWXBxcmptUHpCZDhYcWxfdHh5Rk01alp2RjFZd3hZTnFSekhYekM?oc=5",
-          "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 17:02:49 GMT"
-        },
-        {
-          "title": "EXCLUSIVE: US bank regulators shelve long-awaited liquidity rules, sources say",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmFRSmpiblJWN25iZTg2MEJUdE9GMHRXYVJfRC1LaEtYRjZVU2RUOWZBTlcyLW5DQm5BQzhSX3FxcUJSdl9zbnh6eXBRSXd0TXpjcTNHSjI4dWxJS3l4TlE5Z2o0SjU4SzJjVnEwM2RvM3ZEN1VvNE8tVUJlN2pLMHVSSHRMREZWNVJBWGd2S2hEY0pwZXQ0aFk0a3JPYzd6SFdlS1hiNjNfNGZ6VjdNemNsREp3enVYeFBr?oc=5",
-          "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 17:01:55 GMT"
-        },
-        {
-          "title": "November PCE, Q3 GDP and Breakeven Inflation Rates in Focus",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdXlobWZmSC1Vd2hSeGtyd0RLN1hvRFpjcUo4WFR3MlpjRDVBa25NTHJOcEkwM0J1RkFlc0lPYWNXOUJ4ZEVqcE5yVnpfdzh1SlUxV0FkN2ZiRE9yNUFOWjZQZUZMVElwbEdwUWZRb1NRZEJ4ZW5DODJaekpIMW9xQ1dUUkNLUkM4dEJCTE9PRmJEc3JmdTdMNWtvTzlnOE9XLWNnWEx3?oc=5",
-          "source": "Investing.com",
-          "date": "Mon, 21 Dec 2026 16:52:30 GMT"
+          "title": "Giá vàng hôm nay 22/12: Thế giới giảm, vàng SJC quay đầu",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0pEYVFxYVpkT3VCemwyN05lWHEyazNGNHdKRnZWVVBDb3FNdHBXdTgwdkpDdkgtbnZqNi1fSjBiQ19IdlRKbXpOM0hfa012VlRaVTdiWVZHMDBGSHJoeHBNN1JscEZWQU1GdzQzNWxSaFpxRW9mb29TY2FXVVlxaGFjTkFmTVNaYWpZQzV2Q3lkS1k?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Tue, 22 Dec 2026 00:04:00 GMT"
         },
         {
           "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
           "source": "Bloomberg.com",
-          "date": "Mon, 21 Dec 2026 16:31:31 GMT"
+          "date": "Tue, 22 Dec 2026 00:01:32 GMT"
         },
         {
-          "title": "Inflation Hasn’t Taken the Shine Off Spain’s ‘Fat One’ Lottery",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT2s4T0dHQjlKc1dNRjI2NmNOV1dDdWNzQXlsc0pNZl9DSGx1cXRPM3U4MU5SeWgySjdqUkJQamJLYmpmV0NCRHVKYzFMN3k2QzNvZElJQjZibVdLMGlibm5qZGN3R1Z4RGlNeWhRa1ZreHR2QjNXU3Q5TWVoLWtlellpWVVxbW1EU1dwdDYwZklEWW16d0t0dGFqV3JSYUhqMVl5alRJQU5MRlc4VjFWZg?oc=5",
+          "title": "Giá vàng xuống đáy gần 3 tuần, mất hơn 17% từ đầu năm",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnRkLU8wUG5DVTFQSGlLNnJSaVhGN2dwMnR6cFl2aHJPSUhtUlJyVDJweERSd3NoQjYza21zbFhTaU5vSENlc0VDU283MndHeGJWZllYd2RfY09IMF9FNDcwWWZ5UlQybWpDbHo2RGFpTjZ5TFllWEtaSVU3MEl3bDRYT1RpVlY5QlA0SHkxaHhidDRUR2hvcDlYb2Nia1ZqVEM5cDdXZEo5Zw?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Mon, 21 Dec 2026 23:53:52 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 22-12: Vàng thế giới chạm đáy gần 3 tuần, SJC vẫn 'bất động'",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhoNHhKQnNqX19UdFd2ZHd0d2JsWlpBNjBzam5HVlhPYjFEcGdzaEdDQ3VOZnhiQkY3bVhXdXh6SGUtRDBISVBBYUtYTzBjZHdPMjl3NGt6U3VnaTlRc08yX1R3Z1ZHUkRBcXRDU0YxVzIxYU5YQWV3RzlvQml0cTlaU2FxalkyZlZVcjVENF9KYTVYcnhUNmhKTjA2ZlhJckh1azBVR2JWX09oZnljaGE1NVN4UQ?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Mon, 21 Dec 2026 23:48:00 GMT"
+        },
+        {
+          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
           "source": "Bloomberg.com",
-          "date": "Mon, 21 Dec 2026 16:00:30 GMT"
+          "date": "Mon, 21 Dec 2026 23:45:50 GMT"
         },
         {
-          "title": "Wall Street climbs as investors weigh AI, inflation risks",
-          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
+          "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclFMa29ydGFZaVFLYVRtLVRkemxhOUMzLXNyd0FCNG1rdXVZT2h1TnQ3UGtLVGxNMDBaa1RTXzBocHliaGxVblk3ZS05TnhBZ2hhdXBYbzM2U25GdkYyd3R6cndxdDdweHNnOVVrSGFDSGVhMVFFaWMtVExUTzFnUjNEMWFXSjBwMHkwY3ZDb20zTUdLY09sOVNhdC0wRHBjOXhmTTNIRjBvNVdIUGg4WjlBNEc3OUc2?oc=5",
+          "source": "Investing.com",
+          "date": "Mon, 21 Dec 2026 23:04:01 GMT"
+        },
+        {
+          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
           "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 15:20:11 GMT"
+          "date": "Mon, 21 Dec 2026 22:58:03 GMT"
         },
         {
-          "title": "Case: Patents/Eligibility (Fed. Cir.)",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1lbWdpWHROVGJ4RnI3dll6bDVDbnhMLUp1bjdYTXNhNUNDTVc2X1l1QTFDcUVjZFowWVhWTWY1SUVnUE9INnhhdnpMMUJ2M2lZZFRRSThKT1dicU9pNzFkTEFpLXp2TDh3R0tDcEhtVFZwOTZHczRHajJBYUdKdw?oc=5",
-          "source": "Bloomberg Law News",
-          "date": "Mon, 21 Dec 2026 15:03:00 GMT"
+          "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDFZX09WTXoxRUx1Y1M1NkFHNF9Ba1RwMmhtYlMwX0t3MDdVbzVCbm1kYm9TUEpWRzMxTVdONnI3R2VUQ3EzRVFOZHB1dHVFY2k2bGVSNmt4QWtfa3hGX25vZU9JTEhPUFVEeFk0czF3ZmRHb0lpRDRSc0ZJaU1XLXhjdi1xVnhubDRzeU5BSTJzQjQyNzJMek10Zm03b1M0YmE0c0N1bFZsWHJBc0NfZkZuQV9EejVFS2JtNkFiYV9Vb19H?oc=5",
+          "source": "WSJ",
+          "date": "Mon, 21 Dec 2026 22:36:00 GMT"
         },
         {
-          "title": "Dollar dips as improving risk appetite lifts stocks",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
-          "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 15:02:45 GMT"
+          "title": "Tiếp tục đấu giá đất vàng liên quan đại gia làm dự án Sheraton Phú Quốc",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmNIUG9EMlJuakE3ZlRreEpDQnBuZUlNNndjbUVMMXZWdnVUWkZ4TWV2NVRremp3bUM2T2pCcVVEV1QyakNxM3lnQm4tVUNYeW05aC1LVWZqaUdZekhwckNkc1ZXV0lmX3FVbG0weW9sdjkxdXZndWtWNjRxRVRtQWFTWkN2WkZmRTJPUU0xTHF0ckZIa1BJWUZBanZDdw?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Mon, 21 Dec 2026 22:34:00 GMT"
         },
         {
-          "title": "Gold Steadies as Traders Track Higher Dollar Ahead of Key Data",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUjc4REdsMTEtbTM5RWR0MENPRU9aWGhFM2hYdjhfWFdhOVFVNGFSSFNoSXhmQjBJb2dFWXdzU2lORDRIYUQzN1dIMjhuTlV1Ty12TWotVC1wOWxDUVJKWmlQVGgyZkthWjJPZFNlVUZrdlpQTXBibHZIQXd4cld6ZWc3T2s4R1h1Q1lqU2lYYlZ0Ri1Qa2lMWW5vNEgtMjhaNkE1ZEtjVDBlMmFLYTliZ1dEdw?oc=5",
+          "title": "Giá vàng hôm nay (22-12): Giá vàng thế giới giảm",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQV8yLURRa1dCWUxmV0QyUkJaMkVldVIySTVYT09hN3FON01xM1oyWXFpeUxONUg2R0J3YlpibXFqVzExdTFNOXFTYVpJbm1OQ3FfWTcxOXk1bUJQOHlyaWNaNkp4RVhELVBYWjRtNHhxa25LMVFfa2hNYjJhb0pkRUdpbnpzVFhIcWxRWTNkY3Y1RXc?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Mon, 21 Dec 2026 22:30:39 GMT"
+        },
+        {
+          "title": "U.S. Stocks Up as AI Rebound Resumes",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHhZdXpRcG1HZGc5YkRkTUpkSlJlT0NSSGpXTWN5aHRmVUptaVFkMkRHd0o0aURZQ1YzajEzQk1RX3htVGxKTENHMG1ldUM4RjBpT01fdktqejZ4RFFudnE2cFEtQXljNG9sLWp3dXgxcDVRY0pVRFlnOUpkTEVoMENxeHBDUQ?oc=5",
+          "source": "WSJ",
+          "date": "Mon, 21 Dec 2026 22:27:00 GMT"
+        },
+        {
+          "title": "Fed to Cap Next Year’s JPMorgan, BofA Surcharges at 2026 Levels",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUgybUNwbmwxYURsUlY0cXVpSmk2V3pnYVNhSmVoRUhjZnNCaENIVllJcmhSUEhGUndrWkRoTjdPNmpvNldWWElyVUVHNXhlSXJYV0ZuczUwV3JlRjJwRzdsRWFWWTg1NFdtTFNtUHdXM0U3NDZOeW5XTEpmeGhUSmhEWFJHcTltVS1PUnRvMmxRSDJsVTlxY0lzUUNEcUd6MXVQckdPZjdoWFUybUdreDBHbw?oc=5",
           "source": "Bloomberg.com",
-          "date": "Mon, 21 Dec 2026 15:01:32 GMT"
-        },
-        {
-          "title": "Gold falls as yields climb on rate-hike bets; US inflation data awaited",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-          "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 14:46:56 GMT"
-        },
-        {
-          "title": "Gold falls on hawkish Fed rate outlook ahead of US inflation data",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQMDJKejAtTkp5MkVqNnJkT1RmTEUyenNSQUlYQlBKb09WN0xSTnZ3MHJocEFPck1CeDdhakQwSzlCcXdVZmlKVUlESmFSZTJ0WkJreHNGd0tPRlBUZ0d5VUNvVm5XMmJMY2lETE1GbXFyN1VFMUMwdzdhVEdocGx3d09JTzc5M2dpcWhrZWgzVFM2U3B3RnF1OHdzamRPVmc5Q3p4RUpSVGh0ZC1PVmZZ?oc=5",
-          "source": "Kitco",
-          "date": "Mon, 21 Dec 2026 14:21:53 GMT"
-        },
-        {
-          "title": "4 Value Stocks to Grab as Fed Eyes Two More Rate Hikes in 2027",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWRSWlFwU2JpZnczTVdiSUNWU0VlaEtES2VVZGM0V2t3dmdKck9jOG9EWHhkZHJFSWotblBzQWQwVm5rd1NoOGt2UlJ4S2dxLURzcG5wak9BamtSWTFuRmVKamlJOEJDdU1zVjNSd2s4YXZseTBjdHREaDI3aXNmWDhrOTdQaFNXQ3BLeWlJTkY3UQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Mon, 21 Dec 2026 14:19:00 GMT"
+          "date": "Mon, 21 Dec 2026 22:19:53 GMT"
         }
       ]
     },
