@@ -2,26 +2,20 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "flat",
-      "headline": "Vàng thế giới tăng 0.14%",
+      "direction": "down",
+      "headline": "Vàng thế giới giảm 0.65%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới +0.14% so với phiên trước",
+          "title": "Vàng thế giới -0.65% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "Tỷ giá USD/VND (Vietcombank) +0.15%",
-          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
-          "sources": []
-        },
-        {
-          "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 20,41 triệu/lượng",
-          "detail": "Chênh lệch thu hẹp 0,33 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,58 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -32,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-22",
-      "at": "2026-12-22T00:24:15.421Z",
-      "worldPrice": 3623.98999,
-      "worldPct": 0.13677632742384915,
+      "at": "2026-12-22T06:59:20.321Z",
+      "worldPrice": 3595.47998,
+      "worldPct": -0.6510019231619406,
       "news": [
         {
-          "title": "Giá vàng hôm nay 22/12: Thế giới giảm, vàng SJC quay đầu",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU0pEYVFxYVpkT3VCemwyN05lWHEyazNGNHdKRnZWVVBDb3FNdHBXdTgwdkpDdkgtbnZqNi1fSjBiQ19IdlRKbXpOM0hfa012VlRaVTdiWVZHMDBGSHJoeHBNN1JscEZWQU1GdzQzNWxSaFpxRW9mb29TY2FXVVlxaGFjTkFmTVNaYWpZQzV2Q3lkS1k?oc=5",
-          "source": "Báo VietNamNet",
-          "date": "Tue, 22 Dec 2026 00:04:00 GMT"
+          "title": "Giá vàng hôm nay (chiều 22-12): Giảm mạnh",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNUDN1cVBJYkVtZUZVenhhMVZDdWw5c3MtQTVLeWl3WS0yQmpPNi1uR2hLSzhoVlpnX3VMcWN2STM5WGFfLWxIQWFyS0pJNW45MC02MEVnQ2gtTzJBZU5FVjI1TkFzWjc5TjhxN0dBSUZfVHZiemxaRENoVEphZE5GdWZUVzd6c0V0bWc?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Tue, 22 Dec 2026 06:46:55 GMT"
+        },
+        {
+          "title": "Giá vàng giảm 1 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBCWURVaXMtdHhVNWdtUlQ5elJENXVtWk96dmNYVjJORjh2RGw3VGtqUW9xbU85dkxDYW5wek44RWNrODFCaU1DOVZWQW9yNGFhcFhJLWxsMUstN205MXZJOFBHc2Nxb3dRekhnTVhKNHhpQXdqdV8yT2Rn?oc=5",
+          "source": "VTV.vn",
+          "date": "Tue, 22 Dec 2026 06:16:00 GMT"
         },
         {
           "title": "Fed’s Favorite Inflation Gauge to Cement Tightening Plans",
           "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGJFUENsSmtnSVZobzRtMVk1bEFSS1dQSXJqcmJNTk5lT1V2Sm5PUVpIY2xRMWZiMXQyLXlBdW1WUlpNRUhLZmRzbWVrX3BjTmQ1S1pUUG5FQVo4Z3ZYaEdvM0otclRieEpLX2VwYm1yX0NkRFJWUTN2bk0zT05aRkVYSjUza2s2TUVGdEZXR2I2YVlXSDFhdHgxMFl1eGFwT2xNa1YwVmlXS2FHNVhGdg?oc=5",
           "source": "Bloomberg.com",
-          "date": "Tue, 22 Dec 2026 00:01:32 GMT"
+          "date": "Tue, 22 Dec 2026 06:01:36 GMT"
         },
         {
-          "title": "Giá vàng xuống đáy gần 3 tuần, mất hơn 17% từ đầu năm",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVnRkLU8wUG5DVTFQSGlLNnJSaVhGN2dwMnR6cFl2aHJPSUhtUlJyVDJweERSd3NoQjYza21zbFhTaU5vSENlc0VDU283MndHeGJWZllYd2RfY09IMF9FNDcwWWZ5UlQybWpDbHo2RGFpTjZ5TFllWEtaSVU3MEl3bDRYT1RpVlY5QlA0SHkxaHhidDRUR2hvcDlYb2Nia1ZqVEM5cDdXZEo5Zw?oc=5",
-          "source": "Báo Dân trí",
-          "date": "Mon, 21 Dec 2026 23:53:52 GMT"
+          "title": "Giá vàng rơi từ đỉnh lịch sử, năm 2027 có lấy lại những gì đã mất?",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcUZaaWFhRXRqbmJvdFhPUkotMFhJNng4ZVFGSmJaSV9ZOHNMMDNLcEo1NVJrOGJtNjlMU1d0U09PWTFFTFc3SDFXYWJXeXpYbnF0LUs4UW5UakVtYlZQd0k0Qy05S0tadW1nM0kxN2lLeGZmczFZU0pKMU5QdTJ4T05kQWwxMV9fZ2g5a1JuM1c5NmRJWXJiVThkWXYxSGs1?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Tue, 22 Dec 2026 06:00:00 GMT"
         },
         {
-          "title": "Giá vàng hôm nay 22-12: Vàng thế giới chạm đáy gần 3 tuần, SJC vẫn 'bất động'",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUXhoNHhKQnNqX19UdFd2ZHd0d2JsWlpBNjBzam5HVlhPYjFEcGdzaEdDQ3VOZnhiQkY3bVhXdXh6SGUtRDBISVBBYUtYTzBjZHdPMjl3NGt6U3VnaTlRc08yX1R3Z1ZHUkRBcXRDU0YxVzIxYU5YQWV3RzlvQml0cTlaU2FxalkyZlZVcjVENF9KYTVYcnhUNmhKTjA2ZlhJckh1azBVR2JWX09oZnljaGE1NVN4UQ?oc=5",
-          "source": "Báo Tuổi Trẻ",
-          "date": "Mon, 21 Dec 2026 23:48:00 GMT"
+          "title": "Gold hits near three-week low; US inflation data in focus",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
+          "source": "Reuters",
+          "date": "Tue, 22 Dec 2026 05:56:44 GMT"
         },
         {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+          "title": "BOJ’s Indicator of Inflation Trend Hits Highest in Three Years",
+          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWWx3WDJYdXQyVzgtSW52d1BjaFR4cDZ5WDlrWjdHQlo2enZjcGM3SkQtWGE1bnRMaTdyZ0RpejhHNl81TTE5VjgwdzU1OHFzOEY3OTE0S1ZxNFQ2NEp1NWJqNF83cnBOMlFNLTBUUGhXNFB2WDlEZHN4ZzlubE1Gd0FxWkJPTUR5Nk5EWVktRnMxTW01ZnBaUEt0a04yNHRpdlQ4NzhuWlQ3NUtmclNMWHhiMFBkdGVFbV96bDFR?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Tue, 22 Dec 2026 05:46:00 GMT"
+        },
+        {
+          "title": "Gold, silver, copper price outlook for 2027: UBS, JPMorgan and Goldman Sachs forecasts",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRmNsOFNpZzN4SnRDT3FzSkFKeERmOGJhdEZVOXZqSTFlMDNiWExfS05naUxjME5laE8zeDlMeVlaLTVXaWlnZlZZRW1BVUYxMjhCeE9fLWpTSl94RDFsMGNGcnM5ZnZ4NE03cS1LMFo3WUs0eXpveWJ1amxpOUV1UndrMlZoamFUQ0diYzVtZFJWTWpMNnJZTFVwMmxJNXZQN25KRkN4dFFmODNlN0Jac3Ayb3hwSi1JVE5Uck14RTZtRkN6Q01sZG5UN2hJdjE5TUHSAdcBQVVfeXFMT3h5aVRNVm1GalA2a2NKdUx6T1VLcl9zVHd2alFHTmlSd0lZZ2RWTl9qVFdXUTJMREZCTVhMTkpnSjVqVXJjX0pwbEFrUUhvQ1lob1Rob0ZQUm9xclNBY2xvZERLTDBuQ2M3aTd5NmtkWFFNVWJZX3Qza2xGWFZnajZUZ25DRjFsMFJOaWExTGJucTV2eGV2YTRFUWxDbzRvenRXRFBSeGpaUU44aVdUVk43eEtXMURxdmFxclZLbWNTT0RFNjlTaWFzTW5UUnhiT0dxYk1OTkU?oc=5",
+          "source": "CNBC TV18",
+          "date": "Tue, 22 Dec 2026 05:40:11 GMT"
+        },
+        {
+          "title": "Gold Extends Loss as Rally in Crude Oil Revives Inflation Risks",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
           "source": "Bloomberg.com",
-          "date": "Mon, 21 Dec 2026 23:45:50 GMT"
+          "date": "Tue, 22 Dec 2026 05:25:00 GMT"
         },
         {
-          "title": "Fed holds JPMorgan, BofA capital surcharges flat through 2027",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOclFMa29ydGFZaVFLYVRtLVRkemxhOUMzLXNyd0FCNG1rdXVZT2h1TnQ3UGtLVGxNMDBaa1RTXzBocHliaGxVblk3ZS05TnhBZ2hhdXBYbzM2U25GdkYyd3R6cndxdDdweHNnOVVrSGFDSGVhMVFFaWMtVExUTzFnUjNEMWFXSjBwMHkwY3ZDb20zTUdLY09sOVNhdC0wRHBjOXhmTTNIRjBvNVdIUGg4WjlBNEc3OUc2?oc=5",
-          "source": "Investing.com",
-          "date": "Mon, 21 Dec 2026 23:04:01 GMT"
+          "title": "Vàng trong nước giảm, chênh lệnh với giá thế giới vẫn trên 19 triệu đồng",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNS0lmMlhBZHdxMGZIMjJabjZZUzZrSlNRVUF5ZHVJVmY3S2xKaUEzNTJnOVAxWGZROXprbnVyUDJXOUZlM1l3Z0hkUFVhTFNuZ3YyYzVQMkZibVdtbGxZbFlJTTJLdEVaVFREN1dzY2tmNktkVFJ4cFpITWFxY3lFOUJhUnU0TU5EWDR2VlcySHFLTG1sRVk4TA?oc=5",
+          "source": "Bloomberg Businessweek Vietnam",
+          "date": "Tue, 22 Dec 2026 04:20:00 GMT"
         },
         {
-          "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-          "source": "Reuters",
-          "date": "Mon, 21 Dec 2026 22:58:03 GMT"
+          "title": "Giá vàng quay đầu lao dốc sau 6 phiên trồi sụt",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NaUk4bVEtYXkwaXJqNWUyYVpxRWloMGR6MDlmNEVlbE9yQ2gyNlh2TDNnYjdXLVVLRnk5QzVuVS1oRnUwZHk1cHNCTTV0TWlUWWdzQkxWRUxvcER0QlRzNFlNd2xDQkZUYm51cWFFSlZHeThxbkE2MHNlZw?oc=5",
+          "source": "VnEconomy",
+          "date": "Tue, 22 Dec 2026 04:09:18 GMT"
         },
         {
-          "title": "Bank of America, JPMorgan Capital Requirements Left Unchanged Ahead of New Rule",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRDFZX09WTXoxRUx1Y1M1NkFHNF9Ba1RwMmhtYlMwX0t3MDdVbzVCbm1kYm9TUEpWRzMxTVdONnI3R2VUQ3EzRVFOZHB1dHVFY2k2bGVSNmt4QWtfa3hGX25vZU9JTEhPUFVEeFk0czF3ZmRHb0lpRDRSc0ZJaU1XLXhjdi1xVnhubDRzeU5BSTJzQjQyNzJMek10Zm03b1M0YmE0c0N1bFZsWHJBc0NfZkZuQV9EejVFS2JtNkFiYV9Vb19H?oc=5",
-          "source": "WSJ",
-          "date": "Mon, 21 Dec 2026 22:36:00 GMT"
+          "title": "Giá vàng đồng loạt giảm, thương hiệu SJC xuống ngưỡng 134,5 triệu đồng",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTUFpNThaLVRjNzZGelVKRnVYZjBBWmROWnVtci00Y1ZHMUxTZW9DcXdsSmlFRXc5WXQ5WnpBVU5pb3FWdDdrQUJyeVhERnRSWlJsd0pLX0lKRWV3Y01LTy1UWlBtVklQcmVZNW9OTG5Vd1EyTFBCS0trY1V6X2VlSFZ4N3RYZFpyX0JEZm1uSERIdzhpSFdoMTU4MEdFekpucHppTmk1OVBYV3N5QmU2cV9yNA?oc=5",
+          "source": "Vietstock",
+          "date": "Tue, 22 Dec 2026 03:22:00 GMT"
         },
         {
-          "title": "Tiếp tục đấu giá đất vàng liên quan đại gia làm dự án Sheraton Phú Quốc",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVmNIUG9EMlJuakE3ZlRreEpDQnBuZUlNNndjbUVMMXZWdnVUWkZ4TWV2NVRremp3bUM2T2pCcVVEV1QyakNxM3lnQm4tVUNYeW05aC1LVWZqaUdZekhwckNkc1ZXV0lmX3FVbG0weW9sdjkxdXZndWtWNjRxRVRtQWFTWkN2WkZmRTJPUU0xTHF0ckZIa1BJWUZBanZDdw?oc=5",
-          "source": "Báo VietNamNet",
-          "date": "Mon, 21 Dec 2026 22:34:00 GMT"
-        },
-        {
-          "title": "Giá vàng hôm nay (22-12): Giá vàng thế giới giảm",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNQV8yLURRa1dCWUxmV0QyUkJaMkVldVIySTVYT09hN3FON01xM1oyWXFpeUxONUg2R0J3YlpibXFqVzExdTFNOXFTYVpJbm1OQ3FfWTcxOXk1bUJQOHlyaWNaNkp4RVhELVBYWjRtNHhxa25LMVFfa2hNYjJhb0pkRUdpbnpzVFhIcWxRWTNkY3Y1RXc?oc=5",
-          "source": "Báo Quân đội nhân dân",
-          "date": "Mon, 21 Dec 2026 22:30:39 GMT"
-        },
-        {
-          "title": "U.S. Stocks Up as AI Rebound Resumes",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWHhZdXpRcG1HZGc5YkRkTUpkSlJlT0NSSGpXTWN5aHRmVUptaVFkMkRHd0o0aURZQ1YzajEzQk1RX3htVGxKTENHMG1ldUM4RjBpT01fdktqejZ4RFFudnE2cFEtQXljNG9sLWp3dXgxcDVRY0pVRFlnOUpkTEVoMENxeHBDUQ?oc=5",
-          "source": "WSJ",
-          "date": "Mon, 21 Dec 2026 22:27:00 GMT"
-        },
-        {
-          "title": "Fed to Cap Next Year’s JPMorgan, BofA Surcharges at 2026 Levels",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbUgybUNwbmwxYURsUlY0cXVpSmk2V3pnYVNhSmVoRUhjZnNCaENIVllJcmhSUEhGUndrWkRoTjdPNmpvNldWWElyVUVHNXhlSXJYV0ZuczUwV3JlRjJwRzdsRWFWWTg1NFdtTFNtUHdXM0U3NDZOeW5XTEpmeGhUSmhEWFJHcTltVS1PUnRvMmxRSDJsVTlxY0lzUUNEcUd6MXVQckdPZjdoWFUybUdreDBHbw?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Mon, 21 Dec 2026 22:19:53 GMT"
+          "title": "Giá vàng bạc hôm nay 22/12: Phú Quý, SJC, Mi hồng, BTMC giảm mạnh, chạm đáy mới",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSWdXY09lcHFxS29PeFQyQ3k4WXRkcURKcDBiUlduT3Q0V0YycUE1Q3ZsMUZaaVdQMHdHdG1nQVQ4dGd1SmZXVlNiSG5Wd3ZGQTVjeGVXQUlRREtoS1JOQURnSU5aTDZncS15S19iaWVkcmRlR0FGZEVYdjNxZmtJTExybUFpYlFWYUlhRXJSRmFlZVU0YUNQc0tpMmVjeDlULWw0cGlGTVNiSTRZc1pqMU9zcw?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 22 Dec 2026 03:20:00 GMT"
         }
       ]
     },
