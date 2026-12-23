@@ -2,19 +2,19 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "down",
-      "headline": "Vàng thế giới giảm 0.18%",
+      "direction": "flat",
+      "headline": "Vàng thế giới tăng 0.11%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới -0.18% so với phiên trước",
+          "title": "Vàng thế giới +0.11% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 20,58 triệu/lượng",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,38 triệu/lượng",
           "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
@@ -26,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-23",
-      "at": "2026-12-22T20:47:21.220Z",
-      "worldPrice": 3596.949951,
-      "worldPct": -0.18481603170154573,
+      "at": "2026-12-23T01:14:59.877Z",
+      "worldPrice": 3603.26001,
+      "worldPct": 0.10751849618963472,
       "news": [
         {
-          "title": "Gold hits more than three-week low as energy-driven inflation fears lift yields",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaGZqSGY4T3pzcTlKdWZsbHE5S3hvY1ZHaWcxQzdBZUoyZVoyTC04aWVsUXk4cVNkeld1TklNWHdpenJpVTdfN0tmS3J2Unh0UEcwMXhBUTE1ZS04WnlBVTVkWkZSQndlSmc3eW4zOWFwZ3FVZy1mY2NYVkxXam9TRjRwTzJ1V01WZHR0Wk1mU1d1V3lWRXFDU2pGNFZjaXppMEZUX1dpUQ?oc=5",
-          "source": "Reuters",
-          "date": "Tue, 22 Dec 2026 19:42:37 GMT"
+          "title": "Giá vàng giảm xuống mức thấp nhất 3 tuần do lợi suất trái phiếu kho bạc Mỹ tăng",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNclJweGxDeVBmQU9tcVd3em5TczFmYlRiRXV0NlB4OHJqdVlzUEo0RWQzeGgxYVIyNnlrTFlNYUFBdTJNbE1LOHNKOGNyUDFOTGRWZ0N2VEJvM2J0RHM2bnNuQVVvSGQxRG9QQmozZlFLbjM4NGFQZ0RrNWRJcEsxbjlybThUYVJtcFFXOGxGbVd5X0JjaEs1THdjWFFSeS1EelBVNDVZUQ?oc=5",
+          "source": "VnEconomy",
+          "date": "Wed, 23 Dec 2026 00:57:44 GMT"
         },
         {
-          "title": "Morgan Stanley sees 4 bottom signals for stocks, 3-month Fed turn",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaWlNaVcyRnNjYm04c1dYUVNCcjAwaFF0WE04OHV0el81a1N1NTgzaTVBYTJGU1dNVEN4SS1WZ1NUNTF4UFdYQkgtSmMxNC1YSkdXblo1Njl2MkFscll5QUoyWU1vUklPNjhPMHJIb2VQQV85SWtZbmVKRXEyd05vU0ppR0tpcThIQ0ZFQlU1X3llTU9Kc3hQNQ?oc=5",
+          "title": "Smurfit Westrock (SW) Is Fighting Unprecedented Cost Inflation. Can Price Hikes Save Margins?",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQSnZPaTVrLVZfYUU5N0JuNmVKcnJmS3VlODVVQzZoSXU4bGxWYWhlZ2pnS3kxcmpyZlByd3hEbHZNU3F5bHMwcU4tczZVT2xqa0xtVEVOcWo2djhVUFVMTVFEOHdRRGRiUE5yeHNaN0g2OTFtbF9sTDRsMjMtS0hSaU4xWDZiOGtjMjg0VnhzSkRiYXhtZkhQeGZRaTl0QUxRbkN0Wlp2OUN0LVE?oc=5",
           "source": "Yahoo Finance",
-          "date": "Tue, 22 Dec 2026 19:03:00 GMT"
+          "date": "Wed, 23 Dec 2026 00:48:00 GMT"
         },
         {
-          "title": "Case: Patents/Obviousness (Fed. Cir.)",
-          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBzUTh3Q1lzczZJSHZ3WndnTmRFZ1JtWFZvcjBPYXdoRXYwTUlUQ1VpZ0ZqTXllMnN5Z3ZXcGZtdnJvWFhhRlZ6ZDVieTBUUjV3SklYNU41SVlzUGpGZ0lPVzkzNmZFbkJnODV6akxlWEdhX3hjdGZlRlVCaEhFQQ?oc=5",
-          "source": "Bloomberg Law News",
-          "date": "Tue, 22 Dec 2026 18:04:00 GMT"
+          "title": "Giá vàng miếng, vàng nhẫn trơn ngày 23/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbE1CT3NOMjVWdUktRUhTeFFERTJmdS1uMk43Wjdzdktac2MtaWdFbTBrdDFtcGxwTy1Oclk1VE1KZ1lfTG10NkpwSy0yS1hla3pyZmEzekdtS2RuSVBGdjZSUzF1dnV0V2czTWtiaUF5S244N0NfMXNDSTAwUk5sMWkwZ1lhRHYyeEZ0X3llM3d6RDhUSlN2QkRrMmxJVk5XTEllMzZMWV9OZTlsX3pIZUpFRGV6dw?oc=5",
+          "source": "CafeF",
+          "date": "Wed, 23 Dec 2026 00:39:00 GMT"
         },
         {
-          "title": "Opinion | How Trump Fed the Nvidia Scandal",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ROVByNDhfR2FYOTRIU1Y5QzFlbmxRTEttREdCeEpuaEkya3UwbDFiWV9zU1RYQnZVMkhvUDh1Z3c5VnJoXzlBWV94b19YMm1TQjhoV2xQZUtYVm0xZ3NfSUZDdklrU2phaU5YcFJteHk0dkxXN2tzYQ?oc=5",
-          "source": "WSJ",
-          "date": "Tue, 22 Dec 2026 17:35:00 GMT"
+          "title": "Giá vàng thế giới giằng co quanh mốc 3.600 USD/oz",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWV9FNTYyTHVXV1EyRnJtT2Vib2dMcW0zN25IRzZ5d1lMNHBEN1NueHhUU2JjV085Y1EzajNFTTVFSjBiQnY2QVVQRDl0VWRvdjdjMWxVczVPZEJQRHBxOUt5S1JFM3JncnVTMHVLNjI5bDBZQ2lOS01tVUFBRElvUVY4c2xFVFdGd2M1S3RrYw?oc=5",
+          "source": "Thời Báo Ngân Hàng",
+          "date": "Wed, 23 Dec 2026 00:28:01 GMT"
         },
         {
-          "title": "Gold Price Canada Today | Live Gold Price in CAD",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+          "title": "Giá vàng hôm nay 23-12: Vàng miếng, vàng nhẫn cùng giảm 1 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNYjJWVEllcTdDVWRiOVhpS0FIZkhmNlN1SjZJbE13LWNhLUNaVHpfcURNS2ExS2JRdWRmU3JUa2Q0RVRYb0Y2VVFkalltRVlHVFdxR1JCNTBfb2E1ck1LWlNhT1JFS2s2RzdZcV9xT2lZNXpqdENDem02RmJDb3dwcjZxbVo0SEV2QzlJemRWVHkzT2hFU25uaE5xMFRUbzVhYmNDa21LZkxNa3hxcVAta3FmVzE?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Wed, 23 Dec 2026 00:20:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay đồng loạt giảm",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXZPQzZZWlRSNmVka0EzMDhqQ2lKYy1WQjZFUzBkQjA2MFZhZkFQaEVjaFIxeWlzak5MeFRkMWxlM3Jmd1JRUVBqZHItSFNKYi03Y0ZCeXllOEM4Mk1tSVk4TjFCenY3N29ZZlVmMXBvSjZ5UGlLSVFXRmdVM3VCZlVJZ3pLWGN4MktYaVpqVQ?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Wed, 23 Dec 2026 00:16:52 GMT"
+        },
+        {
+          "title": "Thailand Set to Hold Rate as Uneven Recovery Warrants Support",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSjBTdGRzZ2w1ZUNqYlJ6NnRnZVpfSUVRSXdjU29XWThXVDdMczA4NDJ3SkNHdG5vLWhBTnJXclZtNDJWU1N4bVN4ZHpnOFNIdmp4UVVyRm1tR3RXcjNrcDRRUGxpUDkxUXAwRTBNQzAyU1Nmb0FQMmVRLXFKRTcxWUxOMHJvZTY3SDdSNGxlUTVpYVdPQWJUc3J3bUlZblY3OTh3elVNX1hJejhWMmpZekFR?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Wed, 23 Dec 2026 00:00:00 GMT"
+        },
+        {
+          "title": "Gold Holds Three-Day Drop as Higher Oil Fans Inflation Risks",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVDgyc296Nm9GRVhTNUhPc3RONGhjSmx1d2VhNDduQ0dVUEtsRVlCNkJ3WXhaRTVJUUV4OG4zOGJFT0oxNnIxOXBZNExvSU9ET0hnSW5idG4yY3F6c2M2YnVxdGlRSzNtNWtnZ2s2ZmhMVURNMGxsTzVSa3dSRklFY0Z0Sy11cC1mb1g3RDgtOFFaMHZyUnN0enNvR3oxV2t6WjNwd3ZZd3FmZmNFMlVWdA?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Tue, 22 Dec 2026 23:55:51 GMT"
+        },
+        {
+          "title": "Gold price breaks $3,635 support but holds key Fibonacci level",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQampHaHpfUUgxM3hfQ1JaM2VCcW4yaEx3NlhSSHF4eHhPSW9lendCU0I3N25uN09KZlItMXM0XzZxdW1BRmJ0N2YwVVlFbVEzZ3ZsbUhPcnFEemhnSjZGRU9wTGVyUHBkUHJ3ZkJkeDRMNEJvQkU2Y0ZjeHJVZGx1UHRLelFuUlhkVEhxTUZMaHNVa3I1czRmby1ZVEpndw?oc=5",
           "source": "Kitco",
-          "date": "Tue, 22 Dec 2026 16:53:39 GMT"
+          "date": "Tue, 22 Dec 2026 23:30:55 GMT"
         },
         {
-          "title": "US consumer confidence slumps after post-election bump with anxiety over jobs, inflation persistent",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHJiMmFjYnUzalZXbHR4U1ZsN0tDVUVOYVZkOUJLNXAxTURvdGZ1NzJraVdKbjRQNGJ6ZF9MbDdLQmZXNXFUMDZSZldnZEMyOVBJRjY2V1M2MkhDN3czbHc3TU5fQUU5UV82MUhTRWE3U21qclFzazd6NXZ6VFVzTFE5aXFsVy12cjdnN3llZFpWNEZpbmtqd0trOWVTQW5KSmVJbQ?oc=5",
-          "source": "AP News",
-          "date": "Tue, 22 Dec 2026 16:52:00 GMT"
+          "title": "Giá vàng hôm nay (23-12): Giá vàng thế giới xuống mức thấp nhất trong hơn ba tuần",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPV3llakp3YnBORmtIWVNNM3JUTUVPSVFjc2RqQzNjZkdUVVl0MkRwb1VXZ01DdEJDLU1RRjhQeU1rbGVhVThfMmo4LUdUbUxQRHRZUEg0RWpyOFNqdHdSTDFfb1BtMHo3ZUhsLWgtU01Jd0dISHVFSlBZcXBqSTBDUWdCWXBHZFUzdFgtbXp3RHJHakpESTFIdHJVeFdHWkltMWdjV1dURzRaNExnMHJmUkp3WVdmYzZUc1lEc0JOVQ?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Tue, 22 Dec 2026 22:45:18 GMT"
         },
         {
-          "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYjZ3QWgyTU9pU3FtMHFCODREQThKempoNFBEZlBOc19vZHdNdnBmajg1X1BMX0NOcHF1MjRsVGVud0w3b01UUENhWE5xUGFKZ3B6c2d6OEZpNkUtNUpKNUVFQ3ItTUVidkJQdUJmbDR0RVRzeXlPRHE1YWEzcHYtdkFUYnE5N2xJSDRUakxLanZzYTk2MGdMQXlROHpNQzdOVEg0UVB4djc5X3RrXzMzWHN3?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Tue, 22 Dec 2026 16:51:22 GMT"
+          "title": "Giá vàng hôm nay 23/12: Vàng thế giới lại dò đáy, SJC càng về cuối năm càng giảm",
+          "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbkZxZlZwdi13dXF6WWt1RVNwV3A3VEoxWVpUVFVKUXVZV3gtUFN5Qks3TjZKc1JRbXdZVHJFaTJCMDJrZ0RLZnRrUlNwT2I2aFF2d1dLa3VmUWtfTm1BcURlT3MwZGtkdkp3ZXg4RlNWLXQ5ellpc1ZWNkVseTFUVFAyUS1kV013Q0xYR0F4ak1HbGZwcUU1V0VB?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Tue, 22 Dec 2026 22:30:00 GMT"
         },
         {
-          "title": "More Americans Are Going Hungry as Trump Policies Kick In",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHlBX0twbllvQy1NdEZtY1g2UUV0Mlp1YnVKNFdmYUNLTkNldHV5QWowU1dTVmJrcFQ5UFJnMGhCVUJBUEVPb1pyZkJMNHgwa0ZjS1J4OGtXMTNiSHhRVUt6dzdGWFg4Skc4ZmlpVG4xd1R3bzA5RVRpcnI3cnZqRzdITDZ2TzFINWJsZF90bFhfdkkwZ181NWZpR2JRa1RMQTF0aFNGOU5CTUgzcGlySUdndkJsMG10RWVTZ3V1VQ?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Tue, 22 Dec 2026 16:45:53 GMT"
-        },
-        {
-          "title": "Federal Reserve to deliver more tightening in first half of 2027",
-          "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4yZURTT1hmbzFibEFDeGlGdjVhQ0x4cDhxV2JSYzlWM0dHSDFtc0p6Sl9aNG40QzE5N29QLVJocGdZaTZYRHA2UnBMREV2dXFESENzaWpMa0tVUHBVYTJJMy1hLXhhQUFXSzNIdE9vSGE?oc=5",
-          "source": "Financial Times",
-          "date": "Tue, 22 Dec 2026 16:30:01 GMT"
-        },
-        {
-          "title": "Dollar on Track for Best Year Since 2015",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNM2E5dV9HZWNqbkRrVHlfUEgxdWxia1BxY0pWNlVZZHQ4NmJ4enk4NkJCTlVYb3pBWU5iNTVHS2tNY3lpVVd4b3l2anh3WDFCanhjNUw4ZzVXdU8tSDlFMGhoRGpXaWoxXy1kdnVMQW9EdjZ5SkR2SVh1cnJ5VVBCcFV6d250LS1Rd001Q2RhcW53QQ?oc=5",
-          "source": "WSJ",
-          "date": "Tue, 22 Dec 2026 16:30:00 GMT"
-        },
-        {
-          "title": "Inflation in Iceland eases to six-month low",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMndOd3ZLNTUwWkNKWUxxZTFINWQxU3A3dEJBSXFsZTdvMVNFX3pzY0xoSVkzZXpUZWRtbWkzQXk1Z0c0clF5ZGlacE12cDhSUERrZnhwYXU3dnN2VkQtbnBfazBzRVFJSFdrZGZ1aFdfRnUyYm1EMDYyRjBaOHV4bTVxMGRIczJWOFVOQURTQzhxc2EwUlE?oc=5",
+          "title": "3 Large Cap Value Stocks For Higher Rates and Sticky Inflation",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQR1RFbjEzM2NPa1dEQ01Rckl2WGVvQWp2TElqOW9zbnFndDlqRWZ2SUt2djZCSUZkeFFrMG43ZVpsMXZFLTdGbDFnUHhNZFlPTGdhLWZfQklOR0ZlTG1DdDlXTHpaVmU3a3AtZU94NG1xcWljWGJGN2o2aTY0cC1EWDVxcEhhOGRacW5mSTZUcFBhd2c?oc=5",
           "source": "Yahoo Finance",
-          "date": "Tue, 22 Dec 2026 15:48:21 GMT"
-        },
-        {
-          "title": "Holiday shoppers step up spending at a surprising pace despite some economic pressures",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNbENZeTFqaEFtMkxibGZRVFFmNFl5cWNCc2RZV1pCNGZoUzNZWlpQQkxUM0l1ckhKbjlsVk9OUDNOSmJaQXBKcjdjTmZ3WVRabkN5dTdSR3cyVW41VVJvc0l6NTcwcm41akNpekNIeVEyQXJnOWVLTy1IYWtOY00ycGgwVFlERkVQcnNF?oc=5",
-          "source": "AP News",
-          "date": "Tue, 22 Dec 2026 15:42:00 GMT"
+          "date": "Tue, 22 Dec 2026 22:12:22 GMT"
         }
       ]
     },
