@@ -2,6 +2,110 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "flat",
+      "headline": "Vàng thế giới tăng 0.04%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới +0.04% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 19,83 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-25",
+      "at": "2026-12-24T21:27:43.394Z",
+      "worldPrice": 3636.98999,
+      "worldPct": 0.04043410571252675,
+      "news": [
+        {
+          "title": "Gold and silver gain as U.S. dollar eases, equities rally in Christmas Eve trading – Kitco PM Report",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSE9KWURWTWhld3ZueDVKdkVvTU1nRmJxYnE0U21kcjJNdVpyR1NWVHhreFl4bWlCYjlDQzNpMk9SLW1HTEhGZ0thMmlWbEZ4OFQ3ZExnWXZqcTFPQUQ5SUtvYVB3WHo0UmxxV2pQdW9nOVJHSXBQTHQtOGJjN1pWX0RXVWRnTEIzc0hOdFVUM0lrUDhsQjZ1T1NqX0xibV9jZ0RySFYyYVFIUy1OTnZaMUloeThPWkE1Vll3?oc=5",
+          "source": "Kitco",
+          "date": "Thu, 24 Dec 2026 20:37:01 GMT"
+        },
+        {
+          "title": "No precious metals market report on Friday, Dec 25",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 24 Dec 2026 20:36:58 GMT"
+        },
+        {
+          "title": "Gold looks to Fed minutes, jobless claims for direction in holiday-shortened week",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTUpqX05ZVmFkZ3YyUE5BbWRhbkxPMVRJaHFxVW1hbEt0Zk1lbTk4ZGMxeUlac2IteFo4SlZHei12S2dZREw5SVpBTDVPQ3JnXzVRWWYwTmVpZ0g1d3dSdWhsaTEtWkp1YThacWJldXFfaGVGSnh5QjNCbUtIVmozTnZ1UGZPXzJIY3ROSm85QnVuM01CdGZBcmxYc2RSU1VWeUYwRE9ISklFYW56TF9Ra29nejhRamM?oc=5",
+          "source": "Kitco",
+          "date": "Thu, 24 Dec 2026 20:09:25 GMT"
+        },
+        {
+          "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Thu, 24 Dec 2026 18:56:41 GMT"
+        },
+        {
+          "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 24 Dec 2026 18:56:25 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn ngày 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNV09Ld2hjdWdOdGJfdFE2cTZEQVpnNUFuNDVaUjE2MzhPcDVXajMxZDhPc1FORmhCMURCdUFDdFpSR0Q2Z2VFZ2VGbllnd1BlTk03OE15elFGYklfQUtYUEFjZUZyMXZiaDNQRzgtUk9ONHhPVm9tWFAzZGFYeGtaTG8tYncxLTRsdmFWVnMtUGl3cVVsZjFxSE51MUR5aEhtclZTY2FvQmtxT1RwcjBwWVZPNzFfZjl0cGtWMC1ZYlgyVERmQzlweGhPMGN0RU5y?oc=5",
+          "source": "CafeF",
+          "date": "Thu, 24 Dec 2026 18:17:00 GMT"
+        },
+        {
+          "title": "Diesel drops below $5 a gallon for the first time since the summer, easing inflation fears",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRmFsSzVob1oteXo3ZTdWRDl3SkV4Sm10R1R2M2IzQ1FFU2h6RDdCczRIdG5lWkpmMkVsVkhMZkFUVjBDWklTZloybk5NckhoNnRXb181dVBaSlhYTFEwY0M2cmotLXU4OVE5cWJPa19JYUN3ZGFELTVZeFRrSUFsTW5Tbk5zc0s2WW9WdmMxQmJsUjlIS2VjeU1PVHhPaUZQUE5TSzB3WXdCd0tybHlZS3ZUVWMyRjM3bDk0VzhoWnN6RUd2X25GX3dLQQ?oc=5",
+          "source": "MarketWatch",
+          "date": "Thu, 24 Dec 2026 17:59:00 GMT"
+        },
+        {
+          "title": "Private credit roundup: As 2026 closes, redemptions ease and loan stress rises",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQMnB0alpZVEhORkZjX3RHWnJrV2ZJTDNuSE5NZi15Q2xPVDE1Nkl6LVRHVGYwSTV5eFFqbDVFeUFiUUhhUUpVZXE5UE1aM0NocTc2MFdkcHJGclhaek10U0ZEeGdzVEMweHZmZDg1RFV1RmpOV3hhRjU5MXFJdl9sODhRWWtud3ZncVg4RlQ3aWc0c1R4dDVyWkg0ejljczc1ZG5HRVF1bTZNZlhmY2JFMjZBQ1JST3dwNnM4VUUwR2toZHc?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 24 Dec 2026 17:05:29 GMT"
+        },
+        {
+          "title": "Former CEA chair Jason Furman: A Fed hike in January might be all they need to do",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNOUJpOFJBQlRiSUc5YnZfNTgwRlFFZmhJSmI1bU5ScEtNTXA4a2xsOFBxODhJM01GR2FpYy1nWGQwanU2OXBXbEItYVRialZIbXQ0c09lYUVTMURvWno3RThUUkNPd19OSmhHbnItZVdXZ19PdjRNTzZCZlVsUmpLRG9Db090a0FlMEp6Y0NSb0RMdkFMZHE3UkVUQkdVbENlZjlrZzFERVRRTnpuOGxZdUFFNzN3YVZCSUtjcEQwUXo?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 24 Dec 2026 16:46:17 GMT"
+        },
+        {
+          "title": "Things are still getting worse in the inflation data, says fmr. Fed economist",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYW1xZEh4S2NLQVIwa0daWnhqMzBuaWs3R0hDUTM3OEdKQ0ZTT1JGRnJocFVpU3RPT2xwUk40dlFfZUNyU25feUs3VjNpcThLRGNxZm02cUtZMktURjJYeENtWDdvT2liZWZOYVdtVHEzdFZXQUh4NlZPVXhiRFdjemRUdnNqZUF6MjYwY3lhZFE1VEJEdnVFbWJySWQ1SWJTUXdXVkFXT184SnV2b205QnB3b0dadU81NHc?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 24 Dec 2026 15:41:28 GMT"
+        },
+        {
+          "title": "Beyond Fed Rate Hikes: Why Gold ETFs Are Still Worth Buying",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtN1B0ZGxhYUJpUWZkMDlrQnJGMzhBMGVldWFWUmhJUEc3MTFhNW1kb3BPeWtjZ1RjZnBBaEx2QVJocmtTN2p0ajBTZXY0NWx4QjFZeDdOSlc3LVlfOHZfV0p2MVRZaTduQmhqa3pFbGtDVkUwRlh2VXJNZGpDUjQ?oc=5",
+          "source": "Yahoo Finance Australia",
+          "date": "Thu, 24 Dec 2026 15:10:00 GMT"
+        },
+        {
+          "title": "Watch Stocks pare gains after final inflation print of the year",
+          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPM3VFZ3VrV193bVd5VHp2RDk3M1BLdFRLMG1OeTQ5bjdGMy0xR0U3WG9GLUpOZ2VMVmVHbmd6akwwU1dQd3BvQUVaMjl3eE05Ul90WlptS1BfNzVLODFBOWoxdUlNYjU4QnFidnFrMXp2dm84S1kyMy1YZFdqc3UwNmNtR0JTRTdqRzBhN19KMzJycGJLREFmWmxGa2FQN2hhdUdmTXZOX3ZhUQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Thu, 24 Dec 2026 14:38:48 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "up",
       "headline": "Vàng thế giới tăng 0.30%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
