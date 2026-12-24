@@ -2,20 +2,26 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "flat",
-      "headline": "Vàng thế giới giảm 0.04%",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.81%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới -0.04% so với phiên trước",
+          "title": "Vàng thế giới +0.81% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 19,91 triệu/lượng",
-          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "Tỷ giá USD/VND (Vietcombank) -0.38%",
+          "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 19,29 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,49 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -26,81 +32,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-24",
-      "at": "2026-12-24T01:48:25.365Z",
-      "worldPrice": 3623.530029,
-      "worldPct": -0.0361387261230877,
+      "at": "2026-12-24T08:43:06.860Z",
+      "worldPrice": 3654.300049,
+      "worldPct": 0.8127268789794804,
       "news": [
         {
-          "title": "Giá vàng biến động hẹp khi dữ liệu lạm phát gợi ý lộ trình lãi suất của Fed",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQXNuRTAxZUdwUUxXQ2tLYnQ5S2g4M1hwWnM1ZjJUb0FlRjdOSm4tMU90cTF4VG1YWlVFXzlNa2t2Rmc1NGlzckpXV2dJaGEzZUhqYW50YVVlYTVsTndCT3E4NmdXOThMeWRQZUNyYmtaR3JxdEo2XzJVa1V6UWpneU15OC1yVTk5TUI3b1kwWmlYbE5UZU9rLXVFMzZ0THphRXlJ?oc=5",
-          "source": "Bloomberg Businessweek Vietnam",
-          "date": "Thu, 24 Dec 2026 01:00:00 GMT"
+          "title": "Treasury yields move lower as investors weigh the state of the economy",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vV2szSFF6UGU5SkdzWldrOG9sQlU5bnRoMkRteEZmVXVTWkM1d0QyQWtFamlvSW42OFE1V3BaRU95WV9ucGVBNjBZYW5xd0xjcEdSU2lfb1l6VTNtY2luSzRWTUtmQjVNOXVrOWZTcUl2QXRGVXpn0gF8QVVfeXFMTWRVSkhlaGlhTWs3bl9TTmdoVV8wN1N6TF9XMzNkSnY3UGFPYnRmVWdBTWVyNHdLMGlGRzRiMU1DeGpKdjlGTjhMNE90VjRnMTFFMUxQeWhJUkhwbmdRbG02N2xsd01YNExvMmJSODB4NGNqSkJXQU90a3VjWQ?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 24 Dec 2026 08:28:23 GMT"
         },
         {
-          "title": "Giá vàng tăng sau báo cáo lạm phát Mỹ, SPDR Gold Trust bán ròng",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLXFIcGpVR1BLUDdxQlB0SXdhS2o5aFp0Y0xNY0s0ZlZfOHIyNXpyZVdWMTRDY1g2d3BrMHFFVWhfY2wxc25INDMtemI2dE5pd2ZpV096dFU5aENXT3pOYnBwNVY4U1FNWlNaWGlZcWc5UkdST3pxVnhZNG03QWxLVDItR0k2aVluQ1Z2SlRPbzI?oc=5",
-          "source": "VnEconomy",
-          "date": "Thu, 24 Dec 2026 00:49:00 GMT"
+          "title": "Giá vàng miếng, vàng nhẫn trơn chiều ngày 24/12 đồng loạt tăng",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdkRsRTVvV0gyQnFLV1hmQmNucWhFelpISjY2QTdtUlBrT1Y4Y1doQmRNMlFnXzdMdURuU1I0M1ZROHQyVE9RLWRYVDZVaEN4TXlyQk5teHRsMWxTN0RVSVRYS0VmdVhORV9VQ2VYMGVlcVBNUVhIdjZsc1J2cl9HckxVZUZxQzJEZmpNMnZHSHJhSEtxQm1zWE1xbjRHZDNIbFdv?oc=5",
+          "source": "CafeF",
+          "date": "Thu, 24 Dec 2026 07:31:00 GMT"
         },
         {
-          "title": "Giá vàng hôm nay 24-12: Vàng thế giới hồi phục trước Giáng sinh, SJC đứng giá",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMVUtdnUxMFg1VDhVVDJKZDl1WGxNUm16akhLbmJlb0RfUDlDczdITHhiMGo4czhxcTBwRk83OHNIUnhxY2dDNWdhQmQ0ZHBSS1d5VURiUU0xdXVETnU3ZzVpd0JhZ3dxd3QyQnFfLUV6UmlRSjN2NWJJZXhmQzVMaUQwZTVNWnNWYzRVS3hOTndkMV81QnRrVURDcVI3YnJYVUtHZjVuSWk4c01KdS15MFlNeWRGX25D?oc=5",
-          "source": "Báo Tuổi Trẻ",
-          "date": "Thu, 24 Dec 2026 00:38:00 GMT"
+          "title": "Giá vàng hôm nay 24/12: Vàng miếng, vàng nhẫn SJC tăng 1 triệu đồng",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXB5UXlEQ3hCOG9OVF9CY0xTd2xMeHZDR1h2MDR0Tm5EeERmcm1XeHlxbURIcHdvRlU5VmMyeW9nVGtaWThyMWJSMENrNG83VXdQbEdkZ3hvY2dJaF9EMzBYN2F6Ny1ILTlxWklOMEhpbnoyZXhQZUpWN2JNVy1WbFl1ZU5LVVFjajBFQlRQMnJWQy1xWmVhT3Y0OFY?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Thu, 24 Dec 2026 07:12:08 GMT"
         },
         {
-          "title": "Giá vàng thế giới vẫn chịu sức ép từ triển vọng lãi suất",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVGcwYWlycFJ3RmtMSnR4R2U2MW85VmJvUHFfVG5ESmt3Z3cxQUQ3ZTE3N3dpWkhNTW54aS1nTk5kOGRRSXRqSDFjRVJNUktXX1NLZElXVjhnU1NfYXlnaUNRblhWXzB0WmV0SGJUM2FFTlRqQXMxZGVfMUtpOEJYMUoxU2RjOE0wVVAxRFR6bTAwR3ZkajRzaWlFcw?oc=5",
-          "source": "Thời Báo Ngân Hàng",
-          "date": "Thu, 24 Dec 2026 00:34:25 GMT"
-        },
-        {
-          "title": "Giá vàng thế giới nhích tăng nhưng vẫn gần đáy 4 tuần do sức ép từ Fed",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeURackRwNGJFYmtycHNhNnBKUnY4QS0tSi14OHA5Z3psVjR5dEpKYlNRVV9EazE4aDFQM3hBZExua1dodTlkVFR1MzcwUldNckxITWJFXzFXOHBMOTJ5Yng5Y3NoLWZqZ3pnZVZNN2dmZ2g1bk5PR0FhWXl6cEVjWWtyQkRweGg0UEhrZHJfdThPMHFFczBYV0FTWkhEVUtrTU1PTG5CcEhYMFRYM2JOSmtzYw?oc=5",
-          "source": "Vietnam+ (VietnamPlus)",
-          "date": "Thu, 24 Dec 2026 00:33:31 GMT"
-        },
-        {
-          "title": "Wall St ends higher on Nvidia but trade choppy after US inflation data",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9KOW5ydlhELWd6d0RqTjAzUXhjbUhTYUN3c3VuZk9UbjNnTldELW9xMV9RWnFxbldJUkljOHphQU5zUno0WDFkX3ctLUZSVWk2VEJYLUZqQld0QnN4X01rY1hwVEo5alk?oc=5",
+          "title": "Gold drifts higher as dollar rally pauses",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
           "source": "Reuters",
-          "date": "Thu, 24 Dec 2026 00:27:34 GMT"
+          "date": "Thu, 24 Dec 2026 07:03:17 GMT"
         },
         {
           "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
           "source": "Bloomberg.com",
-          "date": "Thu, 24 Dec 2026 00:06:00 GMT"
+          "date": "Thu, 24 Dec 2026 06:36:00 GMT"
         },
         {
-          "title": "Gasoline tempers monthly US PCE inflation, but price pressures remain elevated",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOHZ4Nmp6YmlIN29faEJFVHN4S2FMMzhiN0Y3YUQyeDUxdU5mNmFndjkzYmFTY1dsUEt6S052WW1LazloY3lsNlp5RzBMZmFQWmRzWG94ZGJiVXN1VkpRMzJrUTdvS1JiYzV6U01JS2dFXzhxTmFFUHBqOWd3RXoySWExZzdybW1kckxzMFpRdGZVdE0?oc=5",
-          "source": "Reuters",
-          "date": "Wed, 23 Dec 2026 23:39:48 GMT"
-        },
-        {
-          "title": "Giá vàng hôm nay 24/12: Thủng ngưỡng nhạy cảm, vàng trở nên khó đoán",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZXB5UXlEQ3hCOG9OVF9CY0xTd2xMeHZDR1h2MDR0Tm5EeERmcm1XeHlxbURIcHdvRlU5VmMyeW9nVGtaWThyMWJSMENrNG83VXdQbEdkZ3hvY2dJaF9EMzBYN2F6Ny1ILTlxWklOMEhpbnoyZXhQZUpWN2JNVy1WbFl1ZU5LVVFjajBFQlRQMnJWQy1xWmVhT3Y0OFY?oc=5",
-          "source": "Báo VietNamNet",
-          "date": "Wed, 23 Dec 2026 23:30:00 GMT"
-        },
-        {
-          "title": "Giá vàng nhẫn PNJ vì sao ở mức thấp?",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFhvZlhnOU82RUdodmROaEhOVHdsN2FPdTdEWVFCMW1BWHJLYmp0eGhkVUlPZjI1YXVNTGEtSnYxTHpaZFRwcGVVSG5YX0h1U0UzSHpqQ2YzQWNxcjlCeGpKQ1pfUDFWTVhTRHJ4TjJrUTA3QWVxVFVabS1sTExXaW42NjI?oc=5",
-          "source": "Thanh Niên",
-          "date": "Wed, 23 Dec 2026 22:56:00 GMT"
-        },
-        {
-          "title": "Giá vàng hôm nay (24-12): Đi ngang",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTEVZRXlKTEZmOXNDcGxrd2xGcHJNNWJBTER0eFlYR1RQemV4YWFWSWdkTHJwMWk3a0FDUXVNTE5yNmwybGo3N3JRNEJoZ2VNMnBERHFyNkM2NkJzdFQxQU9KUVk0aHBTbWtQVjF3NzNUTXlVa3FGQm43ZFRoRWI3VQ?oc=5",
+          "title": "Giá vàng hôm nay (chiều 24-12): Bật tăng",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUUFXbkNWRTRtRmxBQjdpaE5xSEZtUUxXOW9odEhLTF9xYUphaEF4ck5zQW1sMWxLZFRWdGZBZi1ZOTJJaGpabDdUa1lCM2dfcmVvU05OZjB0dE50dGg1YTJOblVlR3ZmRHZCcmJXMThfdWNvemNMRHZzaU1ISnFjUjRxVFJVM2Jw?oc=5",
           "source": "Báo Quân đội nhân dân",
-          "date": "Wed, 23 Dec 2026 22:36:19 GMT"
+          "date": "Thu, 24 Dec 2026 06:13:03 GMT"
         },
         {
-          "title": "Giá vàng sẽ ‘lội ngược dòng’ trong năm 2027?",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOX3ZvWlR6ejRZUVpmd1gyMkpVSVNURUVIV2NmT1VOQTlpMjJmaUllMEtYalJfcFNQM2V5ejZMaFBBcmNMX1p0UjlZM2RSR3JZaDM0dFY5ZEl6Y2FBV3hUM0hqNHhDVHY1MzRTTFk2UVBSRC1fZFVQTGF6TkptVHhiMkNETmc?oc=5",
-          "source": "Báo Tiền Phong",
-          "date": "Wed, 23 Dec 2026 22:30:23 GMT"
+          "title": "Giá vàng bạc 24/12: SJC, BTMC, Phú Quý neo cao, một thương hiệu \"ngược dòng\" mua vào cao kỷ lục",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZlNNeEh3dnpBNS1zazVSc3l2TlBrdUkxWGhTMzAzRWpXMnRPblkwNlBkUXJ1X2dZdWlXOGJ5R3hwd0xCcDVGYnR1Zk1ZTEotVzZWR3JBd0VrRmlGZGM5T3pwNEZlTWsyTmdTcUNtaW0xNFNGQ3lwYTE5SzhXU1N6UEhGbUN6ZmcxNjNHTktRd2luYTI2Rjd2clRRcUtkUDNsbXliOVM0OERucnZ5eG5WdndURW53Z1lwbFdNYWpDcnRHb3hCR19VVQ?oc=5",
+          "source": "CafeF",
+          "date": "Thu, 24 Dec 2026 06:08:00 GMT"
+        },
+        {
+          "title": "Giá vàng bật tăng",
+          "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5HRFNGaVVKZnAwUllNZms3bGZMT1A3RjlIeGNQeVRBcm9EbmljMEc5OVZGc2k5Vjg4dGtCVC1HRFJnckVlQng0SkdRSUYyenpEWHlfcEZYWU1IeFBKN19QQW9vMGNjOFRoWGVFYlhn?oc=5",
+          "source": "Báo Thanh Niên",
+          "date": "Thu, 24 Dec 2026 05:09:00 GMT"
+        },
+        {
+          "title": "Asian currencies gain as dollar retreats after U.S. inflation data; won, yuan lead",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxORm8yQldTWE0xWndsa2V3bkVrWGFmNG1jS1hDdG42a3ZoY2s3T3pXTDl4cGdCb3pQaHMtaUxsY2M2R3lHMjI4SzgwY05QTGxvNlFTWEQxaHhYR2ExVk9hQlJoQkg1bnRGU3dfbnpEc1RhVzM5UjE5QlJ6Z0s3c29MdE9QRlR1RWpYLXBqWWprMUp5c2p4eFNySVhaYlJWR29vMDJCYXljWmdYSTV3UlZOSm10cFdUMFlLbUY1dUo0bUw0cHpSMFI4?oc=5",
+          "source": "Investing.com",
+          "date": "Thu, 24 Dec 2026 05:01:49 GMT"
+        },
+        {
+          "title": "Indian shares subdued as US inflation data reinforces rate hike bets",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPelJoUmd5U2FEQkl0dm9UeFY3VmkybDdaWXYyc0xOcWd0bnJDcXB6OUJlWEdJMU1aQzg1Q1luOVVGZTk0ZEFqYkxmVUxDN0Z3bWdOVDVReDBXSHJpXzFnNzJnU1RWdEVLaFJFYTFDd2tBOTdJWG1JSF9IeEVXZU5UVnFqajgtcFhVNUtwbnM5N2xJbm5UOTM1UnZjclJucE5EaVp3Y2ZqX3RoNkR2THctOFM2SnZrV25vcjY1TWktU1dyUQ?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 24 Dec 2026 04:53:34 GMT"
+        },
+        {
+          "title": "Gold lackluster as sticky inflation reinforces Fed rate-hike bets",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 24 Dec 2026 04:29:00 GMT"
+        },
+        {
+          "title": "Vàng SJC đứng giá, thấp hơn 30% so với đỉnh cuối tháng 1",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdkdsNnpwWHY3M2o4NV8tS1RYcmRWLUJYZHZuT3phX2xFYVlULTVYMnBET2xSVHJNMWs4N2pIcHoyN1ZNSnRleTFLN2kwclRGaV9saGJIa3p1LTF0MEI2ek1ZSGV1TVVJMFJLOUJ1bXFvX0Fua0NxRUFBOTlzNGlFTWtGQzdIeEU?oc=5",
+          "source": "Bloomberg Businessweek Vietnam",
+          "date": "Thu, 24 Dec 2026 04:00:00 GMT"
         }
       ]
     },
