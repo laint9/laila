@@ -13,21 +13,15 @@
           "sources": []
         },
         {
-          "kind": "nhan_dinh",
-          "title": "Chứng khoán Mỹ (S&P 500) +3.26%",
-          "detail": "Chứng khoán tăng mạnh cho thấy khẩu vị rủi ro cao, nhu cầu trú ẩn vào vàng có thể giảm.",
-          "sources": []
-        },
-        {
           "kind": "su_that",
-          "title": "Tỷ giá USD/VND (Vietcombank) -0.27%",
+          "title": "Tỷ giá USD/VND (Vietcombank) -0.19%",
           "detail": "Tỷ giá tăng làm giá vàng thế giới quy ra tiền đồng cao hơn, đẩy giá trong nước lên dù giá USD không đổi.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 21,14 triệu/lượng",
-          "detail": "Chênh lệch nới rộng 1,31 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 21,05 triệu/lượng",
+          "detail": "Chênh lệch nới rộng 1,22 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         },
         {
@@ -44,15 +38,51 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-25",
-      "at": "2026-12-25T08:53:51.602Z",
+      "at": "2026-12-25T16:28:15.332Z",
       "worldPrice": 3636.98999,
       "worldPct": -2.7495263246197413e-7,
       "news": [
         {
+          "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkY1akhVQm0zNkMyamFha3lyUUJSQjZxTWVDeHhkMU4tQ1lMRDlUaXBvdnQtd1IzN08wa0VOclZ4TzNVY1ltOFlSYm90am52bnRfVGJCUldLTDB6NjVBQk5tYmFiUmZ3aEZmMTBXOVVYZmNpUVJwTTNtb2pBeVZnNXZrMnh4RFVkWFZUakM1Z1VOSVlQVE1odHNFTnVVTWJ0RjFwV08xOWo?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 25 Dec 2026 15:00:49 GMT"
+        },
+        {
+          "title": "Which Funds With Bank Exposure Best Capture Two Fed Rate Hikes?",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXR2SjRzNGQzTWZhd0d4eVdxbF9Fd3FkZ19fVC1Sd2NZa2pya0VDaGloQ2FZdC1XMDhRUUhLZEMxM3IxTE8wanV2YVVReFNWa2EyQnhNLUNWekFLdDVpbGlvaWoxVmxMVmViZnFMRzdwc3JydUljMnI3SDlQZFc3WENaWjJmbkxhaEx6Sko5VmdwYmZ5a21UbTFHSE51QQ?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 25 Dec 2026 13:09:52 GMT"
+        },
+        {
+          "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Fri, 25 Dec 2026 11:12:59 GMT"
+        },
+        {
+          "title": "1. Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5",
+          "source": "Investing.com",
+          "date": "Fri, 25 Dec 2026 11:06:43 GMT"
+        },
+        {
+          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
+          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 25 Dec 2026 09:26:02 GMT"
+        },
+        {
+          "title": "Vàng trong nước đồng loạt đứng giá sau nhịp tăng mạnh",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlh1R1gyWW9HVjgyTVV5cUNjVjZtS0VjOUVMd2xmall3c3dZWHVPbTY2QUJPU3VPb0s0cTFRdk5tLXJrbXpLYnkyM2VhNXltUUR5X0ozcWdHTVQ0SUpCV1U4U044Tm1xWnFRWlBFSDBrcm9kMXVvQ0hibm4tdkpxMjVxbGo?oc=5",
+          "source": "VnEconomy",
+          "date": "Fri, 25 Dec 2026 09:02:08 GMT"
+        },
+        {
           "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
           "source": "Investing.com",
-          "date": "Fri, 25 Dec 2026 08:48:45 GMT"
+          "date": "Fri, 25 Dec 2026 08:49:38 GMT"
         },
         {
           "title": "Giá vàng miếng, vàng nhẫn trơn chiều 25/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải, Phú Quý và Bảo Tín Minh Châu",
@@ -83,42 +113,6 @@
           "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb2R0c3k0VnlYRjVGSXlpSV9CTFVQdHVRc28zWVRLZ3BpQTR3Q18xR0lUTGkxTm5jQzBzcUtlUkd3NDFXNUxqclRLOVdMSDNYRWxybHpjX3Jrb1cxZDVacDBOdzVuOTlKaTExWFl1YVVLM3lLWkEteHNGOE4xYXczamhKWU0xWWRHU0hqOGpVT0o5c1oyMXl6WWxjUm83eGJWNlRiQQ?oc=5",
           "source": "Vietnam+ (VietnamPlus)",
           "date": "Fri, 25 Dec 2026 06:31:14 GMT"
-        },
-        {
-          "title": "Sau cú lao dốc, giá vàng đứng trước hai kịch bản trái chiều năm 2027",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGVUT1ZfUEhNTExLajktSTNFSjFadUNVdzBjNDJLWW1BdFBMSUZvME9sb0V2UEh3bkpTY25UaUR5U1lPbTFXUE0yUU81Wl9pUkhYREVnRnh0akNZMEVxRlpPUXdmbWx2ZjZQSnVvU2JCNndnU3E5SEl6MTlGeUxCaEszaHUtSWRnRjY3cmllM0hIY2RoRHdjX1phTy1pU3JmQ0JsSQ?oc=5",
-          "source": "Báo VietNamNet",
-          "date": "Fri, 25 Dec 2026 05:31:00 GMT"
-        },
-        {
-          "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1lvV2Q2SXpxbTRIOURGR1lVUUxCVFJjSUl5bG9VTV9nWm1uQTVsMDg5a2dfMGc2ckVyTmE5SVFGeHRVbXd2UGlrbFA2QXdoemcySUo1RVNHWnk4MjlYTlo0NGpQMENILUZySURvMkoxN0Q5enl5ZVpsVlppS0FRdkZWU05RM0Fwa19pNGRjYkQ5Y3pFOGc?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 05:14:00 GMT"
-        },
-        {
-          "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazY4Y05yNUM1b2xEanZfcTBKYnlFdzNLMkdWandRM3lDR2ZuM0hfcW1QS2ZkVl9RckhZTVh1LXB6ams4aEhzN251cmVvR1ltNU9rVlRwNm1pMDdaTnRVcS1OcF8tUDhRS0dRTnQ3cXloSm1KZHo1cmFocmp3OUgycUozdFFrb0lkQ0xMaVNJQmdmUnM5NzlkWjNJcVRyNkg4?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 05:11:00 GMT"
-        },
-        {
-          "title": "Giá vàng ngày 25/12: Vàng thế giới phục hồi, trong nước đi ngang",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWEVid3pVZFQ0WG1zeXJuMS1VN2hxWEJya05QQVVfbUQtc1NDOEZtZ2N6SlZELU1wdkJFTWRLa1E0OU5NQ0R1NmNZR1U1c29oWUdlOHFGdExneG1hLWE1YVJwS1dsblA2Q09ETHVRci1mR04ydU1JbUxNTW5QYkdXNFhsdm5pWktsY0tnazdvVWd2VWNQY0k2MTFDSEVDQQ?oc=5",
-          "source": "Báo Nhân Dân điện tử",
-          "date": "Fri, 25 Dec 2026 04:44:35 GMT"
-        },
-        {
-          "title": "Chênh lệch giá vàng SJC với thế giới gần 20 triệu đồng/lượng",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONHU0dnY1UE9zX2h5Q2V5NWd1Zk9lYzRIc2YyYWRNdDdzRURoa1NmRGlPS3RySVBjSFJRUzRMZFk5S1VFNS1lY0stNlg1aFhwbXhDRXZPazYyV1BDOUJwYzlWbnFuX3pCNXpyN2FsN0FDYmtLUkRIdnN6bE1rUldTeE5kVWFNS2xWaVJ5bXNCZDY1TW9mWWpsRg?oc=5",
-          "source": "Bloomberg Businessweek Vietnam",
-          "date": "Fri, 25 Dec 2026 03:15:00 GMT"
-        },
-        {
-          "title": "Rời \"vàng giấy\", lực mua 144 tấn tại Trung Quốc đỡ giá vàng ra sao?",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZWZJVkFtWVhRMmRCM2VLZi0wbEZ5VUE4UzdYZEVlUE5wSmsxcGQ5YW5UX1pEWHZGZ0l1NHdSM2FjeGdqTEtHdlBtSklUb3ZQZTQtdEFaUlZUNy1EZW15TUhOdmg4Z2dfZEZaUmNmMlRoLWZlRnpHZ3phSU5xQ09JX3hURE5sOHRlcTJfLU5WMmJ5TGUzTGtYdldvQnI0N1Bwcm1DcUViOEo5M2tfVnV6b1ozT2ZhZk50Unc?oc=5",
-          "source": "Báo Dân trí",
-          "date": "Fri, 25 Dec 2026 03:10:13 GMT"
         }
       ]
     },
