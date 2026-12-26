@@ -26,21 +26,39 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-26",
-      "at": "2026-12-25T21:31:56.230Z",
+      "at": "2026-12-26T01:40:28.010Z",
       "worldPrice": 3636.98999,
       "worldPct": -2.7495263246197413e-7,
       "news": [
         {
-          "title": "Gold Faces a Challenging Start to 2027 as Inflation and Rate Risks Build",
-          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWENna25FQ3VGQk5uOEtQMkVTTVpOaUdvOTc3OE5XQmpjeTVxSkJPOUtxeHpjZnJyTnVORFNiWEN6RnN2SU1PbUZvSHFDQ0dTNnVqVU9PSXdkdzlUU0xpZHNmM1U0V2VOYlJoUDBDWkpnRzZ3ZEh3R3MxOHJITFg2VDJJRjZPaE05aThqcWRzTGxjSzRoS2N6bEw2SlRzRUV6SzF1MVY0RWJTbTBvNlBhY2NEQmxfd3BJMVhz?oc=5",
-          "source": "Investing.com",
-          "date": "Fri, 25 Dec 2026 16:16:45 GMT"
+          "title": "Giá vàng hôm nay (26-12): Tạm lắng sau kỳ nghỉ Giáng sinh",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlQyYW1jckF4WTNrTksxTld4d01XYjVSUFRaLVpWc1BuTE9jZjlxdE03V2RFVk1QWkRzdFBKLUNMSDROQ21KclJ6NlBHR0EwU3RhVmRfVEtlZ1BsVlAtWmJ2dGVENVNjb1ZObUROQU15bnlkbERHeHdOOEQzQ3lWSzZWa29YTjktczYwX3NFUlZEMm1SbW5zemxmbnlQbjQ?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Fri, 25 Dec 2026 22:39:48 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn ngày 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPa1Y0NFRRUFh0aWh6OWpNYUZ6bWZaaWNFOG5rVEpIWXppbVBvc2ZhNHdIekZCTkN0M1E5UURYWEVvZGZYTDczMHBPRVJDM0FhM3dfbGhMVXcyeFhtWklKa2xWNjNkZDZJd09iVmFLaVdmUzIzczZnaDRQc0M5RjBvLXU3NVJ4SWNPZjY2VmZwdElkOGJWMk5vQzY5Ui1yVERXRkhxVHpXQjkyTndrWGg2c2lXTXh5QlJQMk4xZTdIV0k1U0hxbUhyakdUUDVzZy10TmlTakVodDBsWHc?oc=5",
+          "source": "CafeF",
+          "date": "Fri, 25 Dec 2026 18:25:00 GMT"
         },
         {
           "title": "A Grandparent’s Guide to Giving Gold: Coins, ETF Shares or Nothing at All",
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkY1akhVQm0zNkMyamFha3lyUUJSQjZxTWVDeHhkMU4tQ1lMRDlUaXBvdnQtd1IzN08wa0VOclZ4TzNVY1ltOFlSYm90am52bnRfVGJCUldLTDB6NjVBQk5tYmFiUmZ3aEZmMTBXOVVYZmNpUVJwTTNtb2pBeVZnNXZrMnh4RFVkWFZUakM1Z1VOSVlQVE1odHNFTnVVTWJ0RjFwV08xOWo?oc=5",
           "source": "Yahoo Finance",
           "date": "Fri, 25 Dec 2026 15:00:49 GMT"
+        },
+        {
+          "title": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmU1V21JNG05S2kzNVJZcFFEUnAyTFRRYzlqNm4zRkhHMTZNZHpnbUNQZWdBaU5OY3Jwdnp3QV9NVGcwc0thM3pVcENKVWgzWnk1N2NaRHhxZk1icFJDc21RNnl0aVkxT2Q0VG1ENlNiU3l4Qk1rM25IZE5hY3EwRU9CMjhMaFFXYkdDT29zRktpWC15aFpIbkFyc3k0aXVtU25Ca3hIeWctaGdvY1IySm1RWmh6WlQt?oc=5",
+          "source": "Investing.com",
+          "date": "Fri, 25 Dec 2026 14:12:49 GMT"
+        },
+        {
+          "title": "The average retirement savings in America by age 60 (new 2026 Fed data) — how do you compare today?",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlBRTW85OTFYcW94dERVanZFVzV6ZmgyeExMYTlFNHJQN3JxZl9MRnBhV2RkOGpna3pseVhXWnVETEp6Sm9mUUtUcnZxVnZqdjRITjJSYnJ4TzhxZ25IZkhZaGZoTGVqYm9zOVVCSDF4QnR1dVZSUmZaeDlaS1lCR2poRHpTbWZWYnpRMmdMMFlMSzVuMkt2cldtdVota0VjdUxUZS1n?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Fri, 25 Dec 2026 13:55:00 GMT"
         },
         {
           "title": "Which Funds With Bank Exposure Best Capture Two Fed Rate Hikes?",
@@ -73,34 +91,16 @@
           "date": "Fri, 25 Dec 2026 09:26:02 GMT"
         },
         {
+          "title": "Vàng trong nước đồng loạt đứng giá sau nhịp tăng mạnh",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlh1R1gyWW9HVjgyTVV5cUNjVjZtS0VjOUVMd2xmall3c3dZWHVPbTY2QUJPU3VPb0s0cTFRdk5tLXJrbXpLYnkyM2VhNXltUUR5X0ozcWdHTVQ0SUpCV1U4U044Tm1xWnFRWlBFSDBrcm9kMXVvQ0hibm4tdkpxMjVxbGo?oc=5",
+          "source": "VnEconomy",
+          "date": "Fri, 25 Dec 2026 09:02:08 GMT"
+        },
+        {
           "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
           "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
           "source": "Investing.com",
           "date": "Fri, 25 Dec 2026 08:49:38 GMT"
-        },
-        {
-          "title": "Newmont (NEM) Could Be 63% Overvalued On Gold Price Rebound And Margin Debate",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSWh2T2xlZEU3ckkzbm9nSXVYb0V2TWd6OHdSTFNCeW5ZSTRlM3ZsZWp4NmRSdWdyRXlPeGdFZnBGVTAwTkM3NkNTckd3TkdfZGVFeUlSdjUxS1d5SHBsRGRxZUJKaWxzUklWR1V2YUx1YVJsZFg1S1JCU0J0WjdtUHh5QnZmdUR4TnRjSGlBZGNtOHA4Z0d0M3NIM2Y?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 07:09:00 GMT"
-        },
-        {
-          "title": "Fed’s Biggest Hawks Are Losing Their Votes. That Could Mean Fewer Rate Increases in 2027.",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRnV0VkdJNVU3dTFCNk9rcXd2NVRYLU81Y2pCdzVRWnZkNVVNVlhzUzhJTDRYSGNMTHFHbGtuTXJEaVJ2WXFZOEFYRENSWDdDMjBZMGpuUDNueUtkaG81V0kyVmdUTjJveWZGLUpyd3RqWlNaX05xTG41aEVWblpxNC12TFNpYUl0RXF6NTZCcU8tZlJLZms4VjdaQ201d0xlanZHa1BB?oc=5",
-          "source": "Barron's",
-          "date": "Fri, 25 Dec 2026 05:31:13 GMT"
-        },
-        {
-          "title": "Bank of America Stock And 2 Banks to Watch as Fed Rate Pressure Builds",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOT1lvV2Q2SXpxbTRIOURGR1lVUUxCVFJjSUl5bG9VTV9nWm1uQTVsMDg5a2dfMGc2ckVyTmE5SVFGeHRVbXd2UGlrbFA2QXdoemcySUo1RVNHWnk4MjlYTlo0NGpQMENILUZySURvMkoxN0Q5enl5ZVpsVlppS0FRdkZWU05RM0Fwa19pNGRjYkQ5Y3pFOGc?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 05:14:00 GMT"
-        },
-        {
-          "title": "Gold Price Rebound Could Be A Game Changer For Newmont (NEM)",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNazY4Y05yNUM1b2xEanZfcTBKYnlFdzNLMkdWandRM3lDR2ZuM0hfcW1QS2ZkVl9RckhZTVh1LXB6ams4aEhzN251cmVvR1ltNU9rVlRwNm1pMDdaTnRVcS1OcF8tUDhRS0dRTnQ3cXloSm1KZHo1cmFocmp3OUgycUozdFFrb0lkQ0xMaVNJQmdmUnM5NzlkWjNJcVRyNkg4?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 05:11:00 GMT"
         }
       ]
     },
