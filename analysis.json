@@ -26,15 +26,69 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-26",
-      "at": "2026-12-26T01:40:28.010Z",
+      "at": "2026-12-26T08:31:42.975Z",
       "worldPrice": 3636.98999,
       "worldPct": -2.7495263246197413e-7,
       "news": [
+        {
+          "title": "Giá vàng ngày 26/12: Vàng miếng SJC bán ra ở mức 135,5 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVVFXcndJVUVRYUhCdUdXTTg1UlJPQVhGOVJYSEs3TDlSY3NFTmpGVm1fdE96ZFhmb3VvQUNvR3NlQU4wMGdqYTlXRFl6TFB2LTBqQVFsSUp6MzE2em5pU1JZbWVqRU5WZUNoMDBCLTJybnc0NEN4dVlkd3ppUC1WQUVkX1hNNnlKM2VrNWRLS2xuTlp3U2dTQ3NZVlNKcXQ1N3d3RFRR?oc=5",
+          "source": "Báo Nhân Dân điện tử",
+          "date": "Sat, 26 Dec 2026 07:42:38 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn chiều 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONzZqSE9sb21XenhlMWc5UjQ2TkxKNE1WcDk4X2ZoMzVGdGd6MVlfQ0ZwdlVEZHVCV0d1NWtkSEVTN1lhTlg2Zm9uWXhsVTlsVmp6OG5rd1NGUkw3XzNsX1JzLUhPUUJkWWNTS0JHSF9ac0NJTm1NTmYyZ3ZBelBVMGIyQ1luOHJEOS1nWm9MRGZJNFNmd3BTaUUwZFFONVJNWWoyQ3lJOFByWG8xN19QMHlqcnBrREJOZWNNTTR3enNXaGNnUEV1SjIwRU9jODk0NVZqWnk2Q0prbVVk?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 26 Dec 2026 07:42:00 GMT"
+        },
+        {
+          "title": "U.S. Treasury Yield Spread Narrows to Two-Year Low on Prospect of More Fed Hikes",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFpLSko1elFWcGx0Z2FKazVaWl9ad1FuMWhwaE9oclFaQzUtSkdudXhSUXR1eGl5SlkyUHRESzlBcFhaY0VicWViX09oLVlGNWVjQmpNNnA4Vk5qWGFuc2FyZ0lHSjRwQ0FGbGVTWWdYMEx2UzRwTkNVMHVoUHBQUk8yZERZNGhEZHgzV2RTbTVxWDVLSEhkQUhJQ3NHWVY2aDUxaTc0bkJ4eEdwN1p1WXU4emNBWWNLQVR4SjNwOA?oc=5",
+          "source": "WSJ",
+          "date": "Sat, 26 Dec 2026 06:07:17 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 26/12: Neo cao, người mua vẫn chịu chênh lệch lớn",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR19rZnV3X0VCbHB4d1hCSThvZTVyMDFaUzZZaDlMYzBBZk1oLVg5aEp2MkFqNVBPYWZsRE56WjNGNEx4djJHY2tZWWFTZWpXOWROREtBYW1vdlV0TmE4bDdMSnlzekNJWkxnSWRKY3BsazhJVmpOZWNhOUJmMkFkZmhqdmtNQ0RWcGd4VEpBeXlORExKZHpiV1FtUXVoSDc5?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Sat, 26 Dec 2026 03:09:00 GMT"
+        },
+        {
+          "title": "Giá vàng trong nước đắt hơn thế giới 21 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMEdLb0o5dV9BTHQwcXBDMEZoWjczRXBVQUpqUGp6TGYtSXk0WW5tdjVmX0pTdjVLaC1kb0dQR2F4bjlMTExWemNYWWYzVzlBTHVnQmNCT1RKZ3FDd2RiQ0VoOG42UHR2WTBxWUF3dmNIMlZXMmpzcGVCbmpENUFRdGoxVXdXQmJyYzU3RUV6Mmt1RGc?oc=5",
+          "source": "Znews",
+          "date": "Sat, 26 Dec 2026 02:56:19 GMT"
+        },
+        {
+          "title": "Giá vàng SJC đứng yên, vẫn cao hơn thế giới khoảng 21 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQlBRdVNRdk9xUHA5UUJ3aGJEWWNud3MySkVoOGFXb3ZCQzI2dm1Bc1g3Z0M5SjJMVW5iSXUwUERIa01vTVV0QWtQTzRNYUJLMTZzSldxVzluN0pjTUo3ZC1RLS0yT3RGTXljV0dHZk5DTjNud1VrZk9UbkxZRjJmR0MxeFUtdmlESlBwT0JPbVd6YkpSSVQ0Ylg4Ym01LWh6XzhZQm80NFNFdkVlZXliLVV0eEJfd096cXZjYkU2dHM?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 26 Dec 2026 02:45:33 GMT"
+        },
+        {
+          "title": "Giá vàng cuối tuần: SJC bất động, vàng nhẫn giảm",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUmhUX0FmVU5IQkxkT3ZzSm1abTlJZE40UG5WLXMtVndCeVY5WkZkenVUdUhxYmhfb0dxSm1zVnNsSG8xMHVZZFkzS29Wd1ptdGYwMXFGckRaR2VLOUtWY0ZOVVd0VFNQT0xtZGFLNER3RGpuWVh1c3JQZk4ycDRERmpxSkpKTmZkTzlJ?oc=5",
+          "source": "Báo Tiền Phong",
+          "date": "Sat, 26 Dec 2026 02:44:53 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 26.12.2026: Trong nước đứng yên vẫn đắt hơn thế giới 21 triệu đồng",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOLThjcElVYUQwZUNUY2tIbDNaVENGUUxPdUtfRVFGeFRHRE1FUGNXSzlueFktZDF1QWQ2aHVwY0hwNFBJVzJ2UnFUS0FSRWxTSVF1R1VXdzlGQ0tXZDEzbFpENVQ1VUxjTWlGbFFZTm01ZUxyMHFHQzlrWTZjRUJhbVdYbmpDanBqd1h2UWFydkZTbVJMbEFVck53SGZrZXVhNXAwWTVzeTlOTGpvRUdfZ1Mwb3ZteTF0QTN6bUtXcm4wZw?oc=5",
+          "source": "Báo Thanh Niên",
+          "date": "Sat, 26 Dec 2026 01:56:00 GMT"
+        },
         {
           "title": "Giá vàng hôm nay (26-12): Tạm lắng sau kỳ nghỉ Giáng sinh",
           "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQTlQyYW1jckF4WTNrTksxTld4d01XYjVSUFRaLVpWc1BuTE9jZjlxdE03V2RFVk1QWkRzdFBKLUNMSDROQ21KclJ6NlBHR0EwU3RhVmRfVEtlZ1BsVlAtWmJ2dGVENVNjb1ZObUROQU15bnlkbERHeHdOOEQzQ3lWSzZWa29YTjktczYwX3NFUlZEMm1SbW5zemxmbnlQbjQ?oc=5",
           "source": "Báo Quân đội nhân dân",
           "date": "Fri, 25 Dec 2026 22:39:48 GMT"
+        },
+        {
+          "title": "SGI Inflation Proxy Index (DE000SL0DGP3.SG) charts, data and news",
+          "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pZUVvZHZBZTI4d1BMM216YUxmRk44QUk5TUVFVURHdnk4MkhzVFZXWExQZDQwcjg4X0lPbzM4dm1FYkNITDJ4VkJUYVJDdTk5X2txNmRUWVduaXJIY2o0bg?oc=5",
+          "source": "Yahoo Finance UK",
+          "date": "Fri, 25 Dec 2026 21:17:12 GMT"
         },
         {
           "title": "Giá vàng miếng, vàng nhẫn trơn ngày 26/12 tại SJC, DOJI, PNJ, Phú Quý, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
@@ -47,60 +101,6 @@
           "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUkY1akhVQm0zNkMyamFha3lyUUJSQjZxTWVDeHhkMU4tQ1lMRDlUaXBvdnQtd1IzN08wa0VOclZ4TzNVY1ltOFlSYm90am52bnRfVGJCUldLTDB6NjVBQk5tYmFiUmZ3aEZmMTBXOVVYZmNpUVJwTTNtb2pBeVZnNXZrMnh4RFVkWFZUakM1Z1VOSVlQVE1odHNFTnVVTWJ0RjFwV08xOWo?oc=5",
           "source": "Yahoo Finance",
           "date": "Fri, 25 Dec 2026 15:00:49 GMT"
-        },
-        {
-          "title": "Dow Crosses 50,000 as Wall Street Shrugs Off Inflation and Fed Rate Fears",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVmU1V21JNG05S2kzNVJZcFFEUnAyTFRRYzlqNm4zRkhHMTZNZHpnbUNQZWdBaU5OY3Jwdnp3QV9NVGcwc0thM3pVcENKVWgzWnk1N2NaRHhxZk1icFJDc21RNnl0aVkxT2Q0VG1ENlNiU3l4Qk1rM25IZE5hY3EwRU9CMjhMaFFXYkdDT29zRktpWC15aFpIbkFyc3k0aXVtU25Ca3hIeWctaGdvY1IySm1RWmh6WlQt?oc=5",
-          "source": "Investing.com",
-          "date": "Fri, 25 Dec 2026 14:12:49 GMT"
-        },
-        {
-          "title": "The average retirement savings in America by age 60 (new 2026 Fed data) — how do you compare today?",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWlBRTW85OTFYcW94dERVanZFVzV6ZmgyeExMYTlFNHJQN3JxZl9MRnBhV2RkOGpna3pseVhXWnVETEp6Sm9mUUtUcnZxVnZqdjRITjJSYnJ4TzhxZ25IZkhZaGZoTGVqYm9zOVVCSDF4QnR1dVZSUmZaeDlaS1lCR2poRHpTbWZWYnpRMmdMMFlMSzVuMkt2cldtdVota0VjdUxUZS1n?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 13:55:00 GMT"
-        },
-        {
-          "title": "Which Funds With Bank Exposure Best Capture Two Fed Rate Hikes?",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOOXR2SjRzNGQzTWZhd0d4eVdxbF9Fd3FkZ19fVC1Sd2NZa2pya0VDaGloQ2FZdC1XMDhRUUhLZEMxM3IxTE8wanV2YVVReFNWa2EyQnhNLUNWekFLdDVpbGlvaWoxVmxMVmViZnFMRzdwc3JydUljMnI3SDlQZFc3WENaWjJmbkxhaEx6Sko5VmdwYmZ5a21UbTFHSE51QQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 13:09:52 GMT"
-        },
-        {
-          "title": "Gold And A Softer Dollar Make These 3 Funds A Stranger Match Than You Think",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0V1U2NIWlZoVk1MUjJMY1VkaWd4SnY4VFU0bmN5WHMyM2JoYUhWdEgxajN0eDMwOHh2N1VGNU5JUms2VmRJTmlLdURmVEI2czU5WVlDWm90cXZzSnFBbEJVSFY5aC0zdFYwZTA0UTR4SXVQSjRPZ1M2MlBvV0p6Ny1jS2NPMXJoT1RsM296Y3dwX3pUd3VieGNsRHc?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 12:09:12 GMT"
-        },
-        {
-          "title": "Watch Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjA2MmRaRHBERlFOUk54eHB3dmlZTjRKUmtOa3BKbXI4MW9CYWZKaXY4empBMUthOExaa0luZkIxU3dtYmZjUFhncnA5dHJ2YzZaLUcwamJGdVhiREJFRXJ6UzJVVmp1dmVWb0doX29CemxTVG9WemdDWG84aGpDTjZGQnhoSmtIaGF4cFMxLUlOYWM2OWxpWl9QLTJhVzZTSXAw?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Fri, 25 Dec 2026 11:12:59 GMT"
-        },
-        {
-          "title": "Gold Price Forecast: Could Bearish Doji Signal a Gap-Down Opening?",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1RqRDQtYjhUU21QMlZaUEV4bnNqV0FOc3RmT0kyZU0yZ2xfMmJqVUpYZzVJLW5kNXpYeGk2cGM3YmlEcjRwQ2pmYkM5WTJSWVVWd2VMMkl3RXFYdFZOc05sTV9EN3gzY3lmZUZqdENRdXA1RXFydlUwVlhyZkQyRW04dmRRTEh5bmt3N1BKQWZvV1J2ZUpyWUNGd2ZxQ09maUY4UFdJbTc3eVZKZEs0?oc=5",
-          "source": "Investing.com",
-          "date": "Fri, 25 Dec 2026 11:06:43 GMT"
-        },
-        {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Fri, 25 Dec 2026 09:26:02 GMT"
-        },
-        {
-          "title": "Vàng trong nước đồng loạt đứng giá sau nhịp tăng mạnh",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMlh1R1gyWW9HVjgyTVV5cUNjVjZtS0VjOUVMd2xmall3c3dZWHVPbTY2QUJPU3VPb0s0cTFRdk5tLXJrbXpLYnkyM2VhNXltUUR5X0ozcWdHTVQ0SUpCV1U4U044Tm1xWnFRWlBFSDBrcm9kMXVvQ0hibm4tdkpxMjVxbGo?oc=5",
-          "source": "VnEconomy",
-          "date": "Fri, 25 Dec 2026 09:02:08 GMT"
-        },
-        {
-          "title": "Q1 2027 Forex Outlook: US Dollar Resilience, but for How Long?",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXhyVzZKQ2ZkQWhGZ1RvUnZUSUpfd2hySnBZR0ZIMjhjdjRTMENOU2lTUDZZd3J0RTg4OEVKX3VnREV4a045anpnZW1MMm5YTV9qalVRcTN1SWxFeXY3X2JZODVPcUx5WV9aNFNSVFpLR3RqMDBDcTdpdENiRUthTmJ3ZWtCeGhmSGZWWWY4OUMzMnhBNjhHa3FQMU1jYUgwWHYxMk5Wcw?oc=5",
-          "source": "Investing.com",
-          "date": "Fri, 25 Dec 2026 08:49:38 GMT"
         }
       ]
     },
