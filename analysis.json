@@ -3,6 +3,110 @@
     {
       "engine": "rules",
       "direction": "flat",
+      "headline": "Vàng thế giới giảm 0.03%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.03% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 21,05 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-28",
+      "at": "2026-12-27T21:23:40.960Z",
+      "worldPrice": 3636.98999,
+      "worldPct": -0.03051339902962326,
+      "news": [
+        {
+          "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSExiMGV5dVRzUk54UG05ZnUtOG9GOFFBVktxekdkUGd4Q3dTZUU2Z05oSUdfS3dWQUI0VmNjNXMtWWJFZ2lCSFlXS3VIOVdnTXVkTXdvTEZWZVdIalltMkJkN1pnSDhlUnUyZmpZUHZFekt2Zk4ybzNyM1VXZHlVeHlyUldnbGNNRHBWQkxnYnJMYjg5VVFKbEhGSVpYOEVXQk5WdHBmYm5DbzJYTVM1dmd2SQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Sun, 27 Dec 2026 20:00:00 GMT"
+        },
+        {
+          "title": "3 US Bank Stocks Built For Higher For Longer Fed Rates",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbU1lbWp5OFpvbFp6SnZ3R3Bobi13dFBCanBZaU9jYzlRbjFleXB6OFYzNTlPR1Y0UDB2Z3JlLXdILUN2RnRyLTAzWEZrcXJWWFJ1ajhpT1BMVWlkV2E2dkNiQm52RS1rT3hwRVVGZ2NVVmJmSzZXU3BjYUs0V0E5Z3lnRXNNRjhZNUhRVkVRRDc?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 27 Dec 2026 19:07:16 GMT"
+        },
+        {
+          "title": "Fed Minutes, Housing Data, and More to Watch This Week",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY05OSDdFR2htNDhCOEFoX19Oa1UtZnFXMXQzYkJvSEl4REZrWlQybUFQdUVHWEk5bkE2M2dXRFFUMzE5RzBOd2dZSkJYUW9LLTRHb2JuQmZQdEdxQk9TaHdJMndhX2dPQkE1REJCWUdvTVlOc3hsaTJHR0FwYkYzWjVrdXUzTDc5N2Nvenk5Zmp5aEg3?oc=5",
+          "source": "Barron's",
+          "date": "Sun, 27 Dec 2026 19:00:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn đầu giờ sáng 28/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPSzNZSnFvZEpwUUdyY0xFdHh1enV6MnpZbEdLX25ZdFhwR0V4bnFqc1p0SDBJRy1HY2IxOFlhUWdjRjBuWnp2Zl9xenNaSjFYZXNfR0ZFTnFLUzFJcFZjTldCb180Znczc19VUDJhRUkxa0VQcnBIdGhfSEJDeENxOTFULUc2WWxXWDR4ZlJudUhwUHhNRGhQX0JpaXZ4WERGOV94MzhsQnRXRXplaVZuSS1HOU4wMTJLQlFVN2ljRTliakRFbHBWbWdRbVBWNXJtVTZkcWh1Vm9KVGM?oc=5",
+          "source": "CafeF",
+          "date": "Sun, 27 Dec 2026 18:03:00 GMT"
+        },
+        {
+          "title": "Memory Prices Stick Because “Demand Running Ahead of Supply,” per Nick Timiraos. The Fed’s Hikes Aim at Micron’s Margins",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSFV6Q0I0TUpjM01iVXVZZExQek1ZTVdNUHBJVGxLSW8xSW1LaXpvMVdxN3RmQXBwQmRTd21abnZwTnkxLVpaUzRmdlRZMUVJZk9ScnNteUthQzlXZ09aeXZsdnNBUVl3amt4cWtDbE93Nk5JOXhRVXg3eHFHZmZsWGMzaWVJODF3UGtNcDEwX2pjTXplVUd0aEpZQ3lrVURP?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 27 Dec 2026 17:06:43 GMT"
+        },
+        {
+          "title": "Watch AI, Inflation and Politics Shape Wall Street’s Outlook",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTzR0eHB6M2xlakZEeXA3S2l0cVJHOFVYNFEzQzYxM0F4eGhzZ0lTRjZBallCNXRNUDF2SlB0VXQ4bkN2RGlESEplTUgzaUstSF9oYXcxVXp3WjZDclJOUk5BUjBWdkZhM0pQTUl3NHZpMmp1VGdqS1g4aFM2a0lvdDNpRFlsMTQ0ZmlIY0tCYTE5cGZVQWJRbVJDY1MweGpKRGdQbmhfSF9jZWll?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Sun, 27 Dec 2026 13:43:49 GMT"
+        },
+        {
+          "title": "Giá vàng tuần cuối năm 2026: Nín thở chờ tín hiệu Fed và số liệu việc làm",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQeWw4U2xmamNKRUNJUUxTSW5IMDRXaHNNWlQ0WTB4NW5tVTktbVFJQzEzU1o3TlJiZWZmVXljejRXd0FnelRBVW4wb3J2X204cWJmLVZ3ekxjVjFLUmM4WWNHSThHRzFUUDcySW1ZRTgybDB6LURQT29VR2tFT1NMbnNWR2oyRzBlM0YyQ1g0dWpJdkU0cGVmMWlaS1k1VXNkRmI5NkJsNm12U25MZDRGZjZUSFZOWmhMOWdqbTIzUE5mcXhBQkE?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sun, 27 Dec 2026 12:22:26 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn chiều tối 27/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPQmE4al9WTVFSbmpVeW8tbW0yMThBcm4wSXdUOUJJaHkzdFIwZFB1WVZSYkZRcnJyWUthQXpHLVFJVDZwcjd6MVB0SEtORWRpQmNTYjR4SW9iMl9rVHZQeGZTdEo3MGJRLUpvYWhYUWk4MWkycFFsci11YzB2WXdGbGZOdG5pWURDWXMtX3BOcDFXRS0zWmdxeHJ0Si00eWVlUGQyUW5DZTFabEtTNmVnelE2N09WdkoyaEthekNWa1plU2hwc2ZuZnpGakhVbGR6M2JXWUZ5aw?oc=5",
+          "source": "CafeF",
+          "date": "Sun, 27 Dec 2026 12:08:00 GMT"
+        },
+        {
+          "title": "D-FW Business Datebook: Dallas Fed outlook and North Texas looks to improve on 4.1% jobless rate",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRmNOVlN2Ni1LZHVjSkR6UTJHa0gzT1Zkd1FxQllSN0otZDV1S24wZ2lLNmxNVFpYbGdOTk9iVV9rU1B6bUt2ZVZaN2ZQWS1Wb0ZKNGltLURHWFVUY0FrQTJMQ0FzRVNxVmRkdkJuSXl6VURJME95RjFnZHhvWWc1QjYydXFpYUJqLTU5ZHJEcEM?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 27 Dec 2026 11:46:00 GMT"
+        },
+        {
+          "title": "Biến động giá vàng SJC tuần qua",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUFRsQkUyZzFYYVFVdU9yRi1wR1pwcGVDZjlpMnA0UFoxNVdWSVNlaDNGRG9HTlZwLWgzZV9KUzRoaVVYS2w5YW5Qd2dkbkFiVUNKbTNhQ0JYbjhlOTdjUHRRajY4TTNvTndOWjBIVXFzcllubkhNWXBwSUdiZ2F1SA?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Sun, 27 Dec 2026 08:11:48 GMT"
+        },
+        {
+          "title": "3 Defensive Stocks for Sticky Inflation Including Costco Stock",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQTN0WmhSVWx1UV90RUpmcFAyQ19HZTJNcC1Sck9KS3VpbWd4ZUdYM0lwelBFMlRjRE9tMFVZNDk4WXJEbk9lYzF4TjFva2IwcGdQekUtdnlmVFp4Vk5mb01TTEoxbWx6SXNyYXN0YWZpaV9LdjdfdzhIU0UwMjE1R1ZQenFzVlBjTHQ2UWIyU3JNMERzc1lEVFVtUGF2NUpyR3c?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Sun, 27 Dec 2026 07:07:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay (chiều 27-12): Đứng yên ở cả hai chiều",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTVMyMmF4UEZsVHpQUXprWndIaW5xLUV0eXBUdWlSN21iNWZjZjgyWHgwaksyQjZBRnp5R3VubnJNNV9NbTV4Z0EwYXRDWWUweEN6bWRLemY0Z1YwZS1lZk5TR1NGcjMzc05lNWRabEMxTk8tbXYxb2tyYUhfT1JKZlg4d2ZoTGlfcXBLbnBrNGFOeWJXZVV2MksyQzE?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Sun, 27 Dec 2026 06:54:22 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
+      "direction": "flat",
       "headline": "Vàng thế giới tăng 0.03%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
