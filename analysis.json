@@ -2,6 +2,110 @@
   "items": [
     {
       "engine": "rules",
+      "direction": "flat",
+      "headline": "Vàng thế giới giảm 0.11%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.11% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 21,13 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-29",
+      "at": "2026-12-28T20:44:54.056Z",
+      "worldPrice": 3591.399902,
+      "worldPct": -0.10736631008606073,
+      "news": [
+        {
+          "title": "Steve Liesman: The president has more power to lower rates more quickly than the Fed",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGFKTDJnVFBlSUhNMEc5UnJnaU10YXgtUXBZdGJONXpUQ2ZCcnl2M01Sbzd2Q1FnLTZXOW5nVFBqVzctRUpidUhIYVpEM1p5U1JZblNNQkgxaWhkSEV0TGtKd2l3Um1HNl81VWJLT1dDbEwtLW5kbEt6LWVnZnJRWnVZQVUxTGVmUHl1QkNnTUxUWXF0c3NGaGdOZDJyMDZETFR6MG1MN0F0RnVLclJ2Zjh0RUNHRlVfOEdHdXBVVGtSNmxo?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 28 Dec 2026 20:17:12 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFo0NTYwOXl4bDlPWjREdEdBVkRIVnk2ekJGQjcwZDRRclQzOGdjRkc3VnVlR1RKTHBkRmVBWmlmYXdxMmdsbTBpTDEtZFdydWloUE5oUjZyMWVHQTZxb251b2Z2eXpmV2FBeTRNQzhiX3R2emgxTy1XVnFTN1NRc2ZEWEM3QnBCd09nT0d4WXlaUjdEaWVCMFBZWHdFRTNGRTc3YmZib1drN1dIaW9oczlOejU1c0x0N2VHM2gxVGpJTFRPZU13a0FQQUxybkxP?oc=5",
+          "source": "CafeF",
+          "date": "Mon, 28 Dec 2026 18:40:00 GMT"
+        },
+        {
+          "title": "President Trump: The Fed is the enemy",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkRjWkZoc1V6V002OE9BZ3ZPdWlyUUtNYkVSUFVYeEE4Sll2aGJ5aG94ak1yalF3aDV2RzU3Z19pMk5UOUVicmc3YlIyNm1JVGxTQS13enZwRlFpTVdZY2duLVJvRzRHYWwwNk0yc0lzanJWRGx3eFdjSE41bmx3OVlqc0d2Zw?oc=5",
+          "source": "CNBC",
+          "date": "Mon, 28 Dec 2026 18:38:46 GMT"
+        },
+        {
+          "title": "Gold down but not out: Standard Chartered sees prices averaging $4,500 in Q1 2027",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWdDcVFDNXA2emN3ampMSEx1Nm9VX3hyR1MxNWFoNllLcTlWMEVlQXI2Mzh6dWE0LTc4ZzhEajVwSmZ2NFV5ZmJYSVBjNXZJaXU5X0EtMzF5YTgxVVRVRTdSYlhQSENWVjk3QmVueVVtUXc0UXBnWjNtN3Q2UDNXTlMwTHppN3BjRmRPSXRibTdTaDFDLVlhckRsMFRpN3J3bHg4SFpqd0dYS3V4UUpWR3dCcGR6bC1U?oc=5",
+          "source": "Kitco",
+          "date": "Mon, 28 Dec 2026 17:47:38 GMT"
+        },
+        {
+          "title": "FedWatch Advisors Founder Ben Emons Previews Fed Game Plan for 2027",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGFlYVl2aE8teGRVTlJSdXRIS3dyT0tWaVk4NUhGM3lwUFJiVUVMMlJ1cGwycjdMNjB0NnBXdlFXdFYyNm9TZTNnbDdUdTJLa0xWeE5XelJ4N0Y1S2RocWY0WGY1Sk55QXJMUFZTS3dHVGxpN1pQUmdmVDRKb3MxZ1VGS1h3alRjblE?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 28 Dec 2026 16:56:11 GMT"
+        },
+        {
+          "title": "Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkhrYWFFenlKZGFGREtCSmpvbjlYTDZXdzhTZjRiN1NFWG5LU193OFhUYzQtY0xRTFVsakNSM1FGTWFCTUYzUUgwcEZJZWRPS3pUamVzOVFDVmRIbUdFSFB2azNFRzlITEE2MmNTTXlfVUp1OHI4NVZ6OEo3bHpVME5PZ19vN3FjSFlPT2xR?oc=5",
+          "source": "VnExpress",
+          "date": "Mon, 28 Dec 2026 16:30:18 GMT"
+        },
+        {
+          "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUkzcFpySlQtbEhLWjAyaWJrUnVNaXZ4OFVySnhPRkM1RHZoY2hudS1iUl8xQjRyVXAwWEdpa3l5MHRiZTVON0pYWk15VnFDQkdSdXhZcDhjX2lWV3B1NGVCTnVqSW43QUJBbmtodlJ3RFBwbTE3VmZMWVdMWko0a1A1ZTFZT0puNlczaF9LSFhEZzd5bVhTckRuVTZlZktvYkQtNEJkREctU1pk?oc=5",
+          "source": "Kitco",
+          "date": "Mon, 28 Dec 2026 16:29:38 GMT"
+        },
+        {
+          "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
+          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 28 Dec 2026 16:26:24 GMT"
+        },
+        {
+          "title": "Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFN4RFp4TksweDY5U0pVNkdYTWw1Sjg0SG1OM25aM2xCNXFPcjZYeEpneVJ1UjFpenJBandQNGlrN25mMWZIR0xrR0RqXzRaOEhTVTFTN2prS1VCLTRUbVdsbTJsT09McGdHUXltMS1waU91OGxFS3ptRGo0T1Nma2toVTN1c05YMnA3VjVxVHJodlpfbGdIWVFQZW9TQjB4bEJ3ZVdQZDdQQ2F1eF82QS1R?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Mon, 28 Dec 2026 16:08:00 GMT"
+        },
+        {
+          "title": "Trump Calls the Fed America’s “Most Dangerous Enemy,” but His Own Policies Are Pushing Rates Higher",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3BDemVIZnd4dnJhX1VhdWM4WVNKdG81cU9RVkNSbHBPcWtMWlNVVExQdGFENmh1bUdLZ0JaTHpiWWJvZHhyV2pWY09KSmt6YlUyQmZBNFh0ZHd5SjZHU19hUTZJd3NIN1NMZDNyQ3ZwbWNTczhEZktsQm9HLWc2dmhqM0lvNkJHLUR6NXVwZ29XWklBa0EyUA?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 28 Dec 2026 15:41:45 GMT"
+        },
+        {
+          "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkVTdWpVREV3WmVvcXRUM0dRcnpIdm9sMkpGTm1WRUprYTUyUzRSdFpnSllnOEVkbGtLQkZtc2Vsb0pYYXhJbWFraDFBeFd3Qy01dmozWktjVTN3OUxHUG1ZQ0wtQjZia05FRjBET0ZneFNFM2VnSXpkTjNGWG5yQ2I5NGxSaDQ2c2FRU0pMOW5yaTl2RG1yTGRNNzd5c0lTYmppMTRyRUUzM2Etd2NHUG9ob2NlQQ?oc=5",
+          "source": "MarketWatch",
+          "date": "Mon, 28 Dec 2026 15:01:00 GMT"
+        },
+        {
+          "title": "Gold prices today, Monday, December 28, 2026: Gold prices down significantly following airstrikes on Cuba",
+          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaWk2QWdGdzFWdGpCNWhIRkpaU1YtRTFQZHlkNWxtRXFDcFNfSjZxWWFCS2NNWUpoLWdySkRYUXdqTERZZEVEdWhGdy00RU1taUNVR0VmY2NqVmZwRUxOZWNBTzZtX2J0TzJCTUJzdTA4ZXBJX29GN2NldGFUTFRBSDNnQ0ZHOVlCZTNMMkJ3QjNrRDBHQXAzVEtBRnBHVnFocENES1VTVHdNR045anZkeU0yWTNndzJPNlBGMThXQmQ1VUR4a0FZVFNfTDBfWV9ydGl1dWJZeUZCOEIzaXFBM2x4UDg2aGFtckdiTkx2TnQzcEF6Znp2NnNJVmlSWjcwRm5sTE1iNC0?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Mon, 28 Dec 2026 14:58:44 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
       "direction": "down",
       "headline": "Vàng thế giới giảm 1.04%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
