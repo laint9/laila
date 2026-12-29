@@ -3,6 +3,110 @@
     {
       "engine": "rules",
       "direction": "flat",
+      "headline": "Vàng thế giới giảm 0.08%",
+      "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
+      "reasons": [
+        {
+          "kind": "su_that",
+          "title": "Vàng thế giới -0.08% so với phiên trước",
+          "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+          "sources": []
+        },
+        {
+          "kind": "su_that",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 22,74 triệu/lượng",
+          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "sources": []
+        }
+      ],
+      "domestic_note": "",
+      "watch_next": [
+        "Biên bản/phát biểu của Fed",
+        "Chỉ số lạm phát CPI Mỹ",
+        "Diễn biến tỷ giá USD/VND"
+      ],
+      "date": "2026-12-30",
+      "at": "2026-12-29T19:52:07.855Z",
+      "worldPrice": 3541.47998,
+      "worldPct": -0.08238404243313459,
+      "news": [
+        {
+          "title": "Fed Minutes Will Offer Clues on Possible January Rate Hike",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQemxQVE1mdEUzUVVuMnFqQk1GdnN2dGNhOVpMNDVXdHlTdUxkY3gxcmpLQjhIRjNCTXJEdzNSTFRHbC0yd1htTlVZVW83YVVWWmVoQ0JuU1U3Smp6UXFiN0JqaFBjMHlGSUVCaW1ySHFzemQ0THM5ZnB2Y190aU1HRA?oc=5",
+          "source": "Barron's",
+          "date": "Tue, 29 Dec 2026 19:34:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn trơn sáng 30/12 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu,...",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVEdHTDUxdU9rdmF1N0xTUjRmdkp1UWJiY094c2RyUTJqLUw3bk5WY3ZZM2FWdnFHT1RnMTFMOEQyQkExdEptSDQ2MVMwU0MxakdzMGVlU0RqS1Z6ODhRUFYyclc5T2pHcjI0Mkc1TE1ERkpqTnI2WUVUaHY2d3ZOMHA2dy1kY3FwSXJZN3V4ZmEteXhpY2t5OFU4bDBSUUlVVDJ1WXJRSTNQRVZ1SG1wY3dXVmhWQQ?oc=5",
+          "source": "CafeF",
+          "date": "Tue, 29 Dec 2026 19:16:00 GMT"
+        },
+        {
+          "title": "Treasuries Fall as Attack on Cuba Fuels Fiscal, Inflation Fears",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQY0pBbkhqWC1rSmhUUDVyaDhjdlpuWjVnQkJ6TXZlVHZFYU1qN0o3MTEyb2RwemJnWjhaNlVCc3NsX2lrcFZuUTFna0xQZXFUOHRhNFdWR1M3ZFYxZVRWNEExd0pHMGx5S1hJWDRvalJOODZ1clB0WndMTm5JS2V3aXoyalhHeGJsaEJJWmd4MGJXc2NDRHpMZDdvYURCdmhuNURoeUg2MTJ0dnNRLV9QbjM0TQ?oc=5",
+          "source": "Bloomberg.com",
+          "date": "Tue, 29 Dec 2026 19:10:42 GMT"
+        },
+        {
+          "title": "Investors will return to gold and silver after late Fed pivot, PGMs will stabilize but won’t rally in 2027 – CPM Group’s Christian",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQTnF4STdpTndJdjk4WHZhLXhyaTlwbW5UMmZXYlZqLTRvOXdqMlNONVlvM3J6Qk1XUU9MZTF0UHRUdGNwbEFKU0RTSXVVZ0tiY1VXUzlaa3pyS09HUnY0clF3NEl6X3gxX2tENEd4bmhlVHQ0aVNCWHRBU0RGbk5yQTlrbEdOTDV1eGRBUEYzUVBGUVNscm5feEVGVng1MXk0bEpBaFBGM0JHQ2xBU08yT0lXMTU?oc=5",
+          "source": "Kitco",
+          "date": "Tue, 29 Dec 2026 18:30:01 GMT"
+        },
+        {
+          "title": "Inflation Pressures Impair Regal Rexnord (RRX) Share Price Despite Intact Thesis",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeE9QTHFtd3NVUlNkenlOSzkwOFRuWlB6MFVUNjRrVUdLUUtIY2pDZDlpZ291WnVyTFlvUjFWd3lhRjA0aGdFZDBuaU9lT0xkSmlNbFpRZzlQaWR6endKOENnNURwTFU5Rm5qTkpFV2ZLek5PNU5MZmtSRW9zZ3FKNmtwUXhIel9zc0E2NU54ckJ0NUV4Nm1tdHFFcmU3WWJBU0t3Z1FQTV8?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 29 Dec 2026 17:35:36 GMT"
+        },
+        {
+          "title": "Gold falls as dollar firms, traders eye Fed minutes",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMzlOR0lBbU9PZ1ppODd2R3BRalNsU0VkRUtUNDNPYzNFSWhRREVuVlA4YklzZ3l5UEtDQzRCREcta0dmTUhoR21WMlBPSUpKSFo1UHJsTGlQNlJkRW5TRENJT2pKbWljSjltSzBTVnRZcXc5Q3B6Z0tabXdjQlJ6SnY0cVpncjNlQ1d5LVVuVkpleV8xOVhjaDFNTWZXVjBxT3A2cW8wSVU?oc=5",
+          "source": "Reuters",
+          "date": "Tue, 29 Dec 2026 17:24:16 GMT"
+        },
+        {
+          "title": "Giá vàng thế giới quay đầu giảm do tình hình Mỹ - Iran nóng lên, giá trong nước đứng im",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPcFkwV3JZcVdTWXhtcmRvZ052Qzg5ZWRMRFZjNnY2b0pLOW5tY3pONmc0R1hNZHBETlJmbXZ5NXBNVXNXT29nRnNLeG1QQ3Vrc25OYWhPN2ZFZVlpUEdqQ0J4NVQxR3Y3dUoyNURia2lUU0xIOFVDQjVDRXA2Rmt3WkN5V3pxdU1BZXBMNXZJSnhuNE9rem9VWFNHWjY1VFE0cDloUC1vM29qNUhnX2d0U1MySXAwUUxMTWYxUnd3Wi1ZYVVO?oc=5",
+          "source": "Báo Tuổi Trẻ",
+          "date": "Tue, 29 Dec 2026 17:14:00 GMT"
+        },
+        {
+          "title": "Gold price today, Tuesday, December 29, 2026: Gold reaches largest yearly deficit following Cuba airstrikes",
+          "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQLUdKdjNpWDVVMTNPSVFHeElMMVdCRFZkZktnQ3Q1bE83UDZUT3dSWmw5dnJNbFROem4xclZHUW52X3Z5cDItS05JOEM3OVVybUlTa1pMUGxGbUhacy1mWkcxSEM2NTVid3d4WU5wSlhvQnhPbm1XbDNWcTE1bFVsUGozTVRCcnVHSkVkSm8tbk4zcWRKVmNBNTNZYVh4THJ0ZGN5SUxaWEdxZmlvN21fT3FuaHBnaEkyYVM4X19EOXNFYzdNT1FkVnk4dkxXUFloNmdRLXlhYm9tTElPNTZLQlQzcXpKWVl6dlhGT3FycWZpZXV4dzNiWms0T1FMSi1SbUJsREVpbEgwSVU?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 29 Dec 2026 16:21:13 GMT"
+        },
+        {
+          "title": "Gold price today Dec. 29, 2026: Live spot rate and historical chart",
+          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMFM4cVoxSTliVTUzZ1FEZDZJakJybC1sQ09SMEZLS3k0MUZLeXNlWHdCamxRRWY0V2N2YUg3SU4xNVRFSm5HeXh1M3REVmFONVIwQWw4Umd0cTFMekQtQ0V3cHM0VzIzakJDVHRTb2Jaa2Z5TUFqZUJ5OXdRQXZPZGRwbGNldV9NVFlXV25lOVdlbV9YWmV5bA?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 29 Dec 2026 15:58:12 GMT"
+        },
+        {
+          "title": "Warren Pies says the Fed will sacrifice markets to support its credibility in 2027",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUUdnLWwzNjlIb1l2TS10VlEtWENpZTAwVjFtOXFWODE5bGkzdkVHR1JQUGwwOTg1RlIwR0EwNEFxanRLeGtLdVVDd3JlNURoLVBVX2otWnFLNFl5eWZjSDBJN1JkbUxZNzUwMTNJRTdybGNGdGs2RzRHYnlwaHZZNExqS0dlaGJLX3JiUnNGcXFRQVZwN2M5eV9FcEoybDc2a1dicXJpME55TTVNTU5JM0RxOWVxNEd2R01mdExDQUQ3UFE?oc=5",
+          "source": "CNBC",
+          "date": "Tue, 29 Dec 2026 15:21:43 GMT"
+        },
+        {
+          "title": "The Fed could become the biggest risk to the stock market in 2027",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOGpLSnhZZnVKamkzaXNucTByMzJYMDc1YkxoVXk1enEtX0JtbTR4djdTSlJhdmtkRTVrT2Z4Q0NsVFVqUWZUeHRxYWthdVpFUDJuVGVualNBbmgtX19ySy1tZzVnQkpGRE9IMUZGbm1JTUhiZmUwblgzWXZzYkRhdnNqeGFvM0h3V1RVcUU0NWNXcWxMMUdnSTdXZzFjY3htYlBwUWQySnNGV0dYQU1jYzJn?oc=5",
+          "source": "Yahoo Finance",
+          "date": "Tue, 29 Dec 2026 15:05:55 GMT"
+        },
+        {
+          "title": "Treasury yields jump to multi-week highs as haven demand fades, inflation worries",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWVZZa0ZXSDRBMVFqMGdFS3hWTEloNjNrclI3OU9tdE9aakdzWTdjSnhxNDlJNEFJOTdsd09nLWhoajRKSmFUZnF2WGtoYzU3WVo3ZjRFZjJpT01WLUl4NEdWalEzVGVYQ0JJbXkxWi1fOHd2dExmcllJY0RIQmJmUFR3VTlOaGNhSEw5a0lfQi1aX2R3emlXZjVrdjFzLVlUd0VIWmZXMlBSWTBTdk9UMk80SQ?oc=5",
+          "source": "Investing.com",
+          "date": "Tue, 29 Dec 2026 14:52:51 GMT"
+        }
+      ]
+    },
+    {
+      "engine": "rules",
+      "direction": "flat",
       "headline": "Vàng thế giới tăng 0.00%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
