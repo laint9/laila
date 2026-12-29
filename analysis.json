@@ -2,20 +2,20 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "flat",
-      "headline": "Vàng thế giới giảm 0.11%",
+      "direction": "up",
+      "headline": "Vàng thế giới tăng 0.30%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới -0.11% so với phiên trước",
+          "title": "Vàng thế giới +0.30% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 21,13 triệu/lượng",
-          "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 20,65 triệu/lượng",
+          "detail": "Chênh lệch thu hẹp 0,42 triệu so với hôm trước. Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
       ],
@@ -26,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2026-12-29",
-      "at": "2026-12-28T20:44:54.056Z",
-      "worldPrice": 3591.399902,
-      "worldPct": -0.10736631008606073,
+      "at": "2026-12-29T03:36:39.267Z",
+      "worldPrice": 3605.02002,
+      "worldPct": 0.29825056339203043,
       "news": [
         {
-          "title": "Steve Liesman: The president has more power to lower rates more quickly than the Fed",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUGFKTDJnVFBlSUhNMEc5UnJnaU10YXgtUXBZdGJONXpUQ2ZCcnl2M01Sbzd2Q1FnLTZXOW5nVFBqVzctRUpidUhIYVpEM1p5U1JZblNNQkgxaWhkSEV0TGtKd2l3Um1HNl81VWJLT1dDbEwtLW5kbEt6LWVnZnJRWnVZQVUxTGVmUHl1QkNnTUxUWXF0c3NGaGdOZDJyMDZETFR6MG1MN0F0RnVLclJ2Zjh0RUNHRlVfOEdHdXBVVGtSNmxo?oc=5",
-          "source": "CNBC",
-          "date": "Mon, 28 Dec 2026 20:17:12 GMT"
+          "title": "Mỹ không kích Cuba, giá vàng lao dốc, thị trường gánh nhiều áp lực",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPdE1lNmIwYmNlLVkwcmI4Qlo0bFA2czFZODQyZU5SeDNWYldlenJ1dV9vRVBRc2RmNDQ3V2NHc3dvSDZEN1draXlpV0NoT1RfUlpBbGN1WUNTZUN4Q2lKZHZ5SU9XVjlqc0dhSDNLQ2Mxc1BvVW9TU0hmaDJLNVBTME55RmRIZ2xoSlhjYWFDbHY2REhISURDd09INV9scl9OZHhJaDNoUmhua3dI?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Tue, 29 Dec 2026 03:03:00 GMT"
         },
         {
-          "title": "Giá vàng miếng, vàng nhẫn trơn sáng 29/12 tại SJC, PNJ, DOJI, Bảo Tín Mạnh Hải và Bảo Tín Minh Châu",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOTFo0NTYwOXl4bDlPWjREdEdBVkRIVnk2ekJGQjcwZDRRclQzOGdjRkc3VnVlR1RKTHBkRmVBWmlmYXdxMmdsbTBpTDEtZFdydWloUE5oUjZyMWVHQTZxb251b2Z2eXpmV2FBeTRNQzhiX3R2emgxTy1XVnFTN1NRc2ZEWEM3QnBCd09nT0d4WXlaUjdEaWVCMFBZWHdFRTNGRTc3YmZib1drN1dIaW9oczlOejU1c0x0N2VHM2gxVGpJTFRPZU13a0FQQUxybkxP?oc=5",
+          "title": "Giá vàng tiếp đà giảm, USD ngân hàng tăng trở lại",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZlVhcXEwY3dFT0lBcjNDb0EzaXNWaENOdjlZSjdGR01jLWJiUUd1VG9LcmY4eXdXeFR1TVAtUkhiSWxZTFVpbF9BLS1pT2dDNUFKV2labUZtNlFjRHRWc3daOF9uSVRsLWc3RXd5X2JTR0tZY2VjR0ZOeUtzSWFUbC02TEM3YmM3TDRFNXh3?oc=5",
+          "source": "Báo Tiền Phong",
+          "date": "Tue, 29 Dec 2026 02:55:41 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 29/12: Lao dốc xuống mức thấp nhất 3 tuần",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZDlZU25kWVF0UUVQdWV5T1h6ekZIZ0FQSFl6elR1dE1OVmEyajlxRlJrU2JYZXFGb0dYb0NLU2tpMVlBSGRYamEzc2t1VDBlaDZhVE9pS21OTk5FdUxsOUgwU01JZGJkWXVYd293ZFM2QlE1U0FScFRlSkI3VF9JMW82MWtIODlUbnpFdGlDR2JIZjRjM3NDc085ZmRqQQ?oc=5",
           "source": "CafeF",
-          "date": "Mon, 28 Dec 2026 18:40:00 GMT"
+          "date": "Tue, 29 Dec 2026 02:47:00 GMT"
         },
         {
-          "title": "President Trump: The Fed is the enemy",
-          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVkRjWkZoc1V6V002OE9BZ3ZPdWlyUUtNYkVSUFVYeEE4Sll2aGJ5aG94ak1yalF3aDV2RzU3Z19pMk5UOUVicmc3YlIyNm1JVGxTQS13enZwRlFpTVdZY2duLVJvRzRHYWwwNk0yc0lzanJWRGx3eFdjSE41bmx3OVlqc0d2Zw?oc=5",
-          "source": "CNBC",
-          "date": "Mon, 28 Dec 2026 18:38:46 GMT"
+          "title": "Đồng USD mạnh lên, giá vàng thế giới giảm xuống 3.590 USD mỗi ounce",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaVlHZHBpUnlITzBLRUFfNXhrb3lwbk1qbWJoTnVpei1WZXNQdEU5V1UxeEV2Y0ptZV84SGl2cUNVUTAtWVB4bVNIM01DVllhMENtMmdtWXlGbFJUMUUyUHR6TVVBU1htQVVZZWgzRDhON3FpTzV6VGpEQnU3S2RNc01nSk1kSHRvSUZ6b1FtMkVZY2VCLUw3djZKTldiYTRQdWx2aG1lcjFqTEVJ?oc=5",
+          "source": "Vietnam+ (VietnamPlus)",
+          "date": "Tue, 29 Dec 2026 01:46:36 GMT"
         },
         {
-          "title": "Gold down but not out: Standard Chartered sees prices averaging $4,500 in Q1 2027",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPOWdDcVFDNXA2emN3ampMSEx1Nm9VX3hyR1MxNWFoNllLcTlWMEVlQXI2Mzh6dWE0LTc4ZzhEajVwSmZ2NFV5ZmJYSVBjNXZJaXU5X0EtMzF5YTgxVVRVRTdSYlhQSENWVjk3QmVueVVtUXc0UXBnWjNtN3Q2UDNXTlMwTHppN3BjRmRPSXRibTdTaDFDLVlhckRsMFRpN3J3bHg4SFpqd0dYS3V4UUpWR3dCcGR6bC1U?oc=5",
-          "source": "Kitco",
-          "date": "Mon, 28 Dec 2026 17:47:38 GMT"
+          "title": "Gold Rises; Market Attention Turns to Fed Minutes",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjB5NUwtdDNtSWNhZWZMOG9YU0t2cDBXbDVtWlpUVERpeEp2M2ZLOG1RZVkzdWNlYVpOWXFaeXFuTHpRbFRzT282VEs1QmpiM05ialYwSU04R2ZqaExyZVZOT1lzV2FwZzBXVW82QmphRnhQakpmRDFvLVI0VWJEWHlORlg5QXM3OWRIdWJXYUNyRGh0LUZRWC1VS0lLTDBmRlNOU25KeWU?oc=5",
+          "source": "WSJ",
+          "date": "Tue, 29 Dec 2026 01:44:00 GMT"
         },
         {
-          "title": "FedWatch Advisors Founder Ben Emons Previews Fed Game Plan for 2027",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOVGFlYVl2aE8teGRVTlJSdXRIS3dyT0tWaVk4NUhGM3lwUFJiVUVMMlJ1cGwycjdMNjB0NnBXdlFXdFYyNm9TZTNnbDdUdTJLa0xWeE5XelJ4N0Y1S2RocWY0WGY1Sk55QXJMUFZTS3dHVGxpN1pQUmdmVDRKb3MxZ1VGS1h3alRjblE?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Mon, 28 Dec 2026 16:56:11 GMT"
+          "title": "Giá vàng nhích lên trên 3.600 USD/ounce, thị trường chờ biên bản Fed",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbUE5UEFEa05xZFNNd2ZYXzVQVGFyaWRqVVdfRTEya2oyNG56T1R2bWFyaXAwOXFwU0ZjaTJqWWxBRnozeTVFSEdWQlJndW1sd3hzbkdCZ3dxZGo2SjJObWptZjBIaEotSkgtSm5tNW1kdGJRNlViWTdLRVk1NE9TcnJvRDBrMzlGeWtoVXJ1WVZRYktKc05VZGkyS3dwYjQ3UTN0VGhUQVlGS1RmSDd4V1RLTHl5bl9ZUXVYbQ?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Tue, 29 Dec 2026 01:42:36 GMT"
         },
         {
-          "title": "Giá vàng thế giới lao dốc sau tin Mỹ tập kích Cuba",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWkhrYWFFenlKZGFGREtCSmpvbjlYTDZXdzhTZjRiN1NFWG5LU193OFhUYzQtY0xRTFVsakNSM1FGTWFCTUYzUUgwcEZJZWRPS3pUamVzOVFDVmRIbUdFSFB2azNFRzlITEE2MmNTTXlfVUp1OHI4NVZ6OEo3bHpVME5PZ19vN3FjSFlPT2xR?oc=5",
-          "source": "VnExpress",
-          "date": "Mon, 28 Dec 2026 16:30:18 GMT"
+          "title": "Nhịp tăng của giá vàng thế giới",
+          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fR1FYVTlCRnhxSFpyYkQtc1l1bTRyVzA0QWJRWmV2a3ZyQkk1VlcxUGpndW5sNVBrTWFzUXJFdEdCaDY0VnpLUGM3YkRSbVlBemZKQWdLbGFPWTlGOGEyUHduNTg4TElWVXRGQ05ub2R0bTA?oc=5",
+          "source": "Znews",
+          "date": "Tue, 29 Dec 2026 01:13:28 GMT"
         },
         {
-          "title": "Gold could hit new record highs in 2027 as the Fed runs out of room to tighten – GraniteShares’ Will Rhind",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQTUkzcFpySlQtbEhLWjAyaWJrUnVNaXZ4OFVySnhPRkM1RHZoY2hudS1iUl8xQjRyVXAwWEdpa3l5MHRiZTVON0pYWk15VnFDQkdSdXhZcDhjX2lWV3B1NGVCTnVqSW43QUJBbmtodlJ3RFBwbTE3VmZMWVdMWko0a1A1ZTFZT0puNlczaF9LSFhEZzd5bVhTckRuVTZlZktvYkQtNEJkREctU1pk?oc=5",
-          "source": "Kitco",
-          "date": "Mon, 28 Dec 2026 16:29:38 GMT"
+          "title": "Dollar stands strong as strikes on Cuba lift safe-haven demand, yen lingers",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLUpxcXQyY1N1MjQ4TURQYm1IUndMR1pUUF8yWHBMNmVvcU9ueXAxV1VnOElfYmtlRW5maUdabndsZUZ4ZGNWMUNtazZ3TS1hbWRzUGtSaW5sc0ZvbnBwMGVvSUJSME1ZNmpaTFZlM2RQMUNfUFhvcHZGX2lyNGZza3FJNlMzZUw4YW5sWFFSUHVKeGVEVTZXbzFZejVkSm1sbjBFYkZlMV9oNHlrZU0xNDBFZjVyQ3Uy?oc=5",
+          "source": "Reuters",
+          "date": "Tue, 29 Dec 2026 01:05:08 GMT"
         },
         {
-          "title": "Trump calls Federal Reserve the US's 'biggest, most dangerous enemy'",
-          "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSzUyblNJeHZWZy1VMzhlbmx1YzFlRmNaTV96dlZGMnZuaWZXbFQ0NktmZ1NSV3lmZmR5TEJUaHdlNnRUN3J4aE9LajdfTGJFa3ZPcGdZRHFPemFKYXRqdklxcHBJVmZFNFlvSEdpdHdiVWxiTlpDRk1rVXo5SFgxWk9FMmYzWnZ6YUNWWnRNRGhKRVJRU0tqYXVEcnlIQlgwWDJaNzN1RWEtTy1OSVBDX2hvdEkyTGJ3WWY2ZWRHMlJvU1V1REdB?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Mon, 28 Dec 2026 16:26:24 GMT"
+          "title": "Giá vàng mất mốc 3.600 USD/oz vì USD phát huy vai trò \"hầm trú ẩn\" trước bất ổn địa chính trị",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbzFhenlWWFpnZ1VyQkp4Ri0wTndBM3o5eGZUWHpVZGp6Q0lVQjZhem0yWDU0bVU1V3d5aGIyaV81RUVZNWo1QWQ0a3VKT3VjQUFYa3BfMlJyR3pONG43U25kMmJ2WGRTVGVqYkpUT0F6WjVhd0JrczdYUUQxTEVaRDFGM2VzbzFoa1ZlRFI1VXJzWEhyVjFJaGFoUDYzZ2lrRDlRQ0o0NnYwOWdwSXNvb2pKbnU?oc=5",
+          "source": "VnEconomy",
+          "date": "Tue, 29 Dec 2026 00:42:14 GMT"
         },
         {
-          "title": "Giá vàng sẽ chịu tác động ra sao khi căng thẳng địa chính trị gia tăng?",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWFN4RFp4TksweDY5U0pVNkdYTWw1Sjg0SG1OM25aM2xCNXFPcjZYeEpneVJ1UjFpenJBandQNGlrN25mMWZIR0xrR0RqXzRaOEhTVTFTN2prS1VCLTRUbVdsbTJsT09McGdHUXltMS1waU91OGxFS3ptRGo0T1Nma2toVTN1c05YMnA3VjVxVHJodlpfbGdIWVFQZW9TQjB4bEJ3ZVdQZDdQQ2F1eF82QS1R?oc=5",
+          "title": "Giá vàng thế giới chịu sức ép ngắn hạn, kỳ vọng phục hồi trong năm 2027",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxORDZoWEFVQmNTLUVBRW9wcmRwem5hUllqQkgtWElnQ3ZCQ1htVEl3b2dfbkE0RVVhMHM1QWFVc0pvOExkMktVcEFqd1E2dXlVbkk0V0E0Q0RpUHlSZGQ3VjNwVUIxWkJ5a2Qta0dGNGRDYXdyQV9ORzFSUlZyaXRVXzBTSFVtMWhNaDJBVWQwWE9TUmRhRXU2QzRabDhIX1pvenJkQmVXSFNNTkZFWEE?oc=5",
+          "source": "Thời Báo Ngân Hàng",
+          "date": "Tue, 29 Dec 2026 00:30:48 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 29-12: Thế giới 'hụt hơi', vàng trong nước đồng loạt giảm 1,1 triệu đồng/lượng",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNGpuOTBlWG9qc3Byam9NTW1IOGFxM2c1b2xRMlBxZ210ckYzVGh3c0dmMHNjbWJJeWJNcUlBR05UN0hLQjl0S1NWcFRYQ3RGSUQxeHNjVEUxRGtkRDB4RHJTM3FhU1BsMFBMVkpfT1hFcFo2cVZxaVBiNlhTQ1g4ZXlpRXdZSXBKSVFOUE5mZ1NwSTFEYXZVelpzbDJVRmtiLXV2Z2tOanA4RXRNRnNfeVdOLXNoNUoyejFwZ1JURnYwQ3RzRWdKbXVSVXE?oc=5",
           "source": "Báo Tuổi Trẻ",
-          "date": "Mon, 28 Dec 2026 16:08:00 GMT"
+          "date": "Tue, 29 Dec 2026 00:27:00 GMT"
         },
         {
-          "title": "Trump Calls the Fed America’s “Most Dangerous Enemy,” but His Own Policies Are Pushing Rates Higher",
-          "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPS3BDemVIZnd4dnJhX1VhdWM4WVNKdG81cU9RVkNSbHBPcWtMWlNVVExQdGFENmh1bUdLZ0JaTHpiWWJvZHhyV2pWY09KSmt6YlUyQmZBNFh0ZHd5SjZHU19hUTZJd3NIN1NMZDNyQ3ZwbWNTczhEZktsQm9HLWc2dmhqM0lvNkJHLUR6NXVwZ29XWklBa0EyUA?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Mon, 28 Dec 2026 15:41:45 GMT"
-        },
-        {
-          "title": "Two Fed hikes, then a surprise cut? Here’s Goldman Sachs’s new 2027 playbook.",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNQkVTdWpVREV3WmVvcXRUM0dRcnpIdm9sMkpGTm1WRUprYTUyUzRSdFpnSllnOEVkbGtLQkZtc2Vsb0pYYXhJbWFraDFBeFd3Qy01dmozWktjVTN3OUxHUG1ZQ0wtQjZia05FRjBET0ZneFNFM2VnSXpkTjNGWG5yQ2I5NGxSaDQ2c2FRU0pMOW5yaTl2RG1yTGRNNzd5c0lTYmppMTRyRUUzM2Etd2NHUG9ob2NlQQ?oc=5",
-          "source": "MarketWatch",
-          "date": "Mon, 28 Dec 2026 15:01:00 GMT"
-        },
-        {
-          "title": "Gold prices today, Monday, December 28, 2026: Gold prices down significantly following airstrikes on Cuba",
-          "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQaWk2QWdGdzFWdGpCNWhIRkpaU1YtRTFQZHlkNWxtRXFDcFNfSjZxWWFCS2NNWUpoLWdySkRYUXdqTERZZEVEdWhGdy00RU1taUNVR0VmY2NqVmZwRUxOZWNBTzZtX2J0TzJCTUJzdTA4ZXBJX29GN2NldGFUTFRBSDNnQ0ZHOVlCZTNMMkJ3QjNrRDBHQXAzVEtBRnBHVnFocENES1VTVHdNR045anZkeU0yWTNndzJPNlBGMThXQmQ1VUR4a0FZVFNfTDBfWV9ydGl1dWJZeUZCOEIzaXFBM2x4UDg2aGFtckdiTkx2TnQzcEF6Znp2NnNJVmlSWjcwRm5sTE1iNC0?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Mon, 28 Dec 2026 14:58:44 GMT"
+          "title": "Gold could fall to $3,300 before rallying to $5,000 in 2027, silver could hit $80 – MKS PAMP",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLTVwbXc0LUNyQlZEQTdHMExfZjcyRTltRXB0UTVJWV90NnpyRzRPazhOcXl0dlg5R1dQd25jUGZGQnc0X05yS1dMUHlRS2JHX2VULUZVNkdnZk4xSzJkY1M0Tm9keE94NnR5eFdsZlcyN2F5eWNFQ3Z0TTJacHpZOFczZ2lVQ2J6Mmo0TVNsbDlDVkdzV2xrYlRaM3RpRW9jdEpuNEVDdFg3b1dNd041UGJtVHY?oc=5",
+          "source": "Kitco",
+          "date": "Tue, 29 Dec 2026 00:26:23 GMT"
         }
       ]
     },
