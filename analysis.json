@@ -2,19 +2,19 @@
   "items": [
     {
       "engine": "rules",
-      "direction": "up",
-      "headline": "Vàng thế giới tăng 0.21%",
+      "direction": "flat",
+      "headline": "Vàng thế giới giảm 0.02%",
       "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
       "reasons": [
         {
           "kind": "su_that",
-          "title": "Vàng thế giới +0.21% so với phiên trước",
+          "title": "Vàng thế giới -0.02% so với phiên trước",
           "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
           "sources": []
         },
         {
           "kind": "su_that",
-          "title": "SJC đang cao hơn giá thế giới quy đổi 19,45 triệu/lượng",
+          "title": "SJC đang cao hơn giá thế giới quy đổi 19,49 triệu/lượng",
           "detail": "Chênh lệch này phản ánh cung cầu trong nước và chính sách quản lý vàng miếng, không phụ thuộc hoàn toàn vào thế giới.",
           "sources": []
         }
@@ -26,81 +26,81 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2027-01-01",
-      "at": "2026-12-31T18:07:36.535Z",
-      "worldPrice": 3578.98999,
-      "worldPct": 0.20831263737032527,
+      "at": "2026-12-31T23:51:49.424Z",
+      "worldPrice": 3577.629883,
+      "worldPct": -0.015374212588516309,
       "news": [
         {
-          "title": "Fed Rate Cuts Could be the Big Surprise of 2027",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWmd0TkFoX1dSSkRoLWI3NjMyb2lvQ2poVVM5YkItZzI1MEFMREZqNnRESklXbmdXTTVWTkxqUnBkUXVXeFVRZUhidVBRWGUtQVhzTXRXQ0xXVEY5eHZrUVkyVDk4ZWlDRXJRbmVGOXdldlRsYW5vTEw2U3FRUWtGczBB?oc=5",
-          "source": "Barron's",
-          "date": "Thu, 31 Dec 2026 18:01:00 GMT"
+          "title": "Giá vàng qua một năm biến động mạnh, năm 2027 được dự báo ra sao?",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRHRlWWR5NGZCZVlEWFZOSUYzZHM4ZnJ3bndpalp0ZFYwX0REN1dpVEVNUDlvM3haaVR5dzNhWGhCcWlVOUtYTHJLVFcxcU02WTJUWjByNUoycXotMGYteEdVRDU2ejVHUjdySVJqOFpfbHdwTy0ySDlsWmZUOEpJcVJFTUhteWp3anlJNVJQUlBkQ1JQWi02TldlS0Q1SUVfczlPTHRFUmFRa2RtSjFOQW9OLVprMk5wZ1E?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Thu, 31 Dec 2026 23:00:00 GMT"
         },
         {
-          "title": "Gold price will rise to $4,500/oz in 2027, silver will reach $56/oz as inflation cools and the Fed pauses – J.P. Morgan",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQjE3bXJ5R1hudE5sRll3cGMxNjBMOXRKZnJjWXM4anIwVzV4QWhua1oyRGZfVkQ1eGszcTVjUW1kcGFEZUloRU8teTRudWRkaHJMaFZEc2ZOejh3NVE0ai1YN1pnenJ3QldvZGVIOHIxX0JsS1c0ZDVXWWg1S1FyYnhTNXlFT0tGa2M2cjdKSDFyUnFpcGZ1cFF0WFJaSnpGUlFXZmpxWUhlZ1lJUTRWb3JIUmU2NEtpdVhSTHFB?oc=5",
+          "title": "Precious metals rally on final trading day of 2026 as copper tariffs and geopolitical tensions roil markets – Kitco PM Report",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMURCbVFRNGlYanYya01aWkdTZm9ZcTFPLWNWSE9XQzlEN0ZqMTVfbXVOZnI0ajFxalV6ei1hei1TZ2FFeFpUMDVneWUtNVpRb1h6YldDOU10SEp6Q1V0a2cyVEFIZTFGelhGdHpRT2huanZVNHRCSlBULXhnWXVWcE5OeFZmLU12U3d5NngwRTRGWFNRZGo3bDVZLU1oMlZLQVc3YmtKeVAzT082Qmc?oc=5",
           "source": "Kitco",
-          "date": "Thu, 31 Dec 2026 17:10:57 GMT"
+          "date": "Thu, 31 Dec 2026 22:31:37 GMT"
         },
         {
-          "title": "Fed injects $20.5B in repo facility ahead of year-end By Reuters",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZDQwc2hYd2xCWmNTWEstQy1MM1FWaUV0cjkxSUY3MzVRVW5rcmhpZUFrdXB4NjJ0UDN2THBUaVQyb0NucVlDcjJUcjdhM2NTS2U4Y1I0NHd1VFVLNEFCbHN3dGJGOHZwbUxCSVZLNTZSWXZ0c2p2RTdnV09kWEVXeF90M0I1eXlUdXpvX0JQcWRUSzdEel9DUmFfc1J4M28xRnA0Tw?oc=5",
-          "source": "Investing.com",
-          "date": "Thu, 31 Dec 2026 16:17:35 GMT"
+          "title": "Giá vàng hôm nay (1-1-2027): Giá vàng thế giới tăng mạnh",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXBEV3FZNXJfelhSNlFiSG1JSnVHSFpLbHl0WmhwUGJkb0ZFUkQyOXBUbi02YU9sNVVMS3d0S2h0Qk45RWJ0ekZVOEw5N2N4LUhET3BGRmF4UmliZDJEZ3c1WnpNVFBFZk4wVjZTRWJNTGZUTUw3UFJIS1ZCbXEzbmYzcXA2emdsN0docjRrVndKTlFNWHllMVdleFhaUQ?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Thu, 31 Dec 2026 22:28:59 GMT"
         },
         {
-          "title": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMll0QzRTRlA5VWt6ZWJ4VDBxNU55d2YyTVZhYlg0dmpsYVg0MWI1Ti1fX1J6ZXNFZ3VEWXRqMFVWcHBwZUp4dTdGMU1ESDYySk85bVRXckZsczE2VHJOTFVDZ2JpVWtxWGtland3TC14ME94Yi1jV0NqSjlXOHI5N0RtT2RNRlprSFlncHJJWkZyMElyOUFIOXVfbGNPUEVUaVR1RTFrODhzRE5lc2JnaWxR?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Thu, 31 Dec 2026 16:03:55 GMT"
+          "title": "Over 50% of retail investors see silver prices above $60/oz in 2027, experts predict silver in top spot once rally resumes",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWXFic1UzM2JpUjFDdEJoRi1ILVUwMFdHbFo1aUVSVjdwR2dlQUFEdnV2WnVwNkFTdWRTYWQyWUpZemZZaXlNdEFvQTZ4Z0dhNzhHLURCZ012WDg4ckNyMUZCaWtqT0lfaDF1RTNaSW45djZuYTNqOEljVTZ2MzVHRVhFX1hDLXBmYlBNb2hKU3NhQjFaWWQ5eWV0ZzRXbk85SmxoSTRkQjJvV1RFUGY1azhIZ1N3eTRxNFBSUA?oc=5",
+          "source": "Kitco",
+          "date": "Thu, 31 Dec 2026 22:02:15 GMT"
         },
         {
-          "title": "‘King Dollar’ Closes Out Best Year Since 2015. But the Gains Come With a Cost.",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNd3JEWEllYTVSTGR1TG1uMWdVdUxoNnE5MVM5aTBJZWFRc0gzNkdZV0FXcHVnZ0pJNjF5Y3Y3X1RnM2VIN2VpNGpPd1h4M3VRVmFyc095cG9ucUZhM1BreEMxaUZBVjN3Nkx5eURaMHVrckQ0QmloS0xHWFlkV1plZlk0TXp4NnVIR1I5cQ?oc=5",
-          "source": "Barron's",
-          "date": "Thu, 31 Dec 2026 16:01:00 GMT"
-        },
-        {
-          "title": "Inflation-Protected Treasuries Now Yield More Than IBM and Qualcomm Before Inflation Is Even Factored In",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU3UyUEFDNHBndjNtU19hWFVGNTlicWdOUGdmVG96eFBSeFRYV2FCOWNNeXpNaU1UVEpSS25kU2dlc0tETm4waERMak80MnVXZGJXdUlubFF2TWJpWWRmNkhQd3NvdVZmSVdMZ2JxY240elpYSFVnRkkwcUpHdzZfdUotRkMxdEJKR2gzRngyUE16R01ZWU5CWUtQR01oWHZKclRDaTBUMjY?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Thu, 31 Dec 2026 15:47:35 GMT"
-        },
-        {
-          "title": "Fed could hike rates again in January before giving the stock market a break",
-          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Thu, 31 Dec 2026 15:38:12 GMT"
+          "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 31 Dec 2026 21:55:20 GMT"
         },
         {
           "title": "US Futures Slump as Surging Copper, Oil Reignite Inflation Fears",
           "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNcjFuejE1dmFTSVJHSzBwTi1MS1hJVEMyc0VNZ2JEM2ZyZTlsTjhuR2lqblg2UUdlZEQzZ3JOay12eDQ5TGEwSDJXYjFRRk0zbjdVMFN2eW9ERXZaZDlQcDNnU2V6SC0tWnZxeHQ5SlRDSG9CcDVqbE1tR3hNWG4xNmI4em0tcTh3TW95RFlSRTdLd3N2VmlFMWNScFZ3a3VMZTE3Nk56NXVKQi15R2lKSmVMMTU?oc=5",
-          "source": "Bloomberg.com",
-          "date": "Thu, 31 Dec 2026 15:35:40 GMT"
+          "source": "Bloomberg",
+          "date": "Thu, 31 Dec 2026 21:31:26 GMT"
         },
         {
-          "title": "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNMlJYY2tnWXpEVURHV1dCSnpTSGl3dTRxcmZWalNibmgxSjVhZnRCRFVvemcza0g2c3prdUV6S3JKVVE5cEZhaUNVN2IwWVRKaUhXQkdoSHg3UDZDTnpVdmlXM09PNHpBejk0MmhVSkNkbW43QkJhSUcyVEFEc0RyT21TVWg1a25KbUhaOXdETE16endSNDBqenlaNFpTbHNVU3k5NQ?oc=5",
-          "source": "Yahoo Finance",
-          "date": "Thu, 31 Dec 2026 15:11:35 GMT"
+          "title": "We still have an inflation problem and therefore a Fed problem in '27, says Ed Yardeni",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcGJEbDY1dWdXWE1VNnFZUGZaSGJxTUdBYjI4dnFJcUFOQ2VBamFEN1gwZWhsRU1BVGN2anZvWlpHazV6VEFPUzhldktENENZRGJudXNPRlpLTVU3cWxieWtzVmtKWlFwWlktNDB0dW9IQ2E3WGtxdHNXR0U3S1ZvR3U0bVpyZmJuc1dRekNIVHcwQ2NkT1hTZ1hwQURvMzZTVGdPeHpZdURnZ2VXSzFsZ2hZUkxrWlJ4RmJfMUhSUTFpT0MzSlE?oc=5",
+          "source": "CNBC",
+          "date": "Thu, 31 Dec 2026 20:46:29 GMT"
         },
         {
-          "title": "Dollar may wrong-foot bears again in 2027, investors say",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPR0I3LUk4SE5nVlZ0SmdUQjExQjh6LTZpdnl0c0tldzIyRkFMNE5fQnR2SGg0bXN3LXdaeTFFSG5WZWl4SzhPZ0lGOF9GU1B5UHYta3NPRHRiRjZNeU1oblJNeTEwRGcwdzV0UDJXbHNjUjVOMU94VHZuZ290bXNVMzhkMHNFRVhmY1FzdTRvU1BoTnFhWUZZN0NIb21UZw?oc=5",
+          "title": "Gold could return to record highs in 2027 once the Fed blinks – AuAg Funds’ Eric Strand",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQjlEV3hSNGYzQW5uSzlJMnpzaEw1Njd6YzA5c1hKZ0FGcEtjaFZteGh6S1MzaFJGa0ZrNWwxblJNU1cxbkxGS1R5MGJSSFp0VDNIdXNhejByRVR2WnhGb0R4NXRjSkxrbVFobE1PNFFUZWRlRzZMcUIxcE4yeDNMb2Nfbll5RG5lYWROWlVFWTZwQTRvSnU3blRPS0VOLURSTXNxQnc3dkczck1LTnRuN3lTZnljQWhwaHZpVA?oc=5",
+          "source": "Kitco",
+          "date": "Thu, 31 Dec 2026 20:02:44 GMT"
+        },
+        {
+          "title": "Dollar posts best year in a decade",
+          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9xYkRGMk0zUFF1WFROX2QxZzVQeWRtSmtIMnoyRkRVU2FQWHBwVnU1MG5TMm0ybkdfM05aM3R4VlRienJzNWMwRnE1ZV9vbVJGVFMxZjdaWDM1LTJ0elI0VDJ3NVFQTU9zSDdNV2ctazNPeDBRbFBRRVJB?oc=5",
           "source": "Reuters",
-          "date": "Thu, 31 Dec 2026 15:03:09 GMT"
+          "date": "Thu, 31 Dec 2026 19:52:41 GMT"
         },
         {
-          "title": "Gold prices today, Thursday, December 31, 2026: Gold prices continue to move lower on the eve of the new year",
-          "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVm00TTdvYmxLU3ZOZWtqdURUV2d4eVFMYXIwQUltS05JMkZJaXdPWldkRTF2b0VwbUZBSk5xbHhqNWNTN0NObXdIbVBEZlY2OTdJVFN2eFhya2tpWkcwdzhSaDA4SGR2TGZGLVNKWlBYQURsWjMwd1RsT2dDUFVPMk5RNzhoWExOUWF0bEE4TVNSVEtpU1NHWWE4VGlZejFya05tcW4tRHlxNi1fMzlxdUYyVzFqSEl1V1BBQ0ZvSW9NeDZ6OWhMMC01aS1VbnRBTVBqMkh2dlYyWjAtNkw5MTFNTDJXbDB6Umk0Z0E5d2NUeWJXRlBVUUdzMUNVbVE3aDVUQjVFSHJYSHhUeUE?oc=5",
+          "title": "Precious metals market report will not be published on Friday, Jan 1",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+          "source": "Reuters",
+          "date": "Thu, 31 Dec 2026 19:03:45 GMT"
+        },
+        {
+          "title": "Dollar Extends Rally to Reach Highest Level Since March 2025",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdVM0dS1DTTBWMEtjTlItSWtDSm5ZOEdGU0hSZ1VySXBFNlc0X1Q3RzBSVlg0aFVJQzV0VEZNS0pvMEF1Y1U0Z2EwV3Y4UzJYU3NldGdLcDZ3QUZUdGVnbHl4ZUJhZV96alZ2R2FVX3Z0eFNLRGpwcDRSRURpTV9BMnhvMkpaMnBScjJpeWthWVJxX3QzajNJT2RkelJxeGdUcjhNVmZqWThRLWF1S1V6Sg?oc=5",
+          "source": "Bloomberg",
+          "date": "Thu, 31 Dec 2026 18:54:30 GMT"
+        },
+        {
+          "title": "Big investing ideas for 2027 & inflation will be the biggest headache for the new year",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWXlZZVJsTmlsZlFXT2VWRlNVbUppb2x5V2JTY2FFc1Z5MUJhQXVrN2lmX0xlWU16Y2h5YlVrbWdRQ3ktejJmQXJGNGhQNWZ2N0N4a2Zla25TbThyMGpwbFZBUzNFbWc5N3JnU2NENTYyRGtIU3lxQnJWX2F3UV9Ed2hGdzVhYjRvb0xfOHZaR1h0NkhNUDZ1SHRtdE5NMTBlZUdfVXgzVTJ5NFI2VU1OU3E2UjhmemE1REtQc2YxaDMxaXBJUmp6NjVyd2g?oc=5",
           "source": "Yahoo Finance",
-          "date": "Thu, 31 Dec 2026 14:21:48 GMT"
-        },
-        {
-          "title": "Nigeria central bank sees faster growth, lower inflation in 2027",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZVVKRDZaTDdGRUdrdHNVaUdxb01PSlVjd0QxcUNGVnBMRjQ3TDFXNVBCR1NjakdmR0VOU1RxSWRMTXJrZ0F1X09JQTZrMC1kTS1hbmFpOTRHa0prQWRueGJrWHA4U2R6SF9EZHpmdzdaTGZDVGtkN2JDMjQ0X0djZTVDYzBkQWNtWldqbmxDX1R5SWdESkdob0UzQQ?oc=5",
-          "source": "CNBC Africa",
-          "date": "Thu, 31 Dec 2026 13:52:04 GMT"
+          "date": "Thu, 31 Dec 2026 18:38:49 GMT"
         }
       ]
     },
