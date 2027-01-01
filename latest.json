@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2027-01-01T15:22:13.676Z",
+  "updatedAt": "2027-01-01T21:48:28.471Z",
   "world": {
     "usdPerOz": 3577.629883,
-    "changePct": -0.015374212588516309,
-    "prevClose": 3578.18,
+    "changePct": 0,
+    "prevClose": 3577.629883,
     "vndPerLuong": 113010560.93020125,
     "source": "gold-api.com"
   },
@@ -12,7 +12,14 @@
     "source": "Vietcombank (giá bán)"
   },
   "premiumSjc": 19489439.069798753,
-  "drivers": {},
+  "drivers": {
+    "us10y": {
+      "value": 5.2,
+      "prev": 5.028,
+      "pct": 3.420843277645199,
+      "chg": 0.1720000000000006
+    }
+  },
   "brands": [
     {
       "id": "sjc",
@@ -24,74 +31,74 @@
         "name": "Vàng SJC 1 lượng",
         "buy": 128500000,
         "sell": 132500000,
-        "at": "21:29:18 01/01/2027"
+        "at": "04:24:17 02/01/2027"
       },
       "ring": {
         "name": "Vàng nhẫn SJC 99,99 1 chỉ",
         "buy": 128300000,
         "sell": 132300000,
-        "at": "21:29:18 01/01/2027"
+        "at": "04:24:17 02/01/2027"
       },
       "items": [
         {
           "name": "Vàng SJC 1 lượng",
           "buy": 128500000,
           "sell": 132500000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Vàng SJC 5 chỉ",
           "buy": 128500000,
           "sell": 132520000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Vàng SJC 1 chỉ",
           "buy": 128500000,
           "sell": 132530000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 1 chỉ",
           "buy": 128300000,
           "sell": 132300000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Vàng nhẫn SJC 99,99 0.5 chỉ",
           "buy": 128300000,
           "sell": 132400000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Nữ trang 99,99%",
           "buy": 127800000,
           "sell": 131800000,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Nữ trang 99%",
           "buy": 123495049.5049,
           "sell": 130495049.5049,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Nữ trang 75%",
           "buy": 89809885.9885,
           "sell": 99309885.9885,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Nữ trang 68%",
           "buy": 79982963.2963,
           "sell": 89782963.2963,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         },
         {
           "name": "Nữ trang 61%",
           "buy": 70756040.604,
           "sell": 80556040.604,
-          "at": "21:29:18 01/01/2027"
+          "at": "04:24:17 02/01/2027"
         }
       ],
       "change": {
@@ -109,7 +116,7 @@
         "name": "Vàng miếng Rồng Thăng Long BTMC",
         "buy": 129200000,
         "sell": 133200000,
-        "at": "22:19:19 01/01/2027"
+        "at": "04:39:18 02/01/2027"
       },
       "ring": null,
       "items": [
@@ -117,37 +124,37 @@
           "name": "Vàng miếng Rồng Thăng Long BTMC",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         },
         {
           "name": "Vàng miếng SJC BTMC",
           "buy": 128000000,
           "sell": 132000000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         },
         {
           "name": "Nhẫn tròn trơn BTMC",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         },
         {
           "name": "Bản vị vàng BTMC",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         },
         {
           "name": "Trang sức Rồng Thăng Long 9999",
           "buy": 127200000,
           "sell": 132200000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         },
         {
           "name": "Trang sức Rồng Thăng Long 999",
           "buy": 127000000,
           "sell": 132000000,
-          "at": "22:19:19 01/01/2027"
+          "at": "04:39:18 02/01/2027"
         }
       ],
       "change": {
@@ -165,7 +172,7 @@
         "name": "Vàng miếng SJC DOJI HCM",
         "buy": 129200000,
         "sell": 133200000,
-        "at": "22:14:17 01/01/2027"
+        "at": "04:44:17 02/01/2027"
       },
       "ring": null,
       "items": [
@@ -173,49 +180,49 @@
           "name": "Vàng miếng SJC DOJI Hà Nội",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng miếng SJC DOJI HCM",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng miếng SJC DOJI Đà Nẵng",
           "buy": 129200000,
           "sell": 133200000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Hà Nội",
           "buy": 128500000,
           "sell": 133000000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI HCM",
           "buy": 128500000,
           "sell": 133000000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng miếng Phúc Long DOJI Đà Nẵng",
           "buy": 128500000,
           "sell": 133000000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Nhẫn Tròn Hưng Thịnh Vượng",
           "buy": 128500000,
           "sell": 133000000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         },
         {
           "name": "Vàng 24K DOJI",
           "buy": 121000000,
           "sell": 125000000,
-          "at": "22:14:17 01/01/2027"
+          "at": "04:44:17 02/01/2027"
         }
       ],
       "change": {
@@ -233,7 +240,7 @@
         "name": "Vàng 999 Mi Hồng",
         "buy": 131000000,
         "sell": 132500000,
-        "at": "22:09:18 01/01/2027"
+        "at": "04:34:17 02/01/2027"
       },
       "ring": null,
       "items": [
@@ -241,43 +248,43 @@
           "name": "Vàng miếng SJC Mi Hồng",
           "buy": 131000000,
           "sell": 132500000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 999 Mi Hồng",
           "buy": 131000000,
           "sell": 132500000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 985 Mi Hồng",
           "buy": 113000000,
           "sell": 115000000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 980 Mi Hồng",
           "buy": 112300000,
           "sell": 114300000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 750 Mi Hồng",
           "buy": 85000000,
           "sell": 88000000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 680 Mi Hồng",
           "buy": 73500000,
           "sell": 76500000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         },
         {
           "name": "Vàng 610 Mi Hồng",
           "buy": 70500000,
           "sell": 73500000,
-          "at": "22:09:18 01/01/2027"
+          "at": "04:34:17 02/01/2027"
         }
       ],
       "change": {
@@ -301,13 +308,19 @@
   "analysis": {
     "engine": "rules",
     "direction": "flat",
-    "headline": "Vàng thế giới giảm 0.02%",
+    "headline": "Vàng thế giới đi ngang 0.00%",
     "summary": "Tóm tắt tự động từ số liệu thị trường. Đọc thêm các tin bên dưới để biết bối cảnh.",
     "reasons": [
       {
         "kind": "su_that",
-        "title": "Vàng thế giới -0.02% so với phiên trước",
+        "title": "Vàng thế giới 0.00% so với phiên trước",
         "detail": "Giá vàng trong nước thường đi theo hướng của giá thế giới, có độ trễ vài giờ và biên độ nhỏ hơn.",
+        "sources": []
+      },
+      {
+        "kind": "nhan_dinh",
+        "title": "Lợi suất trái phiếu Mỹ 10 năm tăng 0.17 điểm % (còn 5.20%)",
+        "detail": "Vàng không trả lãi. Lợi suất tăng làm chi phí cơ hội của việc giữ vàng cao hơn, dòng tiền dễ chuyển sang trái phiếu.",
         "sources": []
       },
       {
@@ -323,15 +336,33 @@
       "Chỉ số lạm phát CPI Mỹ",
       "Diễn biến tỷ giá USD/VND"
     ],
-    "date": "2027-01-01",
-    "at": "2027-01-01T15:22:13.676Z",
+    "date": "2027-01-02",
+    "at": "2027-01-01T21:48:28.471Z",
     "worldPrice": 3577.629883,
-    "worldPct": -0.015374212588516309,
+    "worldPct": 0,
     "news": [
+      {
+        "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEEzcGY0UDc2LWwwOWQwU0llVEhYRmZmRWJISTBQSmNhYlRnX1BEdURtZzRaZ3dlaWdIcWk0OEM5cFFMNnlnZk1PRmhvOTNZVWtPcDB1X3BrWWdfOGt4NEx5NDVFNFhONzFzT2p3LThNT2JLcWtoay0xNFowOHZoVUZfQUJvZ1k3TWhqSFRuWUw4OGlnN3pheXJ6b1JfRmtUVFNndmlHSHFfY1JMY1cwbTJVQzZmZjF3OXl0cG4yRG5vTnJp?oc=5",
+        "source": "Investing.com",
+        "date": "Fri, 01 Jan 2027 19:05:47 GMT"
+      },
+      {
+        "title": "Gold Price Canada Today | Live Gold Price in CAD",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
+        "source": "Kitco",
+        "date": "Fri, 01 Jan 2027 19:00:04 GMT"
+      },
+      {
+        "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWktDZktvUHozWTY5S1VFeXFjZmZNRWdLT0paMnRCNjdubkdoUEdCS2pielp5dm9GZGd4M2I2ZHE1eFlDRGM5NVpSNkZlczFpTVY1RFo1dVBOSGVlVGM3eDhvU29WZjhvbEhDODN5UVZUVkJKRElqRENwZ3J6am9OcTItSUJJdmRCazRTSTRJWDhtV05nNnFadU0xcUhTOGRUWFdn?oc=5",
+        "source": "CNBC",
+        "date": "Fri, 01 Jan 2027 14:12:09 GMT"
+      },
       {
         "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
         "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDNpUEktdU83MnZUNmdrNFBIMmhWVmxjRWFqZkNOWjNLTHdHazY5cngwQjBnUW9vMkhRd083OWZJVkc5VHJmbHlSNDVQTnYxc0pNVXU1NjVpb0JGNkhEOE1Xc01STG1DdXh5NkQ4YWJhQ1FKaDVER3BJWEN6RjNXTDVOaUV3TGVaemIzYlVNZWszdUIyVXdZMmJ0LVpCcHRvUjgwSzFJSFBObWM5YUtPeWtn?oc=5",
-        "source": "Bloomberg.com",
+        "source": "Bloomberg",
         "date": "Fri, 01 Jan 2027 14:10:18 GMT"
       },
       {
@@ -373,7 +404,7 @@
       {
         "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
         "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-        "source": "Bloomberg.com",
+        "source": "Bloomberg",
         "date": "Fri, 01 Jan 2027 06:00:00 GMT"
       },
       {
@@ -381,24 +412,6 @@
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFJGUzBGT3c1LXBMUFVJemRqX1BCM2xnY19adVI1a0NBcmFGcGgzTXBHcldiY0xLLUZlOGdKWTJTckZKUHpiazV5YUxWckF3bEFsbk1XRnlxTVhpdVB6RXdaaXVUZUxtaEliMGxyZGhsN2U4NUV3Sl8xQVU4TmdjUW9uaFl4UkFIa09xWWVEVnQydmc?oc=5",
         "source": "Báo Công an nhân dân",
         "date": "Fri, 01 Jan 2027 05:37:23 GMT"
-      },
-      {
-        "title": "Giá vàng, bạc năm 2027 có tăng mạnh trở lại?",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdEJnSzNiRGdkMEQxM3A2Snl4cHdDTUxTaE43emlJbkZzNUhfbkZFVHFTdENpa0pJaE1vWWZISWdzUXdDdXlBSFFvMlVVQ3ZKbG1JeS1KV1JZbnE0VUptaGVNSWtZNnJ5eGppeFh3UC1zOFdGdWktXzJ3YjFBUGw2MzRnM1RPSUVKNVRuVVRLSQ?oc=5",
-        "source": "Báo Thanh Niên",
-        "date": "Fri, 01 Jan 2027 05:33:00 GMT"
-      },
-      {
-        "title": "Will 2027 be the year that investors move back to bonds?",
-        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZFRBaHNkaFREdEl6ZGZQdVE5NFZRYUtjZC1MTHY2Q2Q1ZEhUdEVsZFROMmYtZ19IbzllUEx5bU1CdWtvZ0o5ODZac1ZmY1kycDBrREFZOGdwUk1LRmV1aG1COVVmck9vWVo2ajFwQmRRYS0tLS1xMnd6LWlWa09vMm5ZcTlfQQ?oc=5",
-        "source": "Yahoo Finance Australia",
-        "date": "Fri, 01 Jan 2027 05:20:00 GMT"
-      },
-      {
-        "title": "Giá vàng và USD đồng loạt tăng mạnh trong phiên cuối năm 2026",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPclVkODNTQUsybElkN21EZzNDZGhvTTQ1eVJrSFRMbWZ3MUI4Mm1fY3VlaHdtdVFSWmhGNFF2dnRuUWdaV2FPZXJFdDRYUlI2LXFtbDRuSUU5NlU1WWhqM3BiZG5NUV9PamFGRDk3eTlkLTVOZEd3SHlMM1RRdktMOWN4VUJucHB3blZ4LVJxQQ?oc=5",
-        "source": "VnEconomy",
-        "date": "Fri, 01 Jan 2027 03:59:46 GMT"
       }
     ]
   }
