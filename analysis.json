@@ -14,8 +14,8 @@
         },
         {
           "kind": "nhan_dinh",
-          "title": "Lợi suất trái phiếu Mỹ 10 năm tăng 0.17 điểm % (còn 5.20%)",
-          "detail": "Vàng không trả lãi. Lợi suất tăng làm chi phí cơ hội của việc giữ vàng cao hơn, dòng tiền dễ chuyển sang trái phiếu.",
+          "title": "Đồng USD (DXY) +0.98%",
+          "detail": "USD mạnh lên làm vàng đắt hơn với người mua dùng tiền tệ khác, thường gây áp lực giảm lên giá vàng.",
           "sources": []
         },
         {
@@ -32,21 +32,45 @@
         "Diễn biến tỷ giá USD/VND"
       ],
       "date": "2027-01-02",
-      "at": "2027-01-01T21:48:28.471Z",
+      "at": "2027-01-02T02:37:39.603Z",
       "worldPrice": 3577.629883,
       "worldPct": 0,
       "news": [
+        {
+          "title": "Bỏ hơn nửa tỷ mua vàng, cổ phiếu, nhà đầu tư lãi lỗ ra sao sau một năm?",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDFyaXFZOW0xY3Z4N08wY0xxcTI2am1MN25ZQmZpYlRnZWtxd3puNTU0NkZRN3FVakVlWkQwN2U3c3NVcU9RdVN2OG5mcGt2dGZzbzR4X0ZuaU5BYlNLMkp0WXczdFZZLTFMbG5hckxKMmZON0V2eEZkVGJyMEtCZWoyal9fNHBfWXZSR2xn?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Sat, 02 Jan 2027 02:10:00 GMT"
+        },
+        {
+          "title": "Giá vàng miếng, vàng nhẫn 9999 ngày 2/1 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải",
+          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSGZaUHFnSlhnWnlHSVFjWWtWcEZ2bUZ5T2RJNFMwVUIwNTNvSmtENWtTOGxzSFJIakF2a0JqZkx3OENrNFJHeFAyX1RMNUpEeGI1VXAzaEhQV3FCaVpYeExkTmdkUHVRTHdBS2ExYUNaTWxMU3BzVTZzcUNkUXFhQkRmQVZmUkhVYVJibmRNUzFVUHNpSURicGxVWTVmU195cjBMdXE0N1RIRFVpWEF0RUVTdTlmaHc1Um1RNEM0ZTlmMThteWtaTFB3?oc=5",
+          "source": "CafeF",
+          "date": "Sat, 02 Jan 2027 02:02:00 GMT"
+        },
+        {
+          "title": "Giá vàng 2027: Các ngân hàng lớn dự báo gì sau cú giảm 36% từ đỉnh?",
+          "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSG02bVJsckotc0l5TFYwOTlibzA5UlN6TDdTRk52QVd3dnA0LTVqZlUyMHBmeW9uckIxUGNycWg2LXdsS3hTY0ZLd0RxVm9oSXRDSUk2OUxCYkVFOU12T0Q4X2pldDA5YjRYQ19iRGtMQXNDYnFhenY4eVhvdjF5c3ZTVFhHU1gzRlBCWnB2em9PaDYxNXVVY0l4SGh2eVJZdlRLUUVFazlOZHFsc1VxOHhsam96YkI5LTNN?oc=5",
+          "source": "Báo Dân trí",
+          "date": "Sat, 02 Jan 2027 01:00:48 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay 2/1: Mất hơn 2.000 USD từ đỉnh, kỳ vọng phục hồi",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOU1yRzdxSjZIWl9XcFhtU3loNzI5U21SVndCTXFmUnR3aXc2RzZkYzdNSlgya2dqZDJOc3VhT0N5akM0N2hWNldoX3A3Rm4zWE9ZMFlkMjhkMjZrZ01TaEJUUnczTHIzeUVWX1JqQmFDTlJyM3RHekJJb2pWMFdOay1Fa3ltVi1nMUo5X1BhcElQN005NFF3RW5lbFVsLTg?oc=5",
+          "source": "Báo VietNamNet",
+          "date": "Sat, 02 Jan 2027 00:00:00 GMT"
+        },
+        {
+          "title": "Giá vàng hôm nay (2-1): Biến động nhẹ",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPNUZxYk9wQkpHRTFHeUtzcXFXX3o0cFNfN0lSa18xTGVDcE9PdkpuOTdwOGVZWlNRUjBPU0lSUE9zRU5lNHFndktUSDBGc1BxSWg4RzFjRGs5STJKTlNHZzdLRjR2d3ZUdGN4a1h3ZUdwSmRhNWlDcmwtRG5kZ2hxMjQyazU?oc=5",
+          "source": "Báo Quân đội nhân dân",
+          "date": "Fri, 01 Jan 2027 22:57:16 GMT"
+        },
         {
           "title": "Manufacturing PMI and Fed’s Barr among economic events due Monday",
           "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEEzcGY0UDc2LWwwOWQwU0llVEhYRmZmRWJISTBQSmNhYlRnX1BEdURtZzRaZ3dlaWdIcWk0OEM5cFFMNnlnZk1PRmhvOTNZVWtPcDB1X3BrWWdfOGt4NEx5NDVFNFhONzFzT2p3LThNT2JLcWtoay0xNFowOHZoVUZfQUJvZ1k3TWhqSFRuWUw4OGlnN3pheXJ6b1JfRmtUVFNndmlHSHFfY1JMY1cwbTJVQzZmZjF3OXl0cG4yRG5vTnJp?oc=5",
           "source": "Investing.com",
           "date": "Fri, 01 Jan 2027 19:05:47 GMT"
-        },
-        {
-          "title": "Gold Price Canada Today | Live Gold Price in CAD",
-          "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBVMHM0YXN3UkRUdlVZXzdrUjJmSHh5eFZ6Q0pSOVhYV1pLU0VzSXNhWGRVREpJbm9uX3pvSkZsMDNVRmg4a3JPYXlTY2N3OEF5Wm00MA?oc=5",
-          "source": "Kitco",
-          "date": "Fri, 01 Jan 2027 19:00:04 GMT"
         },
         {
           "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
@@ -57,7 +81,7 @@
         {
           "title": "Peru Inflation Exceeds All Forecasts After Surprise Rate Hold",
           "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWDNpUEktdU83MnZUNmdrNFBIMmhWVmxjRWFqZkNOWjNLTHdHazY5cngwQjBnUW9vMkhRd083OWZJVkc5VHJmbHlSNDVQTnYxc0pNVXU1NjVpb0JGNkhEOE1Xc01STG1DdXh5NkQ4YWJhQ1FKaDVER3BJWEN6RjNXTDVOaUV3TGVaemIzYlVNZWszdUIyVXdZMmJ0LVpCcHRvUjgwSzFJSFBObWM5YUtPeWtn?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "date": "Fri, 01 Jan 2027 14:10:18 GMT"
         },
         {
@@ -83,30 +107,6 @@
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWk4OGpSTkhtSUhWR3kyZHZvbC1qbVY2VzVrZkJwaG9DaTZMaVRHR2J5WXc2ZGxyUm5FazdJbVdMRnVwUVBzUXp4QXpzaDd5UzJXa2c5Rzgxckt5LWsxZHVmdjNWTXV4aTdrYmZjeXVRcms4cmdJdHJWZ24zT2F3c3Ffcmlua0xU?oc=5",
           "source": "CafeF",
           "date": "Fri, 01 Jan 2027 08:31:00 GMT"
-        },
-        {
-          "title": "Giá vàng miếng, vàng nhẫn 9999 ngày 1/1 tại SJC, PNJ, DOJI, Bảo Tín Minh Châu, Bảo Tín Mạnh Hải",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVklzbjZHNFNIUm9zWGxGMmpXSUlIcFY0WHZNa050M0p6eWx2ZENHS2xTbmR0RU1PaVd6dzhIaGh3ZUlyaWJWWktXRkVleG15WFhuNDFFNHMyZ3lFT2ItN2JyWDgxd1UxdTVTNVBfbF9fUjZhUDNHV0VYQTM1VnpGdkdxSTF0ckYyTl9NZnlWZndaM25oUVc2bUhjaGotSDVQd2d0aGJmaHBnMWhwQWtXMEFOcXI3d1paam1zTHJEMDVmcGpSaklhMmJtMndrQ0NP?oc=5",
-          "source": "CafeF",
-          "date": "Fri, 01 Jan 2027 08:08:00 GMT"
-        },
-        {
-          "title": "Giá vàng hôm nay (chiều 1-1-2027): Biến động trái chiều",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWFKVW9pSVBLdzZ4Ul84OVNmQ3IzRHg3cGRmQVhwQ1I4S2tTamwwTmlyeExubFpRWXU2VjJwQlFFZlE4S3dZbmlIaGlDZ1p0WmMxeW4xTVMwck4xcURGUFRsRk5ldGs2cVR1REM0M2h1RXhoLVVlOFBubUlhUmR0eXJHcjdNbm9ZYmJXZW5GeDRRS1NNM2UwWjk2YnU?oc=5",
-          "source": "Báo Quân đội nhân dân",
-          "date": "Fri, 01 Jan 2027 06:42:26 GMT"
-        },
-        {
-          "title": "Lagarde Enters 2027 With Inflation Still Far From ECB’s 2% Goal",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWS1uX3dSM2RtMVowdkxaYVVNRGttV2ttUTNkcmtDbVFDMEp3VnRzTlkzeFpkWW16YVdFVVB3T1k2aVBlRlBLOXV2MmhfT2dON1E2ckFGVTlnMVlBUHQ1MlNBc1BIVzFreFViWGV6WnpFTFkwVGVWZlZTaTRZNEM0VTZIVFJBa25xRi11MTdmV3Q5NnNSR281Q1BwdWhwVjJ6M0kzaXhRNA?oc=5",
-          "source": "Bloomberg",
-          "date": "Fri, 01 Jan 2027 06:00:00 GMT"
-        },
-        {
-          "title": "Giá vàng vẫn \"được lòng\" giới đầu tư, bất chấp 1 năm lao dốc",
-          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOdFJGUzBGT3c1LXBMUFVJemRqX1BCM2xnY19adVI1a0NBcmFGcGgzTXBHcldiY0xLLUZlOGdKWTJTckZKUHpiazV5YUxWckF3bEFsbk1XRnlxTVhpdVB6RXdaaXVUZUxtaEliMGxyZGhsN2U4NUV3Sl8xQVU4TmdjUW9uaFl4UkFIa09xWWVEVnQydmc?oc=5",
-          "source": "Báo Công an nhân dân",
-          "date": "Fri, 01 Jan 2027 05:37:23 GMT"
         }
       ]
     },
